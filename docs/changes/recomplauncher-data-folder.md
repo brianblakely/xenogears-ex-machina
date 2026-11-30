@@ -1,0 +1,2 @@
+- With [RecompLauncher](https://recomplauncher.com), settings, memory cards and save states are kept in the launcher's data folder on every system, so its backups, cloud saves and its Memory cards and Save states buttons find them. The first start moves in what an earlier version kept in the game's folder.
+- On Linux, the game settings you change in the launcher now take effect, and updating the game keeps your saves.

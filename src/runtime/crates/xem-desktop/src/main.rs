@@ -276,12 +276,19 @@ fn open_settings() -> SettingsService {
 }
 
 fn run(mut options: Options) -> Result<(), String> {
+    // Under RecompLauncher, what an earlier release kept elsewhere moves into its data folder first.
+    if let Err(message) = xem_storage::move_into_launcher_data() {
+        eprintln!("xem-desktop: {message}");
+    }
     let directory = FileStore::default_path().and_then(|p| p.parent().map(std::path::Path::to_path_buf))
         .ok_or("cannot locate the portable installation directory")?;
     let explicit = options.disc.as_ref().map(std::path::absolute).transpose().map_err(|e| e.to_string())?;
     let disc = xem_disc::install::prepare(&directory).map_err(|e| format!("{}: {e}", directory.display()))?;
-    if let Some(path) = explicit && path.parent() == Some(directory.as_path()) && !path.exists() {
-        let relocated = directory.join("discs").join(path.file_name().unwrap());
+    // The game moved an image it found beside it into `discs`, and
+    // RecompLauncher keeps passing the old path, also in the game's folder,
+    // which held earlier releases' data before the launcher's folder did.
+    if let Some(path) = explicit && !path.exists() && let Some(name) = path.file_name() {
+        let relocated = path.with_file_name("discs").join(name);
         if relocated.is_file() { options.disc = Some(relocated); }
     }
     if options.disc.is_none() { options.disc = disc; }

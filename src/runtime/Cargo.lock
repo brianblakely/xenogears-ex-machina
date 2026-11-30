@@ -5427,6 +5427,7 @@ dependencies = [
  "xem-host",
  "xem-render",
  "xem-settings",
+ "xem-storage",
 ]
 
 [[package]]
