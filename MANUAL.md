@@ -61,8 +61,8 @@ BIN or CHD images that include the audio and movies) beside the North
 American ones; the app moves them into `discs` with the others. The game still runs from the North American discs; the
 Japanese discs only supply their text and media, and the Japanese options
 in **Settings → Gameplay** appear only when they are there. This works in
-the desktop app; the browser and Android versions don't take Japanese discs
-yet.
+the desktop and Android apps (on Android, import them as below); the
+browser version doesn't take Japanese discs yet.
 
 On Steam Deck or another SteamOS device, do the setup in Desktop Mode. Add
 the AppImage to Steam as a non-Steam game, then return to Gaming Mode and
@@ -74,6 +74,13 @@ Install the Android / Meta Horizon OS APK. Use **Import disc…** to choose
 your local image when you first open the app. Keep the image where it is
 after importing: the app needs permission to read that file again next time.
 If you move it or remove that permission, import it again.
+
+For the Japanese release's text, movies and voices, import your Japanese
+disc images (above) with **Settings → Saves → Import disc…** too, one at a
+time, choosing the BIN or CHD file (not a CUE). The app reads them while
+you play, for a few seconds the first time and at once after that; then
+the Game disc line says they are ready and the Japanese options appear in
+**Settings → Gameplay**.
 
 Your cards and saves live in the app's storage. Export backups before
 uninstalling the app or clearing its data.

@@ -24,6 +24,7 @@ impl Game {
     pub fn time_status(&mut self) -> (bool,String) { match *self {} }
     pub fn storage_status(&mut self) -> String { match *self {} }
     pub fn japanese(&mut self) -> bool { match *self {} }
+    pub fn prepare_japanese(&mut self, _: Vec<(u8, Box<dyn xem_disc::SectorSource>)>, _: xem_core::japanese::Japanese) -> bool { match *self {} }
     pub fn subtitle(&mut self) -> Option<(xem_core::subtitles::Line, xem_core::locale::Language)> { match *self {} }
     pub fn subtitle_picture(&mut self, _: &xem_core::subtitles::Line, _: xem_core::locale::Language) -> Option<xem_core::subtitles::Picture> { match *self {} }
     pub fn add_disc(&mut self, _: u8, _: Box<dyn xem_disc::SectorSource>) { match *self {} }

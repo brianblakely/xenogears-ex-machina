@@ -161,9 +161,9 @@ off plays that part as the original did.
   team's retranslation, French, Italian, Spanish and Brazilian Portuguese,
   switchable at any time with no patched discs.
 - **Movie subtitles** in the language of the game text.
-- On a computer, with your Japanese discs beside the North American ones:
-  the Japanese release's text, or Japanese movies and battle voices with your
-  own language.
+- On a computer or Android, with your Japanese discs beside the North
+  American ones: the Japanese release's text, or Japanese movies and battle
+  voices with your own language.
 
 A few words the game draws as pictures, like the battle commands and save
 titles, stay in English, and so does the app's Settings screen.

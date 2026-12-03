@@ -10104,9 +10104,18 @@ them is shipped: the runtime reads them from the player's discs at boot
 as the North American text is read from theirs. The game always runs from
 the North American discs. Native boot (`xem_game::boot`) takes the first
 image of each Japanese disc in the boot disc's directory
-(`xem_disc::japanese_discs_beside`); no dump is required of them beyond
-their boot programs, but raw sectors are, for the XA audio and movies. The
-browser and Android hosts do not import them yet.
+(`xem_disc::japanese_discs_beside`), and Android the Japanese discs the
+player imports as the North American ones ([Android host](#android-host));
+no dump is required of them beyond their boot programs, but raw sectors
+are, for the XA audio and movies. The browser does not import them yet.
+`xem_game::japanese::read` reads them on a thread of its own, opening each
+image again there, and keeps what it read in the host's cache (the
+desktop's `cache/japanese`, Android's cache directory) for the next start,
+named by the North American discs present and the Japanese discs' bytes (a
+CHD's raw-data digest, else the hash of its data track, kept by the file's
+identity). The desktop gives the game the reading at once, so the settings
+offer Japanese at once and its first use waits for the reading; Android
+gives it once read, so a reading never holds up the game's frames.
 
 **The text.** Both releases draw their text through one renderer from text
 tables of the same files, so the tables `tools/translations.py` reads
@@ -10966,14 +10975,27 @@ project (Nix's Gradle 8.14, AGP 8.7.3 pinned, no wrapper; outputs under
   the picker), SDL opens it through the
   ContentResolver, its file descriptor is duplicated into a Rust `File` and
   `xem-disc` (`open_reader`, `identify`) reads it in place on a worker thread.
-  The URIs of the last three imports are kept in the app's files directory
-  and reopened on start.
+  The URIs of the last five imports (both discs of both releases and one
+  more) are kept in the app's files directory and reopened on start.
 - **Game.** Once the reopened documents are identified, disc 1 (else disc 2)
   boots the game from the same descriptor (`xem_game::boot_source` over
   `xem_disc::open_reader`), with the memory cards in `<files dir>/cards`;
   the settings panel hides. The other disc, and a disc imported while the
   game runs, go to the drive's changer for the game's disc changes
-  ([Discs](#discs)) instead of starting it again. Like the
+  ([Discs](#discs)) instead of starting it again. The Japanese release's
+  discs, imported the same way (`xem_disc::japanese_disc`), give the game
+  their text, movies and voices ([Japanese](#japanese)):
+  `xem_game::japanese::read` reads them beside the North American discs the
+  game has, again whenever a disc of either joins, each reader through its
+  own duplicate of a document's descriptor (`FileReadAt` reads at offsets,
+  never from the shared position), its package kept in the app's cache
+  directory (`Context.getCacheDir()`). The game is given a reading once it
+  is done (`Game::prepare_japanese`), the panel's disc line saying so, and
+  Settings → Gameplay → Language then offers it; once the game's memory
+  holds a reading installed (its file index and windows may give that
+  one's files and texts), a later reading waits in the cache for the
+  app's next start, the disc line saying so. A headset launch (`--xr`)
+  enters the headset once the start's reading is done. Like the
   desktop, `xem_host::Game` runs the frames due at 60 per second of wall time
   (at most four per rendered frame times the fast-forward factor,
   `MAX_CATCH_UP`, and none after 12 ms; a longer stall's time is dropped,

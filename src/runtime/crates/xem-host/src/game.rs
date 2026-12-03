@@ -262,6 +262,20 @@ impl Game {
         self.session.runtime.japanese()
     }
 
+    /// The Japanese release's text, movies and voices read from the player's
+    /// discs (`xem_game::japanese::read`), with the drive's readers of the
+    /// Japanese discs: offered from now on and installed at their first use
+    /// (`Runtime::prepare_japanese`), in place of a reading offered before.
+    /// Not once the game's memory holds one installed, as its file index and
+    /// windows may give that one's files and texts: false then.
+    pub fn prepare_japanese(&mut self, discs: Vec<(u8, Box<dyn xem_disc::SectorSource>)>, japanese: xem_core::japanese::Japanese) -> bool {
+        if xem_core::locale::japanese_installed(self.session.runtime.memory()) {
+            return false;
+        }
+        self.session.runtime.prepare_japanese(discs, move || Ok(japanese));
+        true
+    }
+
     /// The movie subtitle line the movie shows now, in the game text's language.
     pub fn subtitle(&mut self) -> Option<(xem_core::subtitles::Line, xem_core::locale::Language)> {
         self.session.runtime.subtitle()

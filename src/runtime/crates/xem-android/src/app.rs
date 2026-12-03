@@ -1,12 +1,12 @@
 //! The Android host loop: SDL3 window, wgpu surface (Vulkan, GLES only when
 //! Vulkan is unavailable), the shared view, settings in the app's files
 //! directory, disc import, the game (booted from an imported Xenogears disc,
-//! its memory cards in the files directory) and the activity lifecycle.
+//! its memory cards in the files directory, the Japanese release's text,
+//! movies and voices from imported Japanese discs) and the activity lifecycle.
 
 use sdl3_sys::everything::*;
 use std::cell::{Cell, RefCell};
 use std::ffi::{CStr, CString, c_char, c_int, c_void};
-use std::fs::File;
 use std::path::PathBuf;
 use std::rc::Rc;
 use std::sync::atomic::{AtomicU32, AtomicU64, Ordering};
@@ -16,7 +16,7 @@ use xem_render::{Gpu, wgpu};
 use xem_settings::{FileStore, SettingsService};
 
 use crate::clock::SimClock;
-use crate::disc::DiscImport;
+use crate::disc::{DiscImport, Document, JapaneseDiscs};
 
 /// The file bundled in the APK's assets that startup reads back.
 const BUNDLED_ASSET: &CStr = c"xem-asset-check.txt";
@@ -120,6 +120,21 @@ fn files_dir() -> Result<PathBuf, String> {
         std::fs::create_dir_all(directory.join(name)).map_err(|e| format!("{}: {e}", directory.display()))?;
     }
     Ok(directory)
+}
+
+/// The Japanese discs' package (`xem_game::japanese`) in the app's cache
+/// directory (`Context.getCacheDir()`), which the system may clear: it is
+/// read from the discs again then.
+fn japanese_cache() -> Option<PathBuf> {
+    // SAFETY: returns a string SDL owns, or NULL.
+    let path = unsafe { SDL_GetAndroidCachePath() };
+    if path.is_null() {
+        log(&format!("no cache directory ({}): the Japanese discs are read at every start", sdl::error()));
+        return None;
+    }
+    // SAFETY: a NUL-terminated string SDL keeps.
+    let directory = unsafe { CStr::from_ptr(path) }.to_string_lossy().into_owned();
+    Some(PathBuf::from(directory).join("japanese"))
 }
 
 /// Reads the bundled asset through SDL (the APK's AssetManager).
@@ -300,8 +315,12 @@ struct Host {
     live: Rc<RefCell<Live>>,
     gpu: Gpu,
     discs: DiscImport,
-    /// Xenogears discs identified and not yet the game's, by number.
-    known: std::collections::BTreeMap<u8, (File, String)>,
+    /// North American Xenogears discs identified and not yet the game's, by number.
+    known: std::collections::BTreeMap<u8, Document>,
+    /// The Japanese discs identified, and the reading of their text, movies
+    /// and voices beside the North American discs the game has.
+    japanese: JapaneseDiscs,
+    japanese_cache: Option<PathBuf>,
     /// The documents reopened at start still identifying: the game boots
     /// once they are, from disc 1 when it is among them.
     reopening: Vec<String>,
@@ -458,6 +477,8 @@ impl Host {
             gpu,
             discs: DiscImport::new(&files),
             known: Default::default(),
+            japanese: JapaneseDiscs::default(),
+            japanese_cache: japanese_cache(),
             reopening: Vec::new(),
             import_requested,
             cards: files.join("cards"),
@@ -478,8 +499,11 @@ impl Host {
         }
         let mut headset = options.xr;
         loop {
+            // Once the game is booted and the Japanese discs' reading is
+            // done (from the cache, at once): the headset's loop does not
+            // take a reading that finishes meanwhile.
             #[cfg(has_game_module)]
-            if headset && self.live.borrow().game.is_some() {
+            if headset && self.live.borrow().game.is_some() && !self.japanese.reading() {
                 headset = false;
                 if self.play_in_headset() {
                     return Ok(());
@@ -541,11 +565,16 @@ impl Host {
                 };
                 self.view.ui().set_disc_status(&text);
                 self.reopening.retain(|uri| *uri != identified.source);
-                if let Some((number, disc)) = identified.disc {
-                    self.known.insert(number, (disc, identified.source));
+                match identified.disc {
+                    Some(disc) if disc.japanese => self.japanese.add_japanese(disc.number, disc.document),
+                    Some(disc) => {
+                        self.known.insert(disc.number, disc.document);
+                    }
+                    None => {}
                 }
             }
             self.place_discs();
+            self.read_japanese();
             self.frame(window)?;
         }
     }
@@ -553,47 +582,98 @@ impl Host {
     /// Hands the identified discs to the game: with none running (and the
     /// documents reopened at start identified) disc 1 boots, else disc 2;
     /// the others go to its drive's changer, for the game's disc changes.
+    /// The Japanese reader reads beside each disc the game has.
     fn place_discs(&mut self) {
         if !self.reopening.is_empty() || self.known.is_empty() {
             return;
         }
         if self.live.borrow().game.is_none() {
             let number = if self.known.contains_key(&1) { 1 } else { 2 };
-            if let Some((disc, source)) = self.known.remove(&number) {
-                self.boot(disc, &source);
+            if let Some(document) = self.known.remove(&number) {
+                self.boot(&document);
+                if self.live.borrow().game.is_some() {
+                    self.japanese.add_playing(number, document);
+                }
             }
         }
         let mut live = self.live.borrow_mut();
         let Some(game) = live.game.as_mut() else { return };
-        for (number, (disc, source)) in std::mem::take(&mut self.known) {
-            match xem_disc::FileReadAt::new(disc)
-                .map_err(|e| e.to_string())
-                .and_then(|reader| xem_disc::open_reader(reader).map_err(|e| e.to_string()))
-            {
+        for (number, document) in std::mem::take(&mut self.known) {
+            match document.reader() {
                 Ok(disc) => {
                     game.add_disc(number, disc);
-                    log(&format!("disc {number} for the game's disc changes: {source}"));
+                    log(&format!("disc {number} for the game's disc changes: {}", document.source));
+                    self.japanese.add_playing(number, document);
                 }
-                Err(error) => log(&format!("disc {number} not opened: {source}: {error}")),
+                Err(error) => log(&format!("disc {number} not opened: {error}")),
+            }
+        }
+    }
+
+    /// Starts reading the Japanese discs' text, movies and voices when a
+    /// disc of either release joined the game's (`JapaneseDiscs::start`),
+    /// and offers the game what a reading found: Settings → Gameplay →
+    /// Language then lists them (`Game::prepare_japanese`). Once the game
+    /// has installed a reading, a later one (in the cache) waits for the
+    /// app's next start.
+    fn read_japanese(&mut self) {
+        match self.japanese.start(self.japanese_cache.as_deref()) {
+            Some(Ok(discs)) => {
+                log(&format!("Japanese reading {discs}"));
+                self.view.ui().set_disc_status("Reading the Japanese discs' text, movies and voices…");
+            }
+            Some(Err(error)) => {
+                log(&format!("Japanese discs not used: {error}"));
+                self.view.ui().set_disc_status(&format!("Japanese discs not used: {error}"));
+            }
+            None => {}
+        }
+        let Some(read) = self.japanese.finished() else { return };
+        let mut live = self.live.borrow_mut();
+        match (read, live.game.as_mut()) {
+            (Ok((japanese, discs)), Some(game)) => {
+                let read = format!(
+                    "{} of {} text entries paired, movies and voices {} + {} files",
+                    japanese.paired,
+                    japanese.entries,
+                    japanese.media[0].len(),
+                    japanese.media[1].len()
+                );
+                if game.prepare_japanese(discs, japanese) {
+                    log(&format!("Japanese discs read: {read}"));
+                    self.view
+                        .ui()
+                        .set_disc_status("Japanese text, movies and voices ready: Settings → Gameplay → Language.");
+                } else {
+                    log(&format!("Japanese discs read: {read}; the game has a reading installed, so from the next start"));
+                    self.view
+                        .ui()
+                        .set_disc_status("Japanese discs read: they join the Japanese text, movies and voices when the app starts again.");
+                }
+            }
+            (Ok(_), None) => log("Japanese discs read with no game to give them"),
+            (Err(error), _) => {
+                log(&format!("Japanese discs not used: {error}"));
+                self.view.ui().set_disc_status(&format!("Japanese discs not used: {error}"));
             }
         }
     }
 
     /// A build without the game module cannot play a disc.
     #[cfg(not(has_game_module))]
-    fn boot(&mut self, _disc: File, source: &str) {
-        log(&format!("game not booted source={source}: this build has no game module"));
+    fn boot(&mut self, document: &Document) {
+        log(&format!("game not booted source={}: this build has no game module", document.source));
     }
 
     /// Boots the game from an identified Xenogears disc and hides the
     /// settings panel.
     #[cfg(has_game_module)]
-    fn boot(&mut self, disc: File, source: &str) {
+    fn boot(&mut self, document: &Document) {
+        let source = &document.source;
         let booted = std::fs::create_dir_all(&self.cards)
             .map_err(|error| format!("{}: {error}", self.cards.display()))
             .and_then(|()| {
-                let reader = xem_disc::FileReadAt::new(disc).map_err(|e| e.to_string())?;
-                let disc = xem_disc::open_reader(reader).map_err(|e| e.to_string())?;
+                let disc = document.reader()?;
                 // The Kanji font of the BIOS image imported into the files
                 // directory (Import BIOS; the storage line says why when it
                 // is not used), else the substitute glyphs.

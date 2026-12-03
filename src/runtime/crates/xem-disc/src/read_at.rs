@@ -3,7 +3,7 @@
 use std::cell::RefCell;
 use std::collections::BTreeSet;
 use std::fs::File;
-use std::io::{self, Read, Seek, SeekFrom};
+use std::io;
 use std::ops::Range;
 use std::rc::Rc;
 
@@ -74,7 +74,11 @@ impl ReadAt for Vec<u8> {
     }
 }
 
-/// A native file. Nothing is buffered here: the operating system caches pages.
+/// A native file, read at offsets (`pread`, Windows' `seek_read`) rather
+/// than from its position, so readers of handles duplicated from one file
+/// (`File::try_clone`, as Android's document descriptor is) read on separate
+/// threads without disturbing each other. Nothing is buffered here: the
+/// operating system caches pages.
 pub struct FileReadAt {
     file: File,
     len: u64,
@@ -94,12 +98,42 @@ impl FileReadAt {
 impl ReadAt for FileReadAt {
     fn read_at(&mut self, offset: u64, buf: &mut [u8]) -> io::Result<()> {
         check_range(offset, buf.len(), self.len)?;
-        self.file.seek(SeekFrom::Start(offset))?;
-        self.file.read_exact(buf)
+        read_exact_at(&self.file, buf, offset)
     }
     fn len(&self) -> u64 {
         self.len
     }
+}
+
+#[cfg(unix)]
+fn read_exact_at(file: &File, buf: &mut [u8], offset: u64) -> io::Result<()> {
+    std::os::unix::fs::FileExt::read_exact_at(file, buf, offset)
+}
+
+#[cfg(windows)]
+fn read_exact_at(file: &File, mut buf: &mut [u8], mut offset: u64) -> io::Result<()> {
+    use std::os::windows::fs::FileExt;
+    while !buf.is_empty() {
+        match file.seek_read(buf, offset) {
+            Ok(0) => return Err(io::ErrorKind::UnexpectedEof.into()),
+            Ok(read) => {
+                buf = &mut buf[read..];
+                offset += read as u64;
+            }
+            Err(error) if error.kind() == io::ErrorKind::Interrupted => {}
+            Err(error) => return Err(error),
+        }
+    }
+    Ok(())
+}
+
+/// Without a native file system (the browser's module, which reads
+/// [`PrefetchedFile`]s), from the file's position.
+#[cfg(not(any(unix, windows)))]
+fn read_exact_at(mut file: &File, buf: &mut [u8], offset: u64) -> io::Result<()> {
+    use std::io::{Read, Seek, SeekFrom};
+    file.seek(SeekFrom::Start(offset))?;
+    file.read_exact(buf)
 }
 
 /// A file whose bytes a host fetches asynchronously, in fixed-size chunks, into
