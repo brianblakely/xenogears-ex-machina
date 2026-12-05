@@ -8,7 +8,7 @@ use std::cell::RefCell;
 use std::path::PathBuf;
 use std::rc::Rc;
 use std::time::Instant;
-use xem_host::{Game, Presenter, View, sdl};
+use xem_host::{DeviceLoss, Game, Presenter, View, sdl};
 use xem_render::{Gpu, read_rgba8, wgpu};
 use xem_settings::{FileStore, MemoryStore, SettingsService};
 
@@ -318,6 +318,10 @@ struct Host {
     view: View,
     presenter: Presenter,
     gpu: Gpu,
+    /// The device's loss: the window then draws on a new one ([`Host::recover`]).
+    loss: DeviceLoss,
+    /// An agent's `lose_device`: the device goes while the next frame is drawn.
+    lose_device: bool,
     start: Instant,
     game: Option<Game>,
     /// What the window was last asked: the Fullscreen setting when it was.
@@ -470,6 +474,33 @@ fn open_game(options: &Options, disc: &std::path::Path) -> Result<Game, String> 
     Ok(game)
 }
 
+/// The window's device and swapchain (its frames also `usage`), and the
+/// device's loss followed.
+fn open_presenter(window: &sdl::Window, usage: wgpu::TextureUsages) -> Result<(Gpu, Presenter, DeviceLoss), String> {
+    let descriptor =
+        wgpu::InstanceDescriptor::new_with_display_handle_from_env(Box::new(window.display()));
+    let (gpu, surface) = xem_host::open_gpu(window, descriptor, None)?;
+    let info = gpu.adapter.get_info();
+    eprintln!(
+        "xem-desktop: {} ({:?}, {})",
+        info.name, info.backend, info.driver
+    );
+    let presenter = Presenter::new(&gpu, surface, window, usage)?;
+    let loss = DeviceLoss::watch(&gpu.device);
+    Ok((gpu, presenter, loss))
+}
+
+/// What the desktop's panel offers: Fullscreen, and Import disc…, which
+/// plays a disc (or gives the running game its other one) once the main
+/// loop has asked SDL's dialog for it (`disc_asked`).
+fn offer(view: &mut View, disc_asked: &Rc<std::cell::Cell<bool>>) {
+    view.ui().set_fullscreen_offered(true);
+    view.ui().on_import_disc({
+        let asked = disc_asked.clone();
+        move || asked.set(true)
+    });
+}
+
 impl Host {
     fn new(
         window: &sdl::Window,
@@ -477,20 +508,12 @@ impl Host {
         settings: Rc<RefCell<SettingsService>>,
         fullscreen: bool,
     ) -> Result<Self, String> {
-        let descriptor =
-            wgpu::InstanceDescriptor::new_with_display_handle_from_env(Box::new(window.display()));
-        let (gpu, surface) = xem_host::open_gpu(window, descriptor, None)?;
-        let info = gpu.adapter.get_info();
-        eprintln!(
-            "xem-desktop: {} ({:?}, {})",
-            info.name, info.backend, info.driver
-        );
         let usage = if options.screenshot.is_some() {
             wgpu::TextureUsages::COPY_SRC
         } else {
             wgpu::TextureUsages::empty()
         };
-        let presenter = Presenter::new(&gpu, surface, window, usage)?;
+        let (gpu, presenter, loss) = open_presenter(window, usage)?;
         let mut view = View::new(
             &gpu,
             presenter.format(),
@@ -499,16 +522,10 @@ impl Host {
             settings,
             options.show_settings,
         )?;
-        view.ui().set_fullscreen_offered(true);
         // RetroAchievements: the account kept beside the settings.
         view.enable_achievements(FileStore::default_path().as_deref().and_then(std::path::Path::parent));
-        // The panel is the launcher too: Import disc… plays a disc (or gives
-        // the running game its other one).
         let disc_asked = Rc::new(std::cell::Cell::new(false));
-        view.ui().on_import_disc({
-            let asked = disc_asked.clone();
-            move || asked.set(true)
-        });
+        offer(&mut view, &disc_asked);
         window.set_text_input(options.show_settings);
         let mut game = options.disc.as_deref().map(|disc| open_game(options, disc)).transpose()?;
         if let Some(game) = &mut game {
@@ -526,6 +543,8 @@ impl Host {
             view,
             presenter,
             gpu,
+            loss,
+            lose_device: false,
             start: Instant::now(),
             game,
             fullscreen,
@@ -699,6 +718,12 @@ impl Host {
                     Err(error) => serde_json::json!({ "error": error }),
                 }
             }
+            // The GPU device goes while the next frame is drawn, as a driver
+            // reset takes it; the window then draws on a new one.
+            Some("lose_device") => {
+                self.lose_device = true;
+                serde_json::json!({ "status": "the device goes while the next frame is drawn" })
+            }
             Some("panel") => {
                 if let Some(visible) = command.get("visible").and_then(serde_json::Value::as_bool) {
                     self.view.set_panel_visible(visible);
@@ -746,6 +771,20 @@ impl Host {
         }
     }
 
+    /// Draws on a new device after the device was lost (a driver reset or
+    /// update, a GPU hang), as at the start; the game plays on and its
+    /// picture is drawn again from its whole VRAM.
+    fn recover(&mut self, window: &sdl::Window) -> Result<(), String> {
+        // The window's swapchain goes before it gets another.
+        self.presenter.suspend();
+        let (gpu, presenter, loss) = open_presenter(window, self.presenter.config.usage)?;
+        self.view.replace_gpu(&gpu, presenter.format(), presenter.size(), window.display_scale())?;
+        offer(&mut self.view, &self.disc_asked);
+        (self.gpu, self.presenter, self.loss) = (gpu, presenter, loss);
+        self.shown_revision = None;
+        Ok(())
+    }
+
     fn resize(&mut self, window: &sdl::Window) {
         if self.presenter.resize(&self.gpu, window) {
             self.view
@@ -769,6 +808,16 @@ impl Host {
         input: bool,
         screenshot: Option<&std::path::Path>,
     ) -> Result<bool, String> {
+        if let Some(reason) = self.loss.reason() {
+            eprintln!("xem-desktop: the GPU device was lost ({reason}); opening another");
+            if let Err(error) = self.recover(window) {
+                // None yet (a driver still resetting): the window answers
+                // and the next frame tries again in a moment.
+                eprintln!("xem-desktop: no GPU device yet: {error}");
+                Self::wait(std::time::Duration::from_secs(1));
+                return Ok(false);
+            }
+        }
         if self.presenter.is_suspended() {
             // The surface was lost.
             self.presenter.resume(&self.gpu, window)?;
@@ -823,13 +872,31 @@ impl Host {
             if let Some(game) = &self.game { Self::wait(game.time_until_update()); }
             return Ok(false);
         }
+        // A device lost since the frame began is replaced at the next.
+        if self.loss.reason().is_some() {
+            return Ok(false);
+        }
         let Some(frame) = self.presenter.acquire(&self.gpu, window)? else {
             return Ok(false);
         };
         marks[3] = Instant::now();
         let output = frame.texture.create_view(&Default::default());
-        self.view
-            .render(&self.gpu, &output, self.start.elapsed().as_secs_f32())?;
+        let rendered = self.view.render(&self.gpu, &output, self.start.elapsed().as_secs_f32());
+        if std::mem::take(&mut self.lose_device) {
+            // As a driver reset takes it, while the frame is drawn: the
+            // device fails what is asked of it from now on (the frame's
+            // present too) and tells its loss at once. (Destroyed, it would
+            // tell only from its next wait, which takes back the frame's
+            // swapchain semaphores that a lost device keeps.)
+            self.gpu.device.destroy();
+            self.loss.lose("lose_device");
+        }
+        // Drawn as the device was lost: not presented, drawn again on the
+        // next device.
+        if self.loss.reason().is_some() {
+            return Ok(false);
+        }
+        rendered?;
         if let Some(path) = screenshot {
             let pixels = read_rgba8(&self.gpu.device, &self.gpu.queue, &frame.texture);
             save_png(path, self.presenter.size(), &pixels)?;
