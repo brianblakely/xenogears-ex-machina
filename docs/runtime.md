@@ -10539,17 +10539,31 @@ or toggled, then turned: [First-person
 inspection](#first-person-inspection)),
 `import_disc {path}` (the launcher's path), `bios_import {path}` (Import
 BIOS's: kept beside the settings for every boot and given to the running
-game) and `app {request}` (the panel's and the bindings' operations as they
+game), `app {request}` (the panel's and the bindings' operations as they
 run them, the file pickers and Toggle first-person view refused: [Saves and time
-controls](#saves-and-time-controls)); nothing passes through the window
-system. With `--xr` the headset session answers the same commands but
+controls](#saves-and-time-controls)) and `lose_device` (the GPU device
+goes while the next frame is drawn, as a driver reset takes it); nothing
+passes through the window system.
+A lost GPU device (a driver reset or update, a GPU hang: wgpu tells only
+its lost callback, `xem_host::DeviceLoss`) is replaced as the web page
+replaces its canvas's: the desktop opens a new device and swapchain on the
+window, as at the start, and `View::replace_gpu` makes again what the lost
+one held (the panel as a new Slint window as it was; the renderer, which
+draws the game again from its whole VRAM), while the game plays on; while
+no device opens it tries again each second. The frame drawn as the device
+went is not presented, and wgpu 30 panics dropping that swapchain, whose
+semaphores the frame still holds (gfx-rs/wgpu#9277, fixed in wgpu 31):
+`Presenter` drops its surface past that panic (issue #116, a Windows
+desktop that closed with it). With `--xr` the headset session answers the same commands but
 `import_disc` (`xem_host::Control` and `SettingsService::command` serve
 both), its `app` Recenter recentring the view.
 `xem-desktop/tests/control.rs` runs the desktop itself on weston's headless
 backend with lavapipe (local, disc 1), changes the gameplay options
 through `settings_apply` ([Gameplay options](#gameplay-options)), holds
 rewind, retries card writes and reads the storage line through `app` and
-`status`, and looks around field 30 by `first_person`.
+`status`, looks around field 30 by `first_person`, and loses the device by
+`lose_device` while a frame is drawn: the run presents its frames to the
+last on a new device and ends well.
 `--script LOG` plays a session log instead of the player's input (its pad
 states replace the keyboard's) and `--exit-at-frame N` prints the memory hash
 when the game has run N frames and exits: the slice's logs end at their native

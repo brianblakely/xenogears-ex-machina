@@ -22,6 +22,8 @@
 //! Scripts take the window's picture (`--exit-after-frames N --screenshot`):
 //! the run ends once its Nth frame is presented, the picture written, on a
 //! display far faster than the game too.
+//! A GPU device lost while a frame is drawn (`lose_device`) is replaced:
+//! the run presents its frames to the last on a new device and ends well.
 //! Local only: it needs the user's disc 1, a game module build and weston
 //! and lavapipe (nix/runtime's shell).
 //!
@@ -114,11 +116,15 @@ struct Desktop {
 
 impl Desktop {
     fn launch(display: &Display, disc: &Path, lavapipe: &str) -> Desktop {
-        let mut child = desktop(display, disc, lavapipe)
+        Desktop::spawn(desktop(display, disc, lavapipe).stderr(Stdio::null()))
+    }
+
+    /// `command --control`, its stdin and stdout the channel.
+    fn spawn(command: &mut Command) -> Desktop {
+        let mut child = command
             .arg("--control")
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())
-            .stderr(Stdio::null())
             .spawn()
             .expect("xem-desktop starts");
         let input = child.stdin.take().expect("stdin");
@@ -330,4 +336,46 @@ fn the_desktops_screenshot_is_taken_however_fast_the_display_refreshes() {
         assert!(status.success(), "{frames} frames: {status}");
         assert!(picture.is_file(), "{frames} frames: the run ended without its picture");
     }
+}
+
+/// The GPU device can go as the game plays (a driver reset or update, a GPU
+/// hang): a Windows desktop closed after 614 s, panicking as it dropped its
+/// surface (issue #116), its device lost while a frame was drawn, which
+/// left that frame acquired (gfx-rs/wgpu#9277). Taken the same way
+/// (`lose_device`), the device is replaced: the window draws on a new one
+/// and the game plays on, the run presenting its frames to the last, its
+/// picture written, and ending well.
+#[test]
+fn the_desktop_draws_on_a_new_device_when_its_gpu_device_is_lost() {
+    let Some(disc) = disc() else {
+        eprintln!("skipping: no disc 1 (set XEM_DISC1)");
+        return;
+    };
+    let (Ok(lavapipe), true) = (std::env::var("XEM_LAVAPIPE_ICD"), Command::new("weston").arg("--version").output().is_ok()) else {
+        eprintln!("skipping: no weston or lavapipe (run in nix/runtime's shell)");
+        return;
+    };
+    let display = Display::start("device-loss", &lavapipe);
+    let picture = display.root.join("after.png");
+    let mut desktop = Desktop::spawn(
+        desktop(&display, &disc, &lavapipe)
+            .arg("--exit-after-frames").arg("240")
+            .arg("--screenshot").arg(&picture)
+            .stderr(Stdio::piped()),
+    );
+    desktop.status_after(0, 30);
+    assert!(desktop.send(json!({"cmd": "lose_device"}))["status"].is_string());
+    let began = Instant::now();
+    let status = loop {
+        if let Some(status) = desktop.child.try_wait().expect("the run's status") {
+            break status;
+        }
+        assert!(began.elapsed() < Duration::from_secs(120), "the run presented no more frames after the device was lost");
+        std::thread::sleep(Duration::from_millis(50));
+    };
+    let mut log = String::new();
+    std::io::Read::read_to_string(&mut desktop.child.stderr.take().expect("stderr"), &mut log).expect("the run's log");
+    assert!(status.success(), "{status}: {log}");
+    assert!(log.contains("the GPU device was lost"), "the device was lost and replaced: {log}");
+    assert!(picture.is_file(), "the run ended without its picture: {log}");
 }

@@ -29,6 +29,7 @@ pub use operations::agent_request;
 use sdl3_sys::everything::*;
 use std::cell::{Cell, RefCell};
 use std::rc::Rc;
+use std::sync::{Arc, OnceLock};
 use std::time::Instant;
 use xem_render::ps1::{GameView, HostClass, ViewConfig};
 use xem_render::subtitles::SubtitleLayer;
@@ -161,6 +162,46 @@ pub fn open_gpu(
     Ok((gpu, surface))
 }
 
+/// Whether a device was lost (a driver reset or update, a GPU hang): wgpu
+/// tells only the device's lost callback, and drops the errors of what is
+/// asked of the device afterwards. The host then draws on a new device.
+#[derive(Clone, Default)]
+pub struct DeviceLoss(Arc<OnceLock<String>>);
+
+impl DeviceLoss {
+    /// Follows `device`, taking its lost callback.
+    pub fn watch(device: &wgpu::Device) -> Self {
+        let loss = Self::default();
+        let lost = loss.clone();
+        device.set_device_lost_callback(move |kind, message| lost.lose(&format!("{kind:?}: {message}")));
+        loss
+    }
+
+    /// Why the device was lost, once it was.
+    pub fn reason(&self) -> Option<&str> {
+        self.0.get().map(String::as_str)
+    }
+
+    /// The host took the device away itself, for `reason`.
+    pub fn lose(&self, reason: &str) {
+        let _ = self.0.set(reason.to_owned());
+    }
+}
+
+/// Drops `surface`. wgpu 30 panics dropping a surface whose last frame was
+/// drawn as its device was lost: the frame's present fails, leaving it
+/// acquired, and the swapchain's semaphores are still the frame's
+/// (gfx-rs/wgpu#9277, fixed in wgpu 31, which Slint's `unstable-wgpu-30`
+/// keeps out; issue #116: a Windows desktop closed with that panic). The
+/// panic comes after the swapchain is destroyed and leaves only those
+/// semaphores, so it is caught, and not printed.
+fn drop_surface(surface: wgpu::Surface<'static>) {
+    let hook = std::panic::take_hook();
+    std::panic::set_hook(Box::new(|_| {}));
+    let _ = std::panic::catch_unwind(std::panic::AssertUnwindSafe(move || drop(surface)));
+    std::panic::set_hook(hook);
+}
+
 /// Configures `surface`, returning wgpu's error rather than raising it as
 /// uncaptured (which ends the run): Android can take the native window away
 /// between a check and the configuration, as when it pauses or recreates the
@@ -256,21 +297,24 @@ impl Presenter {
                     .as_ref()
                     .is_some_and(|surface| surface.get_capabilities(&gpu.adapter).formats.is_empty());
             if gone || self.surface.as_ref().is_some_and(|surface| configure(gpu, surface, &self.config).is_err()) {
-                self.surface = None;
+                self.suspend();
             }
         }
         true
     }
 
-    /// Drops the surface (the native window is going away).
+    /// Drops the surface (the native window is going away, or the device
+    /// it presented with: [`DeviceLoss`]).
     pub fn suspend(&mut self) {
-        self.surface = None;
+        if let Some(surface) = self.surface.take() {
+            drop_surface(surface);
+        }
     }
 
     /// Recreates the surface on the window's current native window, at its
     /// current size and the same format. On failure it stays suspended.
     pub fn resume(&mut self, gpu: &Gpu, window: &sdl::Window) -> Result<(), String> {
-        self.surface = None;
+        self.suspend();
         let native = window.native_surface();
         let surface = create_surface(&gpu.instance, window)?;
         if !surface
@@ -301,7 +345,7 @@ impl Presenter {
         window: &sdl::Window,
     ) -> Result<Option<wgpu::SurfaceTexture>, String> {
         if window.native_surface() != self.native {
-            self.surface = None;
+            self.suspend();
         }
         let Some(surface) = &self.surface else {
             return Ok(None);
@@ -311,7 +355,7 @@ impl Presenter {
             wgpu::CurrentSurfaceTexture::Suboptimal(frame) => {
                 drop(frame);
                 if configure(gpu, surface, &self.config).is_err() {
-                    self.surface = None;
+                    self.suspend();
                 }
                 None
             }
@@ -319,18 +363,24 @@ impl Presenter {
             wgpu::CurrentSurfaceTexture::Outdated => {
                 self.resize(gpu, window);
                 if self.surface.as_ref().is_some_and(|surface| configure(gpu, surface, &self.config).is_err()) {
-                    self.surface = None;
+                    self.suspend();
                 }
                 None
             }
             wgpu::CurrentSurfaceTexture::Lost => {
-                self.surface = None;
+                self.suspend();
                 None
             }
             wgpu::CurrentSurfaceTexture::Validation => {
                 return Err("surface validation error".into());
             }
         })
+    }
+}
+
+impl Drop for Presenter {
+    fn drop(&mut self) {
+        self.suspend();
     }
 }
 
@@ -573,6 +623,50 @@ impl View {
             app_keys_latched: KeyLatch::default(),
             game_keys_latched: KeyLatch::default(),
         })
+    }
+
+    /// Draws on `gpu`, the device that replaces a lost one ([`DeviceLoss`]),
+    /// into `format` targets of `target_size` pixels at `scale`: what the
+    /// lost device held is made again on it. The renderer starts afresh,
+    /// drawing the game from its whole VRAM (a first-person view ends);
+    /// the panel is a new Slint window with this view's callbacks and its
+    /// section, Disc group, error bar and Achievements as they were, a host
+    /// setting its own callbacks and offers on it again ([`Self::ui`]).
+    /// Everything else of the view stays.
+    pub fn replace_gpu(
+        &mut self,
+        gpu: &Gpu,
+        format: wgpu::TextureFormat,
+        target_size: (u32, u32),
+        scale: f32,
+    ) -> Result<(), String> {
+        let mut fresh = Self::new(gpu, format, target_size, scale, self.settings.clone(), self.panel_visible())?;
+        let (old, new) = (self.ui.component(), fresh.ui.component());
+        new.set_selected_section(old.get_selected_section());
+        new.set_disc_status(old.get_disc_status());
+        new.set_error(old.get_error());
+        if let Some(achievements) = &self.achievements {
+            achievements.attach(&fresh.ui);
+        }
+        // The new panel's callbacks reach the fresh view's flags, which
+        // take over this one's.
+        fresh.quit.set(self.quit.get());
+        fresh.app_requests.borrow_mut().append(&mut self.app_requests.borrow_mut());
+        std::mem::swap(&mut self.panel_visible, &mut fresh.panel_visible);
+        std::mem::swap(&mut self.quit, &mut fresh.quit);
+        std::mem::swap(&mut self.app_requests, &mut fresh.app_requests);
+        std::mem::swap(&mut self.ui, &mut fresh.ui);
+        std::mem::swap(&mut self.frame_rate, &mut fresh.frame_rate);
+        std::mem::swap(&mut self.scene, &mut fresh.scene);
+        std::mem::swap(&mut self.compositor, &mut fresh.compositor);
+        std::mem::swap(&mut self.game_view, &mut fresh.game_view);
+        std::mem::swap(&mut self.renderer, &mut fresh.renderer);
+        std::mem::swap(&mut self.subtitles, &mut fresh.subtitles);
+        std::mem::swap(&mut self.atlas, &mut fresh.atlas);
+        self.game_image = None;
+        self.game_frame = None;
+        self.target_size = target_size;
+        Ok(())
     }
 
     /// RetroAchievements for this host (desktop, Android): the account is
