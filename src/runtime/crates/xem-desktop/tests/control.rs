@@ -24,6 +24,8 @@
 //! display far faster than the game too.
 //! A GPU device lost while a frame is drawn (`lose_device`) is replaced:
 //! the run presents its frames to the last on a new device and ends well.
+//! A disc the game does not play ends the start with exit status 2, saying
+//! what it is (synthetic images: no user disc needed).
 //! Local only: it needs the user's disc 1, a game module build and weston
 //! and lavapipe (nix/runtime's shell).
 //!
@@ -378,4 +380,86 @@ fn the_desktop_draws_on_a_new_device_when_its_gpu_device_is_lost() {
     assert!(status.success(), "{status}: {log}");
     assert!(log.contains("the GPU device was lost"), "the device was lost and replaced: {log}");
     assert!(picture.is_file(), "the run ended without its picture: {log}");
+}
+
+/// A raw MODE2/2352 image whose SYSTEM.CNF boots `program`, four bytes of no
+/// game: its volume descriptor at sector 16, the root directory at 18,
+/// SYSTEM.CNF at 19 and the program at 20.
+fn image_booting(program: &str) -> Vec<u8> {
+    use xem_disc::sector::{FORM1_DATA_SIZE, Subheader, build_mode2_sector, submode};
+    fn record(name: &[u8], lba: u32, size: u32, directory: bool) -> Vec<u8> {
+        let mut record = vec![0u8; 33 + name.len() + (name.len() + 1) % 2];
+        record[0] = record.len() as u8;
+        record[2..6].copy_from_slice(&lba.to_le_bytes());
+        record[10..14].copy_from_slice(&size.to_le_bytes());
+        record[25] = if directory { 2 } else { 0 };
+        record[32] = name.len() as u8;
+        record[33..33 + name.len()].copy_from_slice(name);
+        record
+    }
+    let cnf = format!("BOOT = cdrom:\\{program};1\r\n");
+    let mut data = vec![[0u8; FORM1_DATA_SIZE]; 21];
+    data[16][..6].copy_from_slice(b"\x01CD001");
+    data[16][156..190].copy_from_slice(&record(&[0], 18, 2048, true));
+    let root = [
+        record(&[0], 18, 2048, true),
+        record(&[1], 18, 2048, true),
+        record(b"SYSTEM.CNF;1", 19, cnf.len() as u32, false),
+        record(format!("{program};1").as_bytes(), 20, 4, false),
+    ]
+    .concat();
+    data[18][..root.len()].copy_from_slice(&root);
+    data[19][..cnf.len()].copy_from_slice(cnf.as_bytes());
+    data[20][..4].copy_from_slice(b"none");
+    let subheader = Subheader { file: 0, channel: 0, submode: submode::DATA, coding: 0 };
+    data.iter().enumerate().flat_map(|(lba, data)| build_mode2_sector(lba as u32, subheader, data)).collect()
+}
+
+/// Players' RecompLauncher closed the desktop "with code 1" at once
+/// (issues #118 and #119): their Disc 1 was not one the game plays. Such a
+/// disc ends the start with exit status 2, which RecompLauncher explains
+/// to its player (packaging/recomplauncher.json's exit_codes), the log
+/// naming the image and saying what it is: a North American disc whose
+/// boot program a patch changed, or another disc. An image that is not
+/// there is no such verdict: it ends the start with 1.
+#[test]
+fn a_disc_the_game_does_not_play_ends_the_start_with_status_2_saying_what_it_is() {
+    let (Ok(lavapipe), true) = (std::env::var("XEM_LAVAPIPE_ICD"), Command::new("weston").arg("--version").output().is_ok()) else {
+        eprintln!("skipping: no weston or lavapipe (run in nix/runtime's shell)");
+        return;
+    };
+    let display = Display::start("refused", &lavapipe);
+    let start = |disc: &Path| {
+        let mut child = desktop(&display, disc, &lavapipe).stdout(Stdio::null()).stderr(Stdio::piped()).spawn().expect("xem-desktop starts");
+        let mut stderr = child.stderr.take().expect("stderr");
+        let log = std::thread::spawn(move || {
+            let mut log = String::new();
+            std::io::Read::read_to_string(&mut stderr, &mut log).expect("the run's log");
+            log
+        });
+        let began = Instant::now();
+        let status = loop {
+            if let Some(status) = child.try_wait().expect("the run's status") {
+                break status;
+            }
+            if began.elapsed() > Duration::from_secs(60) {
+                let _ = child.kill();
+                panic!("{} started the game", disc.display());
+            }
+            std::thread::sleep(Duration::from_millis(50));
+        };
+        (status.code(), log.join().expect("the run's log"))
+    };
+    for (program, says) in [
+        ("SLUS_006.64", "Xenogears (USA) disc 1 changed from the release: its boot program SLUS_006.64;1 has SHA-256"),
+        ("SLUS_999.99", "not Xenogears (USA) disc 1 or 2 (SLUS-00664, SLUS-00669): its boot program is SLUS_999.99;1"),
+    ] {
+        let image = display.root.join(format!("{program}.bin"));
+        std::fs::write(&image, image_booting(program)).expect("the image written");
+        let (code, log) = start(&image);
+        assert_eq!(code, Some(2), "{log}");
+        assert!(log.contains(&format!("xem-desktop: {}: {says}", image.display())), "{log}");
+    }
+    let (code, log) = start(&display.root.join("gone.chd"));
+    assert_eq!(code, Some(1), "an image that is not there: {log}");
 }

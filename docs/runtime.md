@@ -548,10 +548,18 @@ since decoding a whole CHD to hash its track takes most of a minute. The
 CHDs in `discs/` are those CHDs: their decoded tracks and their extracted
 `.bin`s hash to Redump's values (`xem-disc/tests/user_discs.rs`). A
 2048-byte-sector ISO, which keeps none of the XA audio and movie sectors, is
-refused with a hint; a disc that is not Xenogears is identified as such
-and not booted. Native boot (`xem_game::boot`) verifies the disc it boots
-and the discs beside it, Android each import on its worker thread, and the
-browser each import in a `verifying` stage that reads ahead 4 MiB at a time.
+refused with a hint; any other disc is identified and not booted, its refusal
+saying what it is (`Identification::known`): the Japanese release's disc (which
+gives only its text and media beside the North American ones,
+[Japanese](#japanese)), a North American disc whose boot program is not the
+release's (as a translation patch or another mod leaves it; the game has its own
+[Languages](#languages)) or another disc, with its boot program and that
+program's SHA-256. `xem-desktop` started with a disc it does not play (`--disc`:
+one refused for what it holds, not one that cannot be read) exits with status 2,
+which RecompLauncher explains to its player ([releases.md](releases.md)). Native
+boot (`xem_game::boot`) verifies the disc it boots and the discs beside it,
+Android each import on its worker thread, and the browser each import in a
+`verifying` stage that reads ahead 4 MiB at a time.
 
 **The disc changer.** The game asks for its other disc in three places
 (`menu_cd_ask_for_disc`): the story's disc change at the end of disc 1 (menu
@@ -10370,8 +10378,9 @@ without `--bios` the BIOS image Import BIOS keeps beside the settings, if
 any; the test scene without a disc), placed by the presentation settings, under the
 Slint settings panel (Escape or a gamepad's Back+Start toggles it). The
 panel is the launcher too: Saves' Import disc… opens SDL's file dialog and
-plays the chosen disc (CHD, cue sheet or Redump-verified ISO), or gives it
-to a running game's disc changer.
+plays the chosen disc (a CHD, a cue sheet with its `.bin`, a `.bin` or a raw
+`.iso`, as `--disc` takes; [Discs](#discs)), or gives it to a running game's
+disc changer.
 The panel (`xem-ui/ui/settings.slint`) lists its sections in a sidebar at
 560 logical pixels wide and more, else in a strip of tabs above the section
 (the strip labels Achievements "Cheevos" under its trophy). Either scrolls

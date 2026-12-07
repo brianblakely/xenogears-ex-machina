@@ -3,18 +3,25 @@
   "format": 1,
   "name": "Xenogears: Ex Machina",
   "repo": "brianblakely/xenogears-ex-machina",
-  "game": {
-    "kind": "iso",
-    "label": "Your disc image of Xenogears (USA) Disc 1, SLUS-00664, original or Greatest Hits: a .chd, a .cue with its .bin, or a raw 2352-byte .iso. Keep Disc 2 in the same folder; the game finds it there when it asks for it.",
-    "check": { "iso9660": "SLUS_006.64", "ids": ["SLUS-00664"] },
-    "dumps": [
-      { "name": "USA Disc 1", "size": 718738272, "crc32": "c75e45ff" }
-    ]
-  },
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your disc image of Xenogears (USA) Disc 1, SLUS-00664, original or Greatest Hits: a .chd, a .cue with its .bin, or a raw 2352-byte .iso. Keep Disc 2 in the same folder; the game finds it there when it asks for it.",
+      "help": "The disc as released: one a translation patch or another mod changed doesn't play. The game has its own languages, in its Gameplay settings.",
+      "formats": [{ "type": "file", "extensions": ["chd", "cue", "bin", "iso"] }],
+      "check": { "ids": ["SLUS-00664"] },
+      "dumps": [
+        { "name": "USA Disc 1", "size": 718738272, "crc32": "c75e45ff" }
+      ]
+    }
+  ],
   "start": {
     "program": ["xem-desktop.exe", "Xenogears Ex Machina.app/Contents/MacOS/xem-desktop", "xem-desktop", "xenogears-ex-machina.AppImage"],
-    "args": ["--disc", "{game}"],
+    "args": ["--disc", "{input:game}"],
     "env": { "XEM_DATA_DIR": "{data}" }
+  },
+  "exit_codes": {
+    "2": "Your Disc 1 image isn't one the game plays. It needs Xenogears (USA) Disc 1 (SLUS-00664) as released, Redump's dump: a .chd, a .cue with its .bin, or a raw 2352-byte .iso. A copy a translation patch or another mod changed doesn't play; the game has its own languages, in its Gameplay settings. The log says what your image is. Pick your copy again on the game's page."
   },
   "saves": ["{data}/cards", "{data}/saves", "{data}/settings.json"],
   "config": [

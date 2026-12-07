@@ -32,6 +32,15 @@ impl KnownDisc {
         }
     }
 
+    /// Its boot program's name on the disc, as SYSTEM.CNF names it (without
+    /// the `;1` version).
+    fn boot_name(self) -> &'static str {
+        match self {
+            KnownDisc::Disc1 => "SLUS_006.64",
+            KnownDisc::Disc2 => "SLUS_006.69",
+        }
+    }
+
     /// SHA-256 of the disc's boot program.
     pub fn executable_sha256(self) -> [u8; 32] {
         match self {
@@ -313,6 +322,41 @@ pub struct Identification {
     pub disc: Option<KnownDisc>,
 }
 
+impl Identification {
+    /// The known disc it is, or why the game does not play it, naming its
+    /// boot program and that program's SHA-256: the Japanese release's
+    /// disc, which gives only its text and media beside the North American
+    /// discs; a North American disc whose boot program is not the
+    /// release's, as a translation patch or another mod leaves it (the game
+    /// has its own languages); or any other disc.
+    pub fn known(&self) -> Result<KnownDisc> {
+        if let Some(disc) = self.disc {
+            return Ok(disc);
+        }
+        let name = self.boot_path.rsplit(['\\', '/']).next().unwrap_or_default();
+        let name = name.split(';').next().unwrap_or_default();
+        let changed = [KnownDisc::Disc1, KnownDisc::Disc2].into_iter().find(|disc| disc.boot_name().eq_ignore_ascii_case(name));
+        let (path, sha256) = (&self.boot_path, hex(&self.sha256));
+        Err(format_error(match (japanese_disc(self), changed) {
+            (Some(number), _) => format!(
+                "the Japanese release's disc {number} (SLPS-0116{}), which the game does not start from: it plays \
+                 the North American discs (SLUS-00664, SLUS-00669), taking the Japanese text, movies and voices \
+                 from the Japanese discs beside them",
+                number - 1
+            ),
+            (None, Some(disc)) => format!(
+                "Xenogears (USA) disc {} changed from the release: its boot program {path} has SHA-256 {sha256}, \
+                 not the release's, as a translation patch or another mod leaves it. The game plays only the disc \
+                 as released: use an unpatched image (the game's own languages are in its Gameplay settings)",
+                disc.number()
+            ),
+            (None, None) => format!(
+                "not Xenogears (USA) disc 1 or 2 (SLUS-00664, SLUS-00669): its boot program is {path} (SHA-256 {sha256})"
+            ),
+        }))
+    }
+}
+
 /// Identify a PlayStation disc by its boot program.
 pub fn identify(source: &mut dyn SectorSource) -> Result<Identification> {
     let cnf = iso_find(source, "SYSTEM.CNF")?
@@ -373,6 +417,27 @@ mod tests {
         assert!(verification.progress() > 0.0, "it went on from where it waited");
         assert_eq!(hex(&KnownDisc::Disc1.track_sha1())[..8], *"12db8ccb");
         assert_eq!(hex(&KnownDisc::Disc2.chd_raw_sha1())[..8], *"de365ba5");
+    }
+
+    #[test]
+    fn a_disc_the_game_does_not_play_is_said_for_what_it_is() {
+        let known = |boot_path: &str, sha256: [u8; 32]| {
+            Identification { boot_path: boot_path.into(), boot_lba: 24, executable: Vec::new(), sha256, disc: KnownDisc::from_sha256(&sha256) }
+                .known()
+                .map_err(|error| error.to_string())
+        };
+        assert_eq!(known("SLUS_006.69;1", KnownDisc::Disc2.executable_sha256()), Ok(KnownDisc::Disc2));
+        let japanese = known("SLPS_011.61;1", hex32("80a04c38ac283664fbf0337feaf9c23e918370c2529d5d548d69ef7476339603")).unwrap_err();
+        assert!(japanese.starts_with("the Japanese release's disc 2 (SLPS-01161), which the game does not start from"), "{japanese}");
+        // A North American boot program by its name, whatever its case and
+        // version, that is not the release's: a patch changed it.
+        for path in ["SLUS_006.64;1", "slus_006.64"] {
+            let changed = known(path, [0xAB; 32]).unwrap_err();
+            assert!(changed.starts_with(&format!("Xenogears (USA) disc 1 changed from the release: its boot program {path} has SHA-256 abab")), "{changed}");
+            assert!(changed.contains("use an unpatched image"), "{changed}");
+        }
+        let other = known("GAME\\MAIN.EXE;1", [0; 32]).unwrap_err();
+        assert_eq!(other, format!("not Xenogears (USA) disc 1 or 2 (SLUS-00664, SLUS-00669): its boot program is GAME\\MAIN.EXE;1 (SHA-256 {})", "0".repeat(64)));
     }
 
     #[test]

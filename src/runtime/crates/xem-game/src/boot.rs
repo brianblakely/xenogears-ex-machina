@@ -40,7 +40,7 @@ pub struct BootOptions {
 
 pub fn boot(disc: &Path, options: &BootOptions) -> Result<(Session<NativeModule>, Identification), Box<dyn Error>> {
     let mut source = xem_disc::open_path(disc)?;
-    let known = xem_disc::identify(source.as_mut())?.disc.ok_or("not a known Xenogears disc")?;
+    let known = xem_disc::identify(source.as_mut())?.known()?;
     xem_disc::verify(source.as_mut(), known)?;
     let (mut session, identity) = boot_source(source, options)?;
     let mut us: [Option<std::path::PathBuf>; 2] = [None, None];
@@ -92,7 +92,7 @@ pub fn boot_source(
     options: &BootOptions,
 ) -> Result<(Session<NativeModule>, Identification), Box<dyn Error>> {
     let identity = xem_disc::identify(source.as_mut())?;
-    identity.disc.ok_or("not a known Xenogears disc")?;
+    identity.known()?;
     let header = exe::parse(&identity.executable)?;
 
     let mut runtime = Runtime::new(NativeModule::new());
