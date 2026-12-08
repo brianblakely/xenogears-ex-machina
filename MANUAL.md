@@ -35,7 +35,10 @@ CHD and BIN/CUE images work. Keep a CUE file together with all of its track
 files, and choose the CUE file when importing. Some files ending in `.iso`
 also work, but they must be complete raw disc images. If the app rejects an
 image, check that it is the supported edition and includes the disc's audio
-and movies. Changing its filename won't fix an unsupported image.
+and movies. Changing its filename won't fix an unsupported image. An image
+changed by a translation patch or another mod isn't supported either: use
+your unpatched disc, and choose the game's language in **Settings →
+Gameplay** instead.
 
 You don't need a PlayStation BIOS to play.
 

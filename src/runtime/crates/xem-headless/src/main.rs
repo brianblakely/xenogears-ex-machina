@@ -131,7 +131,7 @@ fn run(options: &Options) -> Result<(), Box<dyn std::error::Error>> {
         audio_output: options.wav.is_some(),
     };
     let (mut session, identity) = xem_game::boot(&options.disc, &boot)?;
-    let known = identity.disc.ok_or("not a known Xenogears disc")?;
+    let known = identity.known()?;
     eprintln!("disc {} ({}), {}", known.number(), known.serial(), identity.boot_path);
     if options.cd_trace {
         session.runtime.services().cd.sector_log = Some(Vec::new());

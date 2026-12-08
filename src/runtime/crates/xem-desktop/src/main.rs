@@ -17,8 +17,9 @@ struct Options {
     exit_after_frames: Option<u64>,
     screenshot: Option<PathBuf>,
     show_settings: bool,
-    /// The user's disc (a CHD, a cue or bin, or a Redump-verified ISO): play
-    /// the game, the other disc beside it serving its disc changes.
+    /// The user's disc (Redump's dump as a CHD, a cue sheet with its .bin, a
+    /// .bin or a raw 2352-byte ISO): play the game, the other disc beside it
+    /// serving its disc changes.
     disc: Option<PathBuf>,
     cards: Option<PathBuf>,
     bios: Option<PathBuf>,
@@ -181,8 +182,10 @@ fn options() -> Result<Options, String> {
                     "xem-desktop [--disc DISC [--cards DIR] [--bios FILE] [--script LOG] \
                      [--exit-at-frame N] [--load-state FILE] [--save-state-at N:FILE] [--xr [--xr-pause N,M] [--xr-capture DIR [--xr-capture-at N,...]] [--xr-hands N:GESTURE,...] [--xr-recenter-at N,...] [--xr-lose-tracking N,M] \
                      [--xr-pad N:BUTTONS[@panel:X/Y],...] [--xr-stick N:X/Y,...]]] [--show-settings] [--exit-after-frames N] [--screenshot out.png] [--control]\n\
-                     DISC is a CHD, a cue sheet or a Redump-verified ISO; the game's other disc, \
-                     when it is beside it, goes in when the game asks for it.\n\
+                     DISC is Redump's dump of Xenogears (USA) as a CHD, a cue sheet with its .bin, a .bin \
+                     or a raw 2352-byte .iso; the game's other disc, when it is beside it, goes in when the \
+                     game asks for it. A disc the game does not play (another, one a patch changed, not \
+                     Redump's dump) ends the start with exit status 2, saying what it is.\n\
                      --xr plays in an OpenXR headset on a virtual screen: the controllers are the \
                      game bindings' gamepad, hands gesture (overhand grab Pause, prayer hands Settings, \
                      pinch to walk, thumb taps and swipes), the left menu button toggles Settings; \
@@ -257,10 +260,37 @@ fn options() -> Result<Options, String> {
     Ok(options)
 }
 
+/// The exit status when the disc the app starts with (`--disc`) is not one
+/// the game plays: another disc, one a patch changed, an image that is not
+/// Redump's dump or not a raw one (xem_disc's verdicts on what it holds).
+/// RecompLauncher tells its player what to pick instead
+/// (packaging/recomplauncher.json's `exit_codes`); any other failure exits
+/// with 1.
+#[cfg(has_game_module)]
+const DISC_REFUSED: i32 = 2;
+
+/// Why the app stopped: what it says, and the status it exits with.
+struct Failure {
+    message: String,
+    status: i32,
+}
+
+impl From<String> for Failure {
+    fn from(message: String) -> Self {
+        Failure { message, status: 1 }
+    }
+}
+
+impl From<&str> for Failure {
+    fn from(message: &str) -> Self {
+        message.to_string().into()
+    }
+}
+
 fn main() {
-    if let Err(message) = options().and_then(run) {
-        eprintln!("xem-desktop: {message}");
-        std::process::exit(1);
+    if let Err(failure) = options().map_err(Failure::from).and_then(run) {
+        eprintln!("xem-desktop: {}", failure.message);
+        std::process::exit(failure.status);
     }
 }
 
@@ -275,7 +305,7 @@ fn open_settings() -> SettingsService {
     })
 }
 
-fn run(mut options: Options) -> Result<(), String> {
+fn run(mut options: Options) -> Result<(), Failure> {
     // Under RecompLauncher, what an earlier release kept elsewhere moves into its data folder first.
     if let Err(message) = xem_storage::move_into_launcher_data() {
         eprintln!("xem-desktop: {message}");
@@ -307,7 +337,7 @@ fn run(mut options: Options) -> Result<(), String> {
     if fullscreen {
         window.set_fullscreen(true);
     }
-    let result = Host::new(&window, &options, settings, fullscreen).and_then(|mut host| host.run(&window, &options));
+    let result = Host::new(&window, &options, settings, fullscreen).and_then(|mut host| host.run(&window, &options).map_err(Failure::from));
     drop(window);
     drop(sdl);
     result
@@ -381,7 +411,7 @@ impl Stats {
 }
 
 #[cfg(all(has_game_module, not(target_os = "macos")))]
-fn run_xr(options: &Options) -> Result<(), String> {
+fn run_xr(options: &Options) -> Result<(), Failure> {
     let _sdl = sdl::Sdl::init_without_video()?;
     let disc = options.disc.as_deref().ok_or("--xr needs --disc")?;
     let mut game = open_game(options, disc)?;
@@ -412,22 +442,22 @@ fn run_xr(options: &Options) -> Result<(), String> {
         achievements: Some(xem_host::achievements::HostAchievements::new(FileStore::default_path().as_deref().and_then(std::path::Path::parent)).client()),
         control: options.control,
     };
-    xem_host::xr_play::run(&(), &play, settings, game).map(|_| ())
+    xem_host::xr_play::run(&(), &play, settings, game).map(|_| ()).map_err(Failure::from)
 }
 
 #[cfg(all(not(has_game_module), not(target_os = "macos")))]
-fn run_xr(_options: &Options) -> Result<(), String> {
+fn run_xr(_options: &Options) -> Result<(), Failure> {
     Err("this build has no game module (python3 tools/game_module.py builds it)".into())
 }
 
 #[cfg(target_os = "macos")]
-fn run_xr(_options: &Options) -> Result<(), String> {
+fn run_xr(_options: &Options) -> Result<(), Failure> {
     Err("native OpenXR is not supported on macOS; flat play uses Metal".into())
 }
 
 /// A build without the game module cannot play a disc.
 #[cfg(not(has_game_module))]
-fn open_game(_options: &Options, _disc: &std::path::Path) -> Result<Game, String> {
+fn open_game(_options: &Options, _disc: &std::path::Path) -> Result<Game, Failure> {
     Err("this build has no game module (python3 tools/game_module.py builds it)".into())
 }
 
@@ -452,7 +482,7 @@ fn frame_limit(options: &Options) -> Option<u64> {
 /// directory (Import BIOS; the storage line says why when it is not used),
 /// else the substitute glyphs.
 #[cfg(has_game_module)]
-fn open_game(options: &Options, disc: &std::path::Path) -> Result<Game, String> {
+fn open_game(options: &Options, disc: &std::path::Path) -> Result<Game, Failure> {
     let directory = FileStore::default_path().and_then(|p| p.parent().map(std::path::Path::to_path_buf));
     let cards = options.cards.clone().or_else(|| directory.as_ref().map(|d| d.join("cards")));
     if let Some(dir) = &cards {
@@ -465,7 +495,15 @@ fn open_game(options: &Options, disc: &std::path::Path) -> Result<Game, String> 
         audio_output: true,
         ..Default::default()
     };
-    let (session, identity) = xem_game::boot(disc, &boot).map_err(|e| e.to_string())?;
+    // A failure names the disc; xem_disc's verdict that the image is not
+    // one the game plays ends the start with DISC_REFUSED.
+    let (session, identity) = xem_game::boot(disc, &boot).map_err(|error| Failure {
+        status: match error.downcast_ref::<xem_disc::Error>() {
+            Some(xem_disc::Error::Format(_) | xem_disc::Error::OutOfRange { .. }) => DISC_REFUSED,
+            _ => 1,
+        },
+        message: format!("{}: {error}", disc.display()),
+    })?;
     eprintln!("xem-desktop: {}", identity.boot_path);
     let game = Game::new(session);
     if !game.has_audio() {
@@ -507,7 +545,7 @@ impl Host {
         options: &Options,
         settings: Rc<RefCell<SettingsService>>,
         fullscreen: bool,
-    ) -> Result<Self, String> {
+    ) -> Result<Self, Failure> {
         let usage = if options.screenshot.is_some() {
             wgpu::TextureUsages::COPY_SRC
         } else {
@@ -661,25 +699,26 @@ impl Host {
     /// game's disc changer. The outcome shows on the panel.
     fn play_disc(&mut self, path: &std::path::Path, options: &Options) -> Result<String, String> {
         let result = match &mut self.game {
+            // Its failures name the disc.
             None => open_game(options, path).map(|game| {
                 self.game = Some(game);
                 self.view.set_panel_visible(false);
                 format!("Playing {}", path.display())
-            }),
+            }).map_err(|failure| failure.message),
             Some(game) => (|| {
-                let mut source = xem_disc::open_path(path).map_err(|e| e.to_string())?;
-                let known = xem_disc::identify(source.as_mut()).map_err(|e| e.to_string())?.disc.ok_or("not a known Xenogears disc")?;
-                xem_disc::verify(source.as_mut(), known).map_err(|e| e.to_string())?;
+                let mut source = xem_disc::open_path(path)?;
+                let known = xem_disc::identify(source.as_mut())?.known()?;
+                xem_disc::verify(source.as_mut(), known)?;
                 game.add_disc(known.number(), source);
                 Ok(format!("Disc {} is in the changer for the game's disc changes.", known.number()))
-            })(),
+            })().map_err(|error: xem_disc::Error| format!("{}: {error}", path.display())),
         };
         match &result {
             Ok(text) => {
                 self.view.ui().set_disc_status(text);
                 self.view.ui().clear_operation_error();
             }
-            Err(error) => self.view.ui().set_operation_error(&format!("{}: {error}", path.display())),
+            Err(error) => self.view.ui().set_operation_error(error),
         }
         result
     }

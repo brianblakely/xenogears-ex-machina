@@ -1,0 +1,2 @@
+- RecompLauncher now sets the game up from a CHD of your Disc 1, as it does from a .cue with its .bin or an .iso. Before, it turned a CHD away, saying the image "isn't the release this recomp reads".
+- A disc image the game doesn't play, such as one changed by a translation patch, now says what it is and what to use instead, and RecompLauncher shows that rather than reporting a crash. The game's own languages are in **Settings → Gameplay**.

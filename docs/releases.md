@@ -98,19 +98,24 @@ the runtime discovers the other disc in that directory for disc transitions.
 
 The desktop downloads also carry `recomplauncher.json`
 (`packaging/recomplauncher.json`; inside the AppImage, at its root), with which
-[RecompLauncher](https://recomplauncher.com) installs the game, checks the
-player's Disc 1 image, starts `xem-desktop --disc IMAGE` (on Linux the
-AppImage's `AppRun`: the launcher unpacks AppImages) and edits a few keys of
-`settings.json`. The image stays where the player keeps it. The launcher
-passes its data folder, `recompdata` in the game's folder, as `XEM_DATA_DIR`:
-that is the app's folder described below, which the launcher's backups, cloud
-saves, Move and Uninstall look after. A start that bypasses the launcher
-(a desktop shortcut it made before, or the app started by hand) uses a
-`recompdata` it finds beside the executable, the AppImage or the `.app`.
-The first start with that folder moves in the settings, cards, states, BIOS
-and RetroAchievements sign-in an earlier release kept in the game's folder,
-or on Linux beside the executable of a release the launcher unpacked, where
-the folder doesn't hold its own. Disc images stay where they are.
+[RecompLauncher](https://recomplauncher.com) installs the game, takes the
+player's Disc 1 image in any of the formats the game reads (a CHD, a cue sheet
+with its `.bin`, a `.bin` or a raw `.iso`), starts `xem-desktop --disc IMAGE`
+(on Linux the AppImage's `AppRun`: the launcher unpacks AppImages) and edits a
+few keys of `settings.json`. The image stays where the player keeps it. The
+launcher refuses another disc by the serial its `SYSTEM.CNF` boots, which it
+reads from raw images only, not from inside a CHD; the game verifies the rest
+when it starts, and a disc it does not play ends the start with exit status 2,
+which the launcher explains to the player (`exit_codes`) instead of reporting a
+crash. The launcher passes its data folder, `recompdata` in the game's folder,
+as `XEM_DATA_DIR`: that is the app's folder described below, which the
+launcher's backups, cloud saves, Move and Uninstall look after. A start that
+bypasses the launcher (a desktop shortcut it made before, or the app started by
+hand) uses a `recompdata` it finds beside the executable, the AppImage or the
+`.app`. The first start with that folder moves in the settings, cards, states,
+BIOS and RetroAchievements sign-in an earlier release kept in the game's folder,
+or on Linux beside the executable of a release the launcher unpacked, where the
+folder doesn't hold its own. Disc images stay where they are.
 
 The supported images are North American `SLUS-00664` and `SLUS-00669` (original
 and Greatest Hits). Use CHD, BIN/CUE, or raw 2352-byte ISO images. A 2048-byte
