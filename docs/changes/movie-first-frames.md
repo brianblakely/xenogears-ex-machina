@@ -1,0 +1,1 @@
+- Fixed a flicker to the original, unenhanced picture for a frame early in a movie with **Enhanced movies** on.
