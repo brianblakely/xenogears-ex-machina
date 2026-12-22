@@ -408,14 +408,16 @@ game paused until you resume it.
 Find these in **Settings → Gameplay**. Each choice is saved for next time.
 
 - **Language — Game text:** **English**, the original, **English (Perfect
-  Works)**, **Português (Brasil)**, **Français**, **Italiano** or **Español**. It changes the game's dialogue, narration, item and ability
-  names and descriptions, shop and save messages, battle messages and
-  place names from the next text the game shows; a box already showing
-  text finishes it first, and a menu shows its commands in the language
-  it had when it opened. A few words the game draws as pictures stay in
-  English: the abbreviations LV, Exp, HP and EP, the battle screen's
-  command and gauge words (Attack, Defense, Time, Ap ...) and the save
-  titles on the file screens. Settings itself stays in English.
+  Works)**, **Português (Brasil)**, **Français**, **Italiano**, **Español**,
+  **Deutsch** or **简体中文** (Simplified Chinese; the browser lists it as
+  **Chinese (Simplified)**). It changes the game's dialogue, narration, item
+  and ability names and descriptions, shop and save messages, battle messages
+  and place names from the next text the game shows; a box already showing
+  text finishes it first, and a menu shows its commands in the language it
+  had when it opened. A few words the game draws as pictures stay in English:
+  the abbreviations LV, Exp, HP and EP, the battle screen's command and gauge
+  words (Attack, Defense, Time, Ap ...) and the save titles on the file
+  screens. Settings itself stays in English.
   **English (Perfect Works)** is the retranslation of the
   [Perfect Works Build](https://github.com/PWBuild-Team/Perfect_Works_Build)
   project (version 0.11.4): its script, names and terms, in the game as you

@@ -22,9 +22,9 @@
 //! after one); and the game's opening chapter, New Game to
 //! Fei's room, plays with the settings' defaults to the original's memory
 //! and with every scene option to the same story value through the same
-//! maps and battle. In each translation, Brazilian Portuguese, French, Italian and Spanish
-//! (docs/runtime.md, Languages), a window shows its message's translation
-//! and keeps it through a change of language, the next message taking the
+//! maps and battle. In each translation, Brazilian Portuguese, French, Italian,
+//! Spanish, German and Simplified Chinese (docs/runtime.md, Languages), a
+//! window shows its message's translation and keeps it through a change of language, the next message taking the
 //! new one; the timed scenes and the opening chapter reach the same ends,
 //! story values and messages as in English, the translations' pages taking
 //! only presses; the language is recorded, so a replay reaches the
@@ -42,7 +42,7 @@ use xem_core::action::GameAction;
 use xem_core::context::Context;
 use xem_core::control::Session;
 use xem_core::dialogue::Prompt;
-use xem_core::locale::Language;
+use xem_core::locale::{Image, Language};
 use xem_game::{NativeModule, boot};
 
 const MODE_FIELD_MAP_ID: u32 = 0x8004_F34C;
@@ -58,6 +58,9 @@ const WINDOW_SIZE: u32 = 0x498;
 const MOVIE_STOPPED: u32 = 0x800A_DB6C;
 const MOVIE_REQUESTED: u32 = 0x800A_DB70;
 const MOVIE_FRAME: u32 = 0x800B_06A0;
+
+/// The translations every runtime installs.
+static IMAGE: std::sync::LazyLock<Image> = std::sync::LazyLock::new(|| xem_core::locale::build().expect("the translations"));
 
 fn disc() -> Option<PathBuf> {
     let path = std::env::var_os("XEM_DISC1")
@@ -242,7 +245,7 @@ fn message(session: &mut Session<NativeModule>, i: u32) -> Option<u16> {
     }
     // Every language's entries translated alone: where each translation lies, and the entry's name.
     static ENTRIES: std::sync::LazyLock<BTreeMap<u32, u64>> = std::sync::LazyLock::new(|| {
-        let image = xem_core::locale::IMAGE.as_ref().expect("the translations");
+        let image: &Image = &IMAGE;
         let word = |at: usize| u32::from_le_bytes(image.bytes[at..at + 4].try_into().unwrap());
         (0..word(8) as usize).flat_map(|language| {
             let (records, count) = ((word(32 + 16 * language + 8) - xem_core::locale::BASE) as usize, word(32 + 16 * language + 12) as usize);
@@ -1064,7 +1067,7 @@ fn the_opening_chapter_reaches_feis_room_in_every_language() {
 /// The translations as the runtime installs them: (address, bytes through
 /// the 00) of `language`'s translation of the original `text`.
 fn translation(language: Language, text: &[u8]) -> (u32, Vec<u8>) {
-    let image = xem_core::locale::IMAGE.as_ref().expect("the translations");
+    let image: &Image = &IMAGE;
     let word = |at: usize| u32::from_le_bytes(image.bytes[at..at + 4].try_into().unwrap());
     // The header's 32 bytes, then each translation's records and their count
     // (and those of its single entries: 16 bytes a language).
@@ -1085,7 +1088,7 @@ fn translation(language: Language, text: &[u8]) -> (u32, Vec<u8>) {
 /// name is the text's hash carried on over the entry's index, its offset in
 /// its table and the table's count (`xem_core::locale::place_key`).
 fn entry_translation(language: Language, name: u64) -> Option<(u32, Vec<u8>)> {
-    let image = xem_core::locale::IMAGE.as_ref().expect("the translations");
+    let image: &Image = &IMAGE;
     let word = |at: usize| u32::from_le_bytes(image.bytes[at..at + 4].try_into().unwrap());
     let number = Language::ALL.iter().position(|l| *l == language).expect("listed");
     let entry = 32 + 16 * (number - 1) + 8;
@@ -1133,7 +1136,8 @@ fn opening_message(session: &mut Session<NativeModule>) -> (u32, Vec<u8>) {
 /// A field dialogue window shows its message's translation in the language
 /// chosen, and the original in English; a window keeps revealing the text
 /// it began when the language changes, and the next message takes the new
-/// language. Its letters with accents are the language's added glyphs.
+/// language. Its letters with accents, where it has any, are the language's
+/// added glyphs.
 #[test]
 fn a_window_shows_its_messages_translation_and_keeps_it_through_a_change_of_language() {
     let Some(disc) = disc() else {
@@ -1143,7 +1147,8 @@ fn a_window_shows_its_messages_translation_and_keeps_it_through_a_change_of_lang
     let (mut english, _) = boot(&disc, &Default::default()).expect("boot");
     let (pointer, original) = opening_message(&mut english);
     assert!(ram(pointer), "English: the window reads the message in RAM ({pointer:#x})");
-    for language in [Language::BrazilianPortuguese, Language::French, Language::Italian, Language::Spanish] {
+    for language in [Language::BrazilianPortuguese, Language::French, Language::Italian, Language::Spanish, Language::German,
+        Language::SimplifiedChinese] {
         a_window_keeps_its_translation(&disc, language, &original);
     }
 }
@@ -1157,14 +1162,18 @@ fn a_window_keeps_its_translation(disc: &PathBuf, language: Language, original: 
     let (address, translated) = translation(language, original);
     assert!((address..address + translated.len() as u32).contains(&pointer),
         "{}: the window reads the translation at {address:#x} ({pointer:#x})", language.code());
-    assert!(translated.windows(2).any(|pair| pair[0] == 0xFF && pair[1] >= 0x20), "{}: the translation has an added letter", language.code());
+    // (German's has none: "Ist das dein Brautkleid?"; Chinese is in its own font.)
+    let added = translated.windows(2).any(|pair| pair[0] == 0xFF && pair[1] >= 0x20);
+    let in_font = translated.windows(2).any(|pair| (0xE0..=0xEF).contains(&pair[0]) && pair[1] >= 0x10);
+    assert_eq!((added, in_font), (!matches!(language, Language::German | Language::SimplifiedChinese), language == Language::SimplifiedChinese),
+        "{}: the translation has an added letter, or its own font's", language.code());
     // English from here: the window goes on with the translation it began
     // (and the texts queued before the change).
     session.set_language(Language::English);
     run(&mut session, json!({"cmd": "frames", "count": 20}));
     let window = (0..4).find(|w| word(&mut session, WINDOWS + w * WINDOW_SIZE + 0xA8) != 0).expect("the window");
     let now = word(&mut session, WINDOWS + window * WINDOW_SIZE + 0x18 + 0x1C);
-    let installed = xem_core::locale::IMAGE.as_ref().unwrap().bytes.len() as u32;
+    let installed = IMAGE.bytes.len() as u32;
     assert!((xem_core::locale::BASE..xem_core::locale::BASE + installed).contains(&now), "still a translation ({now:#x})");
     // Pressing on: the next message the windows take is the original's.
     for _ in 0..40 {
@@ -1192,7 +1201,7 @@ fn perfect_works_reads_a_text_differently_from_entry_to_entry() {
         eprintln!("skipping: no disc 1 (set XEM_DISC1)");
         return;
     };
-    let image = xem_core::locale::IMAGE.as_ref().unwrap();
+    let image: &Image = &IMAGE;
     let translated = |pointer: u32| (xem_core::locale::BASE..xem_core::locale::BASE + image.bytes.len() as u32).contains(&pointer);
     // The messages the windows hold once the scene's second one shows.
     let second_message = |language: Language| {

@@ -1,0 +1,712 @@
+ba015-0004 52b66a8cf98715e0 Heilt alle HP
+ba015-0005 7af137c46c497cf8 Heilt alle HP bei allen
+ba015-0009 04872d9525c56d5b Füllt alle EP auf
+ba015-0010 70cebd1fca249e93 Entfernt KO-Status
+ba015-0011 a009c3b708ee8c97 Belebt wieder/heilt HP
+ba015-0012 ca9d05343304f2be Entfernt PHY-Effekte
+ba015-0013 f22c40e2926e78fc Entfernt MEN-Effekte
+ba015-0014 291b3ff1ae45555a Entfernt alle Effekte
+ba015-0020 62416a8670e5cdc5 Tempo
+ba015-0022 8f4183db7f5ce518 Beendet 'Totstellen'
+ba015-0023 5f34762eb3fd259d Blockiert PHY-Effekte
+ba015-0024 2859135b5826b623 Blockiert MEN-Effekte
+ba015-0025 02c7f5304b8b0644 Beendet PHY-Effekte
+ba015-0026 bb54e6e64f244c46 Beendet MEN-Effekte
+ba015-0027 f2235d77dbc57869 Beendet AUSR.-Effekte
+ba015-0032 2cc335acf30ad33f Im Kampf: Waffenkraft +
+ba037-0001 fdf35417798550d0 Stopp
+ba037-0007 28e2c4a325c1527a Bart provoziert den Gegner
+ba037-0011 714fd1b82521115c Äther-Fähigkeiten gesperrt
+ba037-0012 2bd06f2280cad770 Ätherwirkung sinkt
+ba037-0013 5d6f8f535f858271 Blockiert Äthereffekte
+ba037-0014 685143e990668e3c Tempo steigt
+ba037-0017 3bfe327b2f0bde84 Präzision steigt
+ba037-0018 1514ccd420d81e81 Ausweichen steigt
+ba037-0021 01bd52710566b9cf Ätherwirkung steigt
+ba037-0024 af1894cb1de6af93 Konter steigt
+ba037-0025 63a532bacb5ae714 Angriff steigt/Abwehr sinkt
+ba037-0026 70fe848cd604962e Abwehr steigt/Angriff sinkt
+ba037-0027 b82925bda433bc62 Gibt Angriffen Windelement
+ba037-0028 2576b817cd7dedcc Gibt Angriffen Erdelement
+ba037-0029 ef3bc09cf6b020ba Gibt Angriffen Feuerelement
+ba037-0030 871cd6e7bb7d61cf Gibt Angriffen Wasserelement
+ba037-0031 1b5484e9e951995d Stoppt Erde/schwach: Wind
+ba037-0032 e08f5750e46e9b01 Stoppt Wind/schwach: Erde
+ba037-0033 762a1f2652398d9c Stoppt Wasser/schwach: Feuer
+ba037-0034 78011f3d73b8ffa2 Stoppt Feuer/schwach: Wasser
+ba037-0037 edf0b9d6be375700 EP sinken
+ba037-0038 ef700cba654d25b3 Äther-Maschine steht still
+ba037-0039 43c96074c4d05213 Treibstoffleck
+ba037-0042 a8ea1976e85141c1 Präzision/Ausweichen sinken
+ba037-0043 bb6e117d9e21a102 Kraftverlust
+ba037-0045 ba0d8818992307a0 Kraft steigt
+ba037-0048 f83782a41d598737 Im Gear ohne Wirkung
+ba037-0050 c38cd0aad4e3ca1b Nur du bist noch übrig
+ba037-0051 480807a6fe42a4a2 Keine Wirkung
+ba037-0052 49fe73200fcb26f3 Konter!
+ba037-0056 1026062c1573ded6 Verzeihung...misslungen
+ba037-0057 106a76f3697c7aa3 Element nicht hinzufügbar
+ba037-0058 f7663fe16c0c9cbb Beendet alle Effekte
+ba037-0059 8c956fe2db07c3fe Keine Pistolenmunition
+ba037-0060 9c90a50cf434860b Keine Kanonenmunition
+ba037-0061 d851a2c59a1f5fe6 Lädt Treibstoff 10-fach
+ba037-0062 ab417791303dec16 Beendet 'Trägheit'
+be000-0000 1c9a7465cf9cf365 Fei{n}"Verstärkung,{n}was?!"
+be000-0001 bf935737eccf0b0e Fei{n}"Auch von rechts!{wait 20}{n}Verdammt!{wait 20} Wie viele{n}sind das denn{wait 8}.{wait 8}.{wait 8}.{wait 8}?"
+be000-0002 c4f8b0170e652a82 Fei{n}"Mir bleibt wohl{wait 8}.{wait 8}.{wait 8}.{wait 8}{n}keine andere Wahl{wait 8}.{wait 8}.{wait 8}.{wait 60}{n}als zu kämpfen{wait 8}.{wait 8}.{wait 8}."
+be001-0001 7304db17047fe8f2 Fei{n}"Keuch,{wait 8} keuch{wait 8}.{wait 2}.{wait 2}.{wait 4}{n}Einer weniger!?"
+be001-0002 f196a50032eeaedb Fei{n}"Was bist du bloß?{p}Egal, wie oft ich dich{n}umhaue, du stehst immer{n}wieder auf!"
+be001-0003 3a515c379605a74b Fei{n}"Argh!{n}Du bist echt{n}zäh!"
+be001-0004 a65b0c9f44e8d0c8 Fei{n}"Keuch,{wait 10} keuch{wait 10}.{wait 10}.{wait 10}.{wait 10}{n}Verdammt!{wait 30} Warum...?{wait 90}{n}Warum kam es so weit?"
+be001-0005 37b176411a7768ff Citan{n}"Fei!{wait 30} Halt!{wait 30}{n}Du darfst hier{n}nicht kämpfen!"
+be002-0000 01a705454b0fd8fb .....{wait 10}XafbEW{wait 10}fadJZ{wait 10}.....{wait 10}{n}...{wait 30}Sprachmodifikator{n}       aktiviert.{p}Identifiziert：{n}  Lamm, Ignas-Dialekt{n}Keine Pilotenerfahrung{n}  →Leichter Modus aktiv{p}Eingabeschnittstelle{n} wird mit den normalen{n} Reflexen des Piloten{n} synchronisiert{p}Warnung an den Piloten：{n}  K A M P F M O D U S{n}Kampf steht bevor!{wait 20}{n}Noch 1200 Einheiten{n}Treibstoff{p}Nutze den Kommandoring{n}links oben im Bild und{n}wähle ANGRIFF,{p}dann starte mit den{n} Tasten △,□ und × die{n}automatische{n}Angriffssequenz.{p}Kraft und Verbrauch{n}hängen vom Angriff{n}(Taste) ab：{n}   △10   □20   ×30{n}(AUFLADEN gibt 30{n}  Einheiten Treibstoff)
+be002-0001 85e8aaba5c9566dd WARNUNG!{n} Feindliche Gears{n} bereiten Angriff vor!{n} Hilfemodus beendet.
+be003-0001 5e305fa2eeb1c500 Fei{n}"Aus dem Weg,{n}ihr Mistkerle!"
+be003-0002 48cea559aadf90e0 Fei{n}"Hört auf!{n}Ich hab gesagt,{n}hö-rt au---f!"
+be004-0001 18ecf75c53da724a Citan{n}"Fei! Ich habe dich{n}gesucht! Hier, den{n}kannst du benutzen!"
+be004-0002 5ecf105a67e6c108 Citan{n}"Fei...{n}Beten wir, dass es{n}nicht dazu kommt!"
+be004-0003 91212eea96e1fb90 Fei{n}"Elly!{n}Alles in Ordnung?!{p}Mist!{n}Sie ist bewusstlos!"
+be004-0004 c9636d8a60531709 Fei{n}"Hey! Moment mal!{n}Benutzen, das sagst du{n}so leicht..."
+be004-0005 fd4d5c808d2ba5e2 Fei{n}"Elly...{wait 15}{n}Verdammt!"
+be004-0006 8f54e41920410e5d Fei{n}"Doc.{n}Du musst mir einen{n}Gefallen tun!{p}Ich werde dieses Monster{n}besiegen!{p}Aber wenn ich wie{n}letztes Mal außer{n}Kontrolle zu geraten{n}drohe, schieß auf mich!"
+be005-0000 8eb2aecc8f3fc995 Pirat{n}"Hm. Fällt dir nichts{n}Besseres ein, um dein{n}Leben zu retten?{p}Ihr springt aus einem{n}Aveh-Schiff und wollt{n}keine Aveh-Soldaten{n}sein!{p}Verkauft mich nicht für{n}dumm!"
+be005-0001 c60a22ce0d2b0567 Pirat{n}"Tss.{n}Bist du erbärmlich!{p}Selbst wenn du nur der{n}mickrigste Soldat bist,{n}zeig doch mal etwas{n}Rückgrat...{p}...und kämpf{n}anständig!"
+be005-0002 d242d31f99def28e Pirat{n}"Da wird einem ja übel!{n}Hör auf zu jammern,{p}lass den Gear hier und{n}zieh Leine!"
+be005-0003 1e718d3cc65374d4 Pirat{n}"Für einen, der nicht{n}kämpfen will, bist du{n}ganz schön stark...{p}Verstehe, ein Modell{n}für jedes Gelände...{n}Das ist es also, was?{p}Jetzt will ich ihn{n}erst recht!"
+be005-0004 b6dc5d0d3b56b862 Pirat{n}"Oh nein!{wait 30}{n}Das sieht übel aus!!"
+be005-0005 213808d06897adb7 Pirat{n}"Mitten im Kampf gerate{n}ich in Treibsand!{p}Mist.{n}Ausgerechnet ich!"
+be005-0006 6f5c5fb94c61dcf6 Pirat{n}"Verdammt!{n}Das ist alles deine{n}Schuld!{p}Das wirst du mir noch{n}büßen. Mach dich auf{n}was gefasst!"
+be005-0007 6e5dde6c11df5df4 Fei{n}"Moment mal!{n}Wir sind keine{n}Aveh-Soldaten!"
+be005-0008 ab492f19a7c76387 Fei{n}"Glaub mir,{n}es ist wahr!"
+be005-0009 9efbb820df129e47 Fei{n}"Hör auf! Ich bin kein{n}Soldat, sag ich doch!{n}Ich will nicht kämpfen!"
+be005-0011 4c85cd2b524678b1 Fei{n}"Warum!"
+be006-0000 78d2c503b2164e69 Bart{n}"Hah! So ein Idiot.{n}Will uns Angst machen{n}und hat nichts drauf,{p}was, Fei!"
+be006-0001 ae360a215b3c4944 Bart{n}"Jedenfalls... das da{n}ist wohl der Ausgang.{p}Dann heißt's bald adios,{n}alte Höhle!"
+be006-0002 ffebff896efda7ff Bart{n}"Was zum...!?"
+be006-0003 a4a5846049f9316c Bart{n}"Wooow! Was zum{n}Teufel hast du da{n}gerade gemacht?"
+be006-0005 9cfb8a2a48c514bb Bart{n}"Was heißt hier{n}'hä?'!? Was zum Geier{n}war das?{p}... Weißt du's nicht?"
+be006-0006 1e710b9c80de8397 Bart{n}"Das war unglaublich!{n}Du hast das Riesending{n}in Stücke gesprengt!{p}Warum hast du diese{n}Technik nicht schon{n}früher eingesetzt?"
+be006-0007 c9b1b18fee055746 Bart{n}"Hmm. Na ja, ist ja{n}eigentlich auch egal.{p}Jedenfalls...{n}danke für deine Hilfe!"
+be006-0008 9fedf14ea4919a98 Bart{n}"So, jetzt, wo wir den{n}Plagegeist los sind,{p}nichts wie raus hier,{n}was, Fei!"
+be006-0011 e9b9a0f8c8182b0e Fei{n}"Aus dem Weg,{n}Bart!!"
+be006-0013 b2ce3dc024c4a4a0 Fei{n}"......hä?"
+be006-0014 0d5b57dfd380c3b0 Fei{n}"...Nein,{wait 30} ich{wait 30} äh,{wait 30}{n}......weiß nicht."
+be006-0015 288ec8cbc20f3d65 Fei{n}"... Ich kenn die{n}Technik nicht... Keine{n}Ahnung, wie das ging!"
+be007-0000 2466124aa04536e3 Elly{n}"Nein---!"
+be007-0001 c182e5a6cc12cfcc Fei{n}"...Diese Stimme!?{wait 10}{n}.{wait 3}.{wait 3}.{wait 20}Elly?{wait 10}{n}Elly, bist du das?!?"
+be007-0002 e11a948332d73456 Fei{n}"Elly!?{wait 20}{n}Dein Gesicht{wait 20}...!?{wait 20}{n}Was ist los?{p}Sag nicht, du nimmst{n}diese Droge, die die{n}Persönlichkeit{n}verändert{p}und von der Bart uns{n}erzählt hat!?"
+be007-0003 ae75ca504dd5a62b Fei{n}"Elly, hör auf!{n}Warum müssen{n}wir kämpfen!?"
+be007-0004 af515d733224f2be Fei{n}"Elly,{n}komm zu dir!{p}Die Droge steuert{n}deine Gefühle!"
+be007-0005 2658eb254e3a27f4 Fei{n}"Das ist gelogen!{n}Du hast dich mal{n}verantwortlich gefühlt,{p}dir die Schuld am{n}Vorfall in Lahan{n}gegeben, weil du dort{n}gelandet bist.{p}Du warst für mich da,{n}als es mir schlecht{n}ging...{p}Die echte Elly würde{n}so was nie sagen!!"
+be007-0006 f5391eeafe3cd711 Fei{n}"...Argh!{wait 20}{n}Elly{wait 10}...{wait 20} Muss ich{n}gegen dich kämpfen!?"
+be007-0007 3b266e0996ea6a08 Fei{n}"...Was ist los?{n}Mit Elly stimmt{n}etwas nicht.{p}Jetzt kann ich sie{n}wohl aufhalten!!"
+be007-0008 622fed910291adf0 Fei{n}"Elly!{wait 10}{n}Wach auf und{n}komm zu dir!"
+be007-0009 ca9d40e3aec9f83b Fei{n}"Alles okay!? Elly!{n}Was!?{p}Lässt die Wirkung der{n}Droge etwa nach?"
+be007-0010 a61165eceac5cafb Fei{n}"Ist es das? Elly!{wait 20}{n}Ist es{n}wirklich so!?"
+be007-0011 d6bd62bce54e1d3e Fei{n}"Halte durch, Elly!{wait 10}{n}Verlier nicht dein{n}wahres Ich!"
+be007-0012 78f4aed061a0b774 Elly{n}"Das geht dich gar{n}nichts an.{p}Und hör auf, so{n}freundlich zu tun!"
+be007-0013 4458031e1f713502 Elly{n}"Warum? Das ist doch{n}klar. Es ist göttliche{n}Vorsehung!{p}Wir sind das{n}auserwählte Volk, die{n}Abel...{p}Unser Daseinszweck ist{n}es, die 'Lämmer', die{n}die Erde bewohnen, zu{n}unterwerfen.{p}...Wer sich uns in den{n}Weg stellt, muss{n}beseitigt werden!"
+be007-0014 8ecdd795f3022a46 Elly{n}"Das ist mein wahres{n}Wesen! Ein anderes{n}gibt es nicht!"
+be007-0015 f16549f1cc3d77b0 Elly{n}"Du tust, als wüsstest{n}du es... dabei weißt{n}du gar nichts!"
+be007-0016 3c1c311a1d81bb3a Elly{n}"Hahaha! Winde dich!{n}Tanze!! Verrecke hier{n}und verrotte vergessen!"
+be007-0017 cabf0b04945ab7ae Elly{n}"Sieht aus, als{n}wäre es aus mit{n}dir.{p}Ich erlöse dich{n}jetzt von deinem{n}Elend!"
+be007-0018 b0562671416b6eb3 Elly{n}"Keine Angst!{p}Weil du so nett zu mir{n}warst, töte ich dich{n}schmerzlos.{n}Leb wohl,{wait 20} Fei{wait 20}...{wait 20}"
+be007-0019 b397622ee7cc58d5 Elly{n}"Fei{wait 20}...{wait 20}{n}Was tust du? Du darfst{n}nicht hier sein!"
+be007-0020 d3fe6ed8adb62f9d Elly{n}"!!{p}Das{wait 20}...{wait 20}stimmt{wait 20}...{wait 20}nicht{wait 20}...{wait 20}{n}Ich{wait 20}...{wait 20} Nein{wait 20}...{wait 20}ich{wait 20}...{wait 20}will{wait 20}{n}das{wait 20} nicht...{wait 20} Argh!"
+be007-0021 9fb114d366cf5619 Elly{n}"H-{wait 20}Hil...{wait 20}fe...{wait 20}{n}D-{wait 20}das{wait 20}... bin nicht...{wait 20}{n}Das bin nicht{wait 20}...{wait 20} ich..."
+be007-0022 c811102b18a4db6b Elly{n}"Uhh!...{wait 10}{n}Aagh{wait 10}...{wait 20} Ah...{wait 10}{n}M-{wait 10}mein Kopf..."
+be007-0023 7fb33457d108986b Elly{n}"Ugh!...{wait 30} Schweig!{n}Unverschämter Narr!{p}Ich höre nicht auf{n}ein Lamm..."
+be007-0025 1fdde1e51f328361 Elly{n}"S-{wait 10}sei still!{p}Ich brauche kein{n}geheucheltes Mitgefühl.{p}...{wait 20}Ich,{wait 20} ich, ...{wait 20} äh{wait 20}{n}F{wait 20}...{wait 20}Fe...{wait 20}i...{wait 20}"
+be007-0026 35646d7bd9f97708 Broyer{n}"Wow! Habt ihr{n}das gesehen?!"
+be007-0027 8c67417c63e850a2 Renk{n}"Das waren Aerods!"
+be007-0029 89d27e4c08ba150e Helmholz{n}"Offensivdrohnen mit{n}Animum-Ätherreaktion...{p}Allgemein bekannt als{n}Aerods...{p}Bei Gebler kann nur eine{n}Handvoll Leute damit{n}umgehen...{p}Soweit ich weiß, nur{n}Leute aus der{n}Elements-Klasse."
+be007-0030 1ad7d9d54f129633 Stratski{n}"A-aber ist das nicht so{n}'ne Nebenwirkung vom{n}'Drive'?{p}Keine große Sache,{n}oder...?"
+be007-0031 639f70d4ab274bd2 Renk{n}"...Nein, das Drive kann{n}nur das Potenzial{n}wecken, das schon in{n}ihr steckt.{p}Was ihr da seht...{n}das ist echt, Jungs!"
+be008-0000 234a836e6b6c4911 Fei{n}"Machst du Witze?{n}Was tust du hier,{n}Elly?{p}Du warst doch bereit,{n}die Armee zu{n}verlassen!"
+be008-0001 630dae5e4338d25c Fei{n}"Dann gehört das also{n}auch zu deinen{n}Pflichten!?"
+be008-0002 0ad38ddb3c06b56c Fei{n}"Ist das dein Ernst?{n}Du weißt doch, was du{n}tust, oder!?{p}Wie kannst du das sagen,{n}wo du weißt, wohin das{n}Schiff fliegt und was{n}passieren kann...?"
+be008-0003 71d00f3e8af05d49 Fei{n}"Komm schon, Elly!{n}Sag was!"
+be008-0004 a8ae6b616c9b7e79 Fei{n}"Dann..."
+be008-0005 07feb59647939c76 Fei{n}"Freiheit?{n}Ich?"
+be008-0006 7b1f5877a79579d0 Fei{n}"Warum machst du es dann{n}nicht auch, Elly!?"
+be008-0008 59581b54d9d7443e Fei{n}"Ich gehöre doch auch{n}nirgendwohin..."
+be008-0009 07a92b32c7889384 Fei{n}"... Bart, seine Leute,{n}sogar ihr ganzes Schiff,{n}alle sind weg...{p}Seit dem Kampf gegen{n}Gebler verschwunden.{n}Jetzt gehöre ich{n}nirgendwo mehr hin..."
+be008-0010 eb5d3704df7aa6f3 Fei{n}"...Macht dir das Spaß?"
+be008-0011 07594d7951eeff90 Fei{n}"In ein fremdes Land{n}einzufallen und alles{n}zu zerstören...{p}Unschuldige zu Opfern{n}zu machen...{p}Kämpfst du so gern!?{n}Macht es dir solchen{n}Spaß, Menschen sterben{n}zu sehen!?"
+be008-0012 0153734ebb177feb Fei{n}"Wenn das so ist...{n}dann komm mit mir!"
+be008-0013 ea37e64873361fe1 Fei{n}"Vergiss einfach{n}alles und komm{n}mit mir!!"
+be008-0014 a8116207f6f95acd Elly{n}"Das ist zu viel{n}verlangt! Ich bin{n}Offizierin bei Gebler!"
+be008-0015 9c257be7e765ffd7 Elly{n}"Ja! Die Hecht zu{n}eskortieren ist{n}meine Pflicht.{p}Und alle Feinde zu{n}beseitigen, die ihr{n}im Weg stehen...{p}Also geh mir besser{n}aus dem Weg...{p}Sonst muss ich dich{n}beseitigen, ob ich{n}will oder nicht!"
+be008-0017 ea2fc7d471b2bff7 Elly{n}"Ich weiß!{n}Ich weiß genau,{n}was ich tue!"
+be008-0018 8a5db9490264f67c Elly{n}"Mich ändern.{wait 30}{n}Wie gern hätte ich{n}mich geändert{wait 20}...{p}Ich habe daran{n}gedacht, aber ich{n}konnte nicht{wait 10}...{p}Ich habe nicht die{n}Freiheit, die du{n}hast!"
+be008-0019 4e196da5109c42b6 Elly{n}"Ja! Hab ich unrecht?{n}Wählen zu können,{n}wohin man gehört...{p}An der Seite derer{n}kämpfen zu können,{n}die an ihre Sache{n}glauben...{p}Auch wenn du viel{n}mehr Qualen ertragen{n}musst...{p}Du hast wenigstens{n}die Freiheit, deinen{n}Weg selbst zu wählen!{n}Anders als ich...!"
+be008-0020 e8f1aebad22bb4dc Elly{n}"Wenn ich könnte, hätte{n}ich es längst getan!{n}Aber ich kann nicht...{p}Mein Platz ist hier. Und{n}so ist das nun mal!"
+be008-0021 a3e40f1f06ab732b Elly{n}"... Also...{n}bitte versteh{n}mich..."
+be008-0023 30c81bfa4abb69a8 Elly{n}"Wirklich...{n}Warum kämpfst du{n}dann jetzt?{p}Für wen kämpfst{n}du...?"
+be008-0025 dee6aacd11861232 Elly{n}"Mach dich nicht{n}lächerlich! Daran hätte{n}ich niemals Spaß!"
+be008-0026 dd1e05a432189819 Elly{n}"Was!?{n}Was machst{n}du da!?"
+be009-0000 07858fe26a800f4a Alices{n}   'Brautkleid'{n}  erhalten!
+be009-0001 aeb95c570f41ee6a Fei{n}"Was machst du denn{n}hier, Dan!?"
+be009-0002 1968ab92f252ebec Fei{n}"...Bitte, Dan.{n}Hör auf!"
+be009-0003 bd479a2cd46120ad Fei{n}"Argh{wait 20}...{wait 20}{n}Was soll ich denn{n}tun...?"
+be009-0004 395386f8026b7f8d Fei{n}"...{wait 20}Ich kann nicht.{p}Ich brächte es niemals{n}fertig, dich zu{n}schlagen, Dan..."
+be009-0005 c06ab71fac26fda4 Fei{n}"Dan{wait 20}...{wait 20}{n}Ich{wait 20}...{wait 20}"
+be009-0006 546d0a86dfaa3d4c Dan{n}"Hmpf!{n}Ich bin bei Yui{n}ausgerissen!{p}Ich bin hier, um meine{n}Schwester zu rächen!"
+be009-0007 4fd4861f2cc9a753 Dan{n}"Halt die Klappe! Das{n}verzeih ich dir nie.{wait 20}{n}...Du Mörder!!"
+be009-0008 67fbd40321c68a17 Dan{n}"Verdammt, Fei!{n}Warum wehrst du{n}dich nicht?{p}Los, ich hab{n}dich zum Kampf{n}gefordert!"
+be009-0009 7fee0ca3f4dc8c11 Dan{n}"...Mist!{p}Wenn ich dich so leicht{n}fertigmache, finden die{p}Seelen meiner Schwester{n}und Timothys keine Ruhe!{p}Verflucht! Ich heb mir{n}das Duell für später{n}auf.{p}Treff ich dich das{n}nächste Mal, schaufle{n}ich dir dein Grab!{n}Abschaum!{p}Bis dahin{n}behalt das hier!{p}Jedes Mal, wenn du es{n}ansiehst,{p}sollst du leiden und{n}dich schuldig fühlen{n}für das, was du getan{n}hast!"
+be009-0010 20b62c73815cadc3 Dan{n}"Halt die Klappe!{n}Ich will deine blöden{n}Ausreden nicht hören!{p}Fei, du mieser{n}Dreckskerl!!"
+be009-0011 48ae071b7b08e633 Turnier{n}Halbfinale{done 60}
+be010-0000 34e46a39fb5bf375 Maria{n}"Vater!?{wait 40}{n}Bist du es wirklich,{n}Nikolai, mein Vater!?"
+be010-0001 a3d76635194286be Maria{n}"!!!{wait 40}{n}...Warum hast du so{n}Schreckliches getan!?"
+be010-0002 fa80b0182d20dffc Maria{n}"Nein!"
+be010-0003 d536380dad60524f Maria{n}"!?{wait 60}{n}{wait 40}...{wait 40}Seibzehn zittert.{wait 60}{n}{wait 40}...{wait 40}Weinst du?{p}{wait 40}...{wait 40}Nach Solaris'{n}Gehirnwäsche ist mein{n}echter Vater längst{wait 40}...{p}{wait 40}...{wait 40} Achtzehn ist{wait 40}...{wait 90}{n}nicht mein Vater!"
+be010-0004 7818f5630c65f07c Maria{n}"{wait 40}...{wait 40}Achtzehn!{n}Ich besiege dich!!{wait 60}{n}Los, Seibzehn!!"
+be010-0005 60a05b75ba47079a Maria{n}"!!{wait 40} Vater!{wait 40}{n}Bist du wieder bei{n}Sinnen!?{p}Nein!{wait 5}{n}Ich kann es nicht!!{p}Die Gravitonkanone{wait 5}...{wait 5}{n}du selbst hast sie{n}versiegelt, weil sie so{n}zerstörerisch ist.{p}Vater, wenn ich sie{n}gegen dich einsetze{wait 40}..."
+be010-0006 bb6b21ae8f65795b Maria{n}"...{wait 30}Ich kann nicht.{n}Ich bringe es nicht{n}über mich!!{p}Ah! Seibzehn!{wait 30}{n}Nicht...{wait 30} Ich kann dich{n}nicht steuern!{wait 30} Vater,{n}bist du das!?{p}Bitte, lass ihn nicht{n}schießen!!"
+be010-0007 cff99112e5bc4d81 Maria{n}"...Vaaaaaateeeeer!!"
+be010-0008 8aee1fbefec7292c Achtzehn{n}"Maria...{wait 40}{n}Warst du auch ein{n}braves Mädchen?{p}Sieh her, das ist der{n}Achtzehn.{p}Durch die Forschung am{n}M-Projekt in Solaris{n}konnte ich mit dem{n}Achtzehn verschmelzen.{p}Erlebe die Geburt der{n}höchsten Reflexe durch{n}die Einheit von Mensch{n}und Maschine!{p}Kein normaler Gear wird{n}diesen Achtzehn je{n}besiegen!"
+be010-0009 aa803247f69d37c7 Achtzehn{n}"Hmpf. 'Schrecklich?'{wait 40}{n}Nein, Maria.{wait 40}{n}Es ist 'herrlich'.{p}Ja, ja. Auch dich und{n}deinen Seibzehn mache{n}ich zu einem einzigen{n}Wesen, genau wie mich."
+be010-0010 ad38f02bc0f975bd Achtzehn{n}"Hahaha.{wait 40} Aufsässig?{n}Verstehe, in dem Alter{n}bist du also schon{wait 40}...{p}Na komm,{wait 40} sei nicht so{n}verwöhnt,{wait 40}{n}komm{wait 40}...{wait 40} her.{p}Hörst{wait 40}... du wohl{n}auf{wait 40}... {wait 40}DEINEN VATER!!{n}KOMM SOFORT HER!"
+be010-0011 f339f08c8f656d6b Achtzehn{n}"Was redest du da{wait 40}...{wait 40}{n}Ich bin's{wait 40}...{wait 40}{n}Dein Vater{wait 40}... Nikolai..."
+be010-0012 daf933b3820f5cd0 Nikolai{n}"Maria...{wait 40}{n}hörst du mich?{p}Ich löse das Siegel{n}deiner Gravitonkanone{n}per Fernsteuerung!{p}Besiege mich damit."
+be010-0013 baa3a0fc2f81db7b Nikolai{n}"Schieß!!{wait 10} Es ist{n}egal...{wait 10} Mich,{wait 5} Nikolai,{wait 5}{n}gibt es nicht mehr...{p}Vor der Gehirnwäsche{n}durch Solaris gab ich{n}dem Achtzehn einen{n}Gewissensschaltkreis...{p}In der Nähe des{n}Seibzehn sollte er sich{n}aktivieren. Von dort{n}kommt meine Botschaft.{p}Und während des Kampfes{n}habe ich all meine Daten{n}von dort auf den{n}Seibzehn übertragen.{p}Mein Leib ist fort,{wait 10} mein{n}Geist ist beim Seibzehn,{wait 90}{n}nein,{wait 10} bei dir, Maria.{wait 40}{n}Jetzt und für immer!"
+be010-0014 945c178f862cfb20 Nikolai{n}"Maria{wait 40}...{wait 40} ich werde{n}stets bei dir sein.{wait 40}{n}Jetzt und für immer{wait 40}...{wait 40}"
+be011-0000 eabf230f95c795ce Fei{n}"Tut mir leid...{n}Oh, du hast ja eine{n}Freundin gefunden...{p}Wenn wir sie besiegen,{n}können wir den Kurs des{n}Schiffs sicher ändern.{n}Los geht's!"
+be011-0001 c006084b5b2a48ee Fei{n}"Natürlich nicht!{p}Wir holen nicht{n}'dieses Schiff'{n}runter, sondern{n}'dich'!"
+be011-0002 a55fceff290e2cbb Rico{n}"Was zum Geier hast du{n}getrieben, Fei!?{p}Sollte ich etwa die{n}ganze Drecksarbeit mit{n}diesen Rotznasen allein{n}machen?"
+be011-0003 85577af2da02612e Dominia{n}"Hmpf.{p}Auch mit einem Zwerg{n}mehr holt ihr die{n}'Schiffsbombe Hecht'{n}nicht vom Himmel!"
+be011-0004 ebd78f84996c1da4 Dominia{n}"Hah! So eine Frechheit!{n}Aber was erwartet man{n}von Lämmern...!"
+be011-0005 464c6247a4e849e4 Dominia{n}"Eeeaaaahh! {wait 20} ...{wait 20}Argh{wait 20}...{wait 20}{n}Ihr{wait 20}...{n}Merkt euch das{wait 20}...{p}Das zahle ich euch eines{n}Tages heim...{wait 20}{n}Versprochen!!"
+be012-0002 dbbb72efa62db80c Grahf{n}"Die Goliath wurde nicht{n}für dich gebaut.{p}Du musst noch eine Weile{n}in diesem Land bleiben.{n}Ich kann dich nicht{n}gehen lassen..."
+be012-0003 1ba60624f4e3a602 Grahf{n}"Du kannst nun also{n}mehr von deiner{n}Macht nutzen...{p}Wenn das so ist,{n}dann..."
+be012-0004 b1ae1043d90bbc79 Grahf{n}"Was!?"{done 30}
+be012-0005 2b618079820fc12b Citan{n}"Fei!{n}Halt dich gut fest!!"
+be015-0001 5175f6e3115e78c9 Elly{n}"Ugh... Fei...{n}I-ich lasse{n}niemals los!"
+be015-0002 e490a00252eb56a5 Elly{n}"Uuaaahhh...{p}Fei!{n}Bitte!!"
+be015-0004 587fdf67c24e7dee Elly{n}"...Ja.{wait 60}{p}Wenn dich das{n}zufrieden macht, dann{n}töte mich.{wait 30} Jetzt..."
+be015-0005 dee0d3c1175eafc8 Elly{n}"Fei...{n}Bitte werde wieder{n}der echte Fei!!"
+be015-0006 6623ccfcbb60464d Id{n}"Heh... Du.{n}Bist du zum{n}Sterben hier?"
+be015-0007 e847895e68e323ce Id{n}"Hmpf...{wait 30}{n}Wie brav...{wait 30}{n}Nun stirb!"
+be015-0008 67b7bae4fb3f61d1 Id{n}"!?{wait 30}{n}Lass los..."
+be015-0009 d19b80be98f9be5a Id{n}"Errgaah!!{wait 30}{n}W-was!?"
+be015-0010 fca4a0f7f265a827 Id{n}"Tss...{wait 60}{n}...{wait 30}Diese Frau{wait 30}...{n}Also doch{wait 30}..."
+be015-0011 8671213a140ee7ce Id{n}"...{wait 30} Verdammt...{wait 30}{n}Er{wait 30}...{wait 30}{n}erwa{wait 30}...cht{wait 30}..."
+be016-0000 7e1044ba3f2f8a70 Zuschauer{n}"Buh～! Buh～!"{n}"Laaangweilig!"{n}"Los, kämpft richtig!!"
+be016-0001 33b8911d108dbdec Zuschauer{n}"...grummel, grummel..."{p}Schiedsrichter{n}"...{wait 30}Äh,{wait 45} ähem.{wait 30}{n}Offenbar hat Teilnehmer{n}Wiseman aufgegeben...{p}Der verbleibende{n}Teilnehmer ist damit{n}automatisch Sieger!"{p}Zuschauer{n}"Was!? Im Ernst!?"{n}"Buuuh! Buuuuuh!!"{n}"Ja! Wette gewonnen!!"
+be016-0002 91fa8e59bb9a7cf7 Finale des Turniers{done 60}
+be016-0003 9379ed29397babab Fei{n}(Das ist nicht gut.{wait 30}{n}Wenn das so{n}weitergeht...)
+be016-0005 031f6c72d33765ca Fei{n}"Ist doch egal, wo...{n}Los jetzt...{n}Kämpf endlich richtig!"
+be016-0006 2b4b89026e72a1ac Fei{n}"Wieso fragst{n}du das?"
+be016-0007 a2ffae84035a8f3f Fei{n}"Warum ich kämpfe,{n}geht dich gar{n}nichts an!"
+be016-0008 0844505a1bfaae92 Fei{n}"Sei doch still!{n}Ich bin gerade dabei,{n}mein Ziel zu finden!"
+be016-0010 eff10123c1d67fdc Fei{n}"Woher willst du{n}das wissen...?"
+be016-0011 21687a46b61fec08 Fei{n}"Argh!{n}Sei still!!"
+be016-0012 b2411a507ce19a7c Fei{n}"!!{wait 30}{n}Woher kennst du{n}meinen Namen!?{p}Ich habe mich hier{n}extra nicht unter{n}meinem echten Namen{n}angemeldet.{p}Und woher weißt du von{n}meiner Genesung{wait 20}...{wait 40}!?{wait 20}{n}Bist du{wait 20} etwa der, für{n}den ich dich halte!?"
+be016-0013 725af925e582eb88 Fei{n}"!! Warte!{n}Ich will dich{n}was fragen...!"
+be016-0015 c0820ded9e267831 Wiseman{n}"...Das dachte ich mir."
+be016-0016 7811d5ca94d1b5a0 Wiseman{n}"Du, wo hast du diese{n}Technik gelernt?"
+be016-0017 d328311128fa6ae9 Wiseman{n}"Hmm.{n}Warum kämpfst du{n}dann?{p}Für dich selbst?{n}Oder um anderer{n}willen?"
+be016-0018 5c0f70cec3297ab5 Wiseman{n}"Braucht ein Mensch{n}nicht einen Grund oder{n}ein Ziel zum Kämpfen?"
+be016-0019 8da34768f75eb6d2 Wiseman{n}"Du kämpfst also{n}ohne Grund und{n}ohne Ziel?"
+be016-0020 2b5beaff2e93657f Wiseman{n}"... Dann vergiss es!{n}Denn so wirst du{n}niemals eins finden."
+be016-0021 e80fb5657b6b9ad1 Wiseman{n}"Du scheinst nach{n}vorn zu blicken...{p}...doch in Wahrheit{n}blickst du nur{n}nach unten!{p}Du siehst nur dich{n}selbst.{n}So wirst du{n}nichts finden."
+be016-0022 35b7eb8c9b14a6e5 Wiseman{n}"Ich weiß es... Im{n}Schlagabtausch mit dir{n}erfahre ich vieles..."
+be016-0023 aa000f5030d383d1 Wiseman{n}"Schwach, schwach... Mit{n}solchen Hieben streifst{n}du mich nicht einmal...{p}Aber zumindest{n}äußerlich, körperlich,{n}scheinst du gereift zu{n}sein."
+be016-0024 345429d6760ec749 Wiseman{n}"Du hast dich gut von{n}den Wunden erholt,{wait 45}{n}Fei..."
+be016-0026 007a44c4d9745ecf Wiseman{n}"Oje...{wait 30}{n}Ist es schon so{n}weit...?{p}...{wait 30} Da kann man{n}wohl nichts machen...{wait 45}{n}Ich muss los!"
+be017-0000 024b369ea2376318 Achtzehn{n}"Für eine so niedere{n}Lebensform bist du{n}gar nicht schlecht."
+be017-0001 4c22e51de5037150 Achtzehn{n}"Stirb, du jämmerliches{n}Tier! Stirb!"
+be017-0002 6c219ad3ab894c73 {name 7}{n}"Kyau! Geschafft!{wait 90}{n}Die große, große{n}Verchuandlung!"
+be017-0003 a21fe34dcdca4455 {name 7}{n}"Hab Hunger..."
+be017-0004 d01ff717a9f966ee {name 7}{n}"Autschu!{n}Das tat weh..."
+be017-0005 ae57d875e471d866 {name 7}{n}"Ich bin keine niedere{n}Lebensform.{n}Ich bin {name 7}.{p}Sei ein guter Verlierer!{n}Willst du dich{n}entchuldigen, dann tu's,{n}solange du noch kannst."
+be018-0000 29fcf4825f5a4cd9 Ramsus{n}"Zum letzten Mal:{n}Gib sofort Leutnant{n}Elhaym heraus!"
+be018-0001 bdb2dce4eb8256fe Ramsus{n}"Willst du dich mir{n}wirklich widersetzen?{p}Später ist es zu{n}spät, es dir anders{n}zu überlegen!"
+be018-0002 d6e73f590dded8cc Ramsus{n}"Hmm...{wait 20} Na schön, ich{n}zeige dir, ob ich nur{n}prahle oder nicht!{p}So sei es.{wait 20}{n}Keine Zurückhaltung!{wait 20}{n}Und keine Regeln!"
+be018-0003 63324d1d2b31b9da Ramsus{n}"Los, los!{n}Wie erbärmlich!{n}Was ist, Fei!?{p}Gegen meinen{n}'Vendetta' ist dein{n}{name 11} nur ein{n}Säugling!"
+be018-0004 3aebb8077b9057ba Ramsus{n}"Unglaublich!{n}Dieser unbestreitbare{n}Kraftunterschied!{p}Miang!{n}Siehst du das!?"
+be018-0005 cb27320f5296fe31 Ramsus{n}"So, wie es läuft...{n}Mit dieser Kraft kann{n}ich ihn besiegen!"
+be018-0006 d66b1ed49a1f5d46 Ramsus{n}"Hm hm hm hm hmm...{n}Uah hah hah hah hah!"
+be018-0007 00879aabb7a88e5c Ramsus{n}"Hjah hah hah hah hah!{n}Sieg! Ich kann siegen!{n}Ich bin nicht wertlos!!"
+be018-0008 e1382a1b035febba Ramsus{n}"Das ist dein Ende!{n}Fei Fong Wong!"
+be018-0009 af76b4745ed95957 Ramsus{n}"Nuah hah hah hah! Ich{n}bin nicht wertlos!{wait 40}{n}Hah! {wait 30}Uha,{wait 40} haah...{wait 50} haah{p}... Was?"
+be018-0010 ec20e5e5f7fcf253 Ramsus{n}"!!{wait 30}{n}Auch den Leutnant habe{n}ich erwischt{wait 30}...{p}Verdammt,{wait 30}{n}ich habe den Befehl{n}vergessen{wait 30}...{p}Hmpf{wait 5}...{wait 30}{n}Was soll's{wait 5}...{wait 30}{n}Zur Hölle mit{n}Krelians Befehlen..."
+be018-0011 be7d1554f5b1f209 Fei{n}"Niemals!"
+be018-0012 8c28cad784d64e95 Fei{n}"Hör auf mit der{n}dummen Prahlerei!"
+be018-0013 8099731406458e45 Fei{n}"Was redest du da!?{n}Wenn du das tust..."
+be018-0014 3941c999fc270b2a Fei{n}"Ramsus...!?{n}Hörst du uns{n}nicht...?"
+be018-0015 09bd72cf7e1d6a28 Elly{n}"{wait 30}...{wait 30} Ramsus!{n}Hören Sie!{n}Ich gebe auf!!{p}Bitte hören Sie{n}sofort auf, uns{n}anzugreifen!"
+be018-0016 81ebf94072ebb2ad Elly{n}"Er will doch mich!{n}Ich kann dich nicht{n}meinetwegen gefährden!"
+be018-0017 059115aa6c9ddc1d Elly{n}"Hören Sie auf!{n}Ramsus!{p}Wenn Sie mich wollen,{n}dann holen Sie mich!"
+be018-0019 4592afdfa586eeb1 Elly{n}"Er hat sich in der{n}gewaltigen Macht seines{n}Gears verloren...{p}Fei, wir sollten besser{n}fliehen!"
+be019-0000 54201b2d1f6fa2f5 Auf dem Weg nach Ignas{n}   traf ich ihn wieder.{n}{wait 30}{n}       Kahran Ramsus...{p}Erneut stand Ramsus{n}   mir im Weg,{n}      in seinem Omnigear{n}         'Vendetta'...
+be019-0001 8ca977a3a3e94216 Ein unvermeidbarer{n}Kampf.{wait 60} Ich aktivierte{n}die neue Funktion meines{n}Gears Mark II{wait 10}...{wait 30}{n}das 'System Id'!
+be019-0002 c22259fc08023fdb Ramsus' absolute{n}   Selbstsicherheit{n}      war zerbrochen...{p}Nur ein Schrei voller{n}   Unglauben und Groll{n}      blieb zurück,{p}als Ramsus' Maschine{n}   in einem Meer aus{n}      Laub verschwand.{p}Warum er so auf mich{n}   fixiert war...{n}      ich weiß es nicht.{n}         Doch er sagte{n}            dies...
+be019-0003 54647eafb9c8a70b Wenn es dich{n}   nur nicht gäbe{wait 30}...{done 60}
+be020-0000 cb8a0d5602aefb6a Bart{n}"Alles klaaaar!{n}Verwandlung{n}komplett!{p}Los, Monster,{n}komm schon!"
+be020-0001 2b68b85f620e27e4  Superdimensionaler Gear{n}      Yggdrasil IV
+be021-0000 58bd66fb86a62f92 Elly{n}"Argh...!{n}... Keuch...{n}Keuch..."
+be021-0001 e8f0ed50f36aa027 "Hä hä hä hä hääää!{n}Der letzte Schlag!!"
+be021-0002 814dcb984adfb4af "Hä hä hä. Erledigt!"{p}"War ja zu erwarten.{n}Mehrfache Brüche und{n}schwerer Blutverlust...{p}Würd mich nicht wundern,{n}wär das Cockpit ein{n}Meer aus Blut."{p}"Schlimmstenfalls tot?{n}Gah hah hah hah!!"
+be021-0003 137991051c690bed "Hä??"
+be021-0005 ee1e17936c58f2da "W-wie kannst du es{n}wagen! Du kleine...!!"
+be022-0001 286dae3630d828d2 Ramsus{n}"Endlich habe ich dich{n}gefunden! Nun fordere{n}ich dich heraus!!"
+be022-0002 031dac719edf5dc9 Ramsus{n}"Guaaah!{n}Unmöglich!{n}Du M-Monster..."
+be022-0003 d4f3f816ef2af96a Ramsus{n}"...Guha!{wait 30}{n}V-{wait 30}verdammt...{wait 30} Gäbe{n}es dich nur nicht{wait 30}...{wait 30}"
+be022-0004 28df8cfbe17e9583 Bart{n}"Tss!{n}Alle zurück!!"
+be024-0000 9183a73dc7bba581 Wiseman{n}"Alles{n}in Ordnung?"
+be024-0001 4095a0f25651baa2 Wiseman{n}"Es ist bereits zu{n}spät!{p}Helft mir!{n}Denn ich werde Id...{wait 20}{n}vernichten."
+be024-0002 5d9f121c3412bbc2 Wiseman{n}"Der Zohar ist der Kern{n}von Deus.{p}Sklavengeneratoren und{n}Äther{wait 20}...{wait 20}{n}er ist die Quelle all{n}ihrer Energie.{p}Im Besitz seiner Kraft{n}will der frisch erwachte{n}Id diese Welt{n}vernichten!{p}Der Kontakt zum Zohar{n}sollte erst erfolgen,{n}wenn Feis Persönlichkeit{n}wieder vereint ist!"
+be024-0003 5813271f10a4c32f Wiseman{n}"Hah!?{n}Alle zurück!"
+be024-0005 d221b52c3adf3b2d Id{n}"Hmm, schon wieder du?{n}Ständig stehst du mir{n}im Weg.{p}Aber du hältst mich nicht{n}auf. Du, der nicht einmal{n}die eigene Frau und den Sohn{n}beschützen konnte!{p}Du erträgst es nicht{n}einmal, deinem Sohn dein{n}Gesicht zu zeigen.{p}Darum trägst du eine Maske,{wait 5}{n}nicht wahr{wait 5}...{wait 30} Khan!?!"
+be024-0006 abd9eac74a6aaf02 Id{n}"Ganz recht!{p}Dieser Mann ist Feis{wait 5}...{wait 20}{n}nein,{wait 5} ich meine,{wait 5} mein{n}Vater,{wait 30} Khan Wong!!"
+be024-0009 a532fcbf7ed4e546 {name 128}{n}"Sohn!?"
+be027-0000 01d464559b4a9277 Rico{n}"Mehr kannst du nicht?{n}Was ist? Willst du nicht{n}kämpfen!?"
+be027-0001 c7df3c9b244aa745 Rico{n}"Was ist los? Wehr dich,{n}sonst brech ich dir noch{n}das Genick!"
+be027-0002 0896f89c6cf78e8a Rico{n}"Hm? Was war das?{n}Ich hör nichts!"
+be027-0003 81a8358049b0b466 Rico{n}"Hmpf. Na schön,{n}das ist das Ende!"
+be027-0004 ba88f6d0eb940c74 Rico{n}"Was!?"
+be027-0005 8b77f99ed0a76c2b Rico{n}"Hahaha.{wait 30}{n}Schon besser...{wait 30}{n}Du bist echt gut.{p}Du bist der Erste, der{n}mich je verletzt hat.{wait 30}{n}Jetzt muss ich mich{n}nicht mehr zurückhalten.{p}Ich freu mich drauf!"
+be027-0007 77a83fdbb6cf8a3d Fei{n}"N{wait 30}...{wait 30}nein{wait 30}.{wait 10}.{wait 10}.{wait 10}"
+be027-0008 0b2a714ecf50082a Fei{n}"Ich{wait 30}...{wait 30}{n}kämpfe{wait 30}...{wait 30}{n}nicht{wait 30}...{wait 30}!"
+be027-0010 73630d7c7ac1da6a ...Aus dem Weg!
+be027-0011 acfceed670ecc955 Fei{n}"...{wait 30} Ich{wait 60}...{n}ich{wait 30}...{wait 30}"
+be028-0002 40b48a6a9852c92b Margie{n}"Nein!{n}Ich kämpfe auch!"
+be028-0003 14f53bff97a8284e Bart{n}"Ach ja?{n}Du kennst mich also,{n}was?{p}Heh! Kein schlechtes{n}Gefühl, wenn eine Schöne{n}wie du meinen Namen{n}kennt."
+be028-0004 da40a842737c3625 Bart{n}"Gut zu wissen. Aber da{n}mach ich nicht mit.{p}Weißt du, für mich ist{n}'so oder so' schlecht."
+be028-0005 0decc58f12c2279b Bart{n}"Tss...{wait 20} Margie!{n}Versteck dich{n}da hinten!"
+be028-0006 68ee1428a1e0a488 Bart{n}"Ist mir egal,{n}versteck dich!"
+be028-0007 867c09d303b3ac9d Ramsus{n}"...Dann ist{n}das geklärt."
+be028-0008 aa2784e91069dce8 Miang{n}"Wollen Sie das Kind{n}wirklich schützen, dann{n}ergeben Sie sich...{p}Prinz Bartholomew!"
+be028-0009 b1277dfe01763a0c Miang{n}"Sie mögen Ihre Probleme{n}mit Shakhan gehabt{n}haben,{p}aber wir werden Sie{n}nicht schlecht{n}behandeln.{p}Und Shakhan ist uns{n}'so oder so' wirklich{n}egal."
+be029-0000 72b7e96e3d1ba0b8 Margie{n}"Überlass den{n}Rest mir!"
+be029-0002 7a40d05f2b6dd436 Ramsus{n}(Er wirkt... ganz anders{n}als sonst... und er{n}reagiert nicht.){p}(Bilde ich mir das nur{n}ein? Aber das war{n}eindeutig seine{n}Technik...){p}(Außerdem...{n}der Name Fei....{n}wo habe ich den...)
+be029-0003 d81030fbbcfa0921 Fei...{n}So heißt mein Kind...
+be029-0006 a54bd64f48f5c2f4 Ramsus{n}"Mist?"{done 60}
+be033-0000 0645071223ea1d73 Sigurd{n}"Junger Herr! Wir werfen{n}Wasserbomben ab!{n}Bitte zurückbleiben!"
+be033-0001 2af23207fbde6aef Kelvena{n}"Jetzt reicht's!{n}Dominia!{n}Rückzug!"
+be033-0002 616b15ac4a97d995 Dominia{n}"Los, Elhaym!{wait 30}{n}Zeig mir dein{n}wahres Ich!!"{done 40}
+be033-0003 008609dd9ba37d54 Dominia{n}"Hyah!{n}Das war gar nichts.{n}Los, komm schon!"
+be033-0004 4b56916e6ab7bde7 Dominia{n}"Tss!{n}Beinahe hätte ich es{n}geschafft.{p}Aber...{wait 10} glaub nicht,{n}dass{n}ich jetzt mit leeren{n}Händen abziehe!"
+be033-0005 04e1bd62211007f6 Elly{n}"W-was!?"
+be034-0000 53749c5153861ddb Fei{n}"Uh! Du schon{n}wieder!?"
+be034-0001 8ef0f79ecd683e9c Fei{n}"Wovon redest du!?"
+be034-0005 2ba39de20dca9617 Ramsus{n}"Miang,{n}ist er das?"
+be034-0006 90620f822e23949c Ramsus{n}"Gut.{n}Ich habe ihn!"
+be034-0007 105c3727010973b5 Ramsus{n}"Ich habe dich{n}gesucht! Mein{n}Erzrivale!!"
+be034-0008 548a72d34aa4b1ca Ramsus{n}"...Du hast also eine{n}andere Maschine...{p}Und was ist aus deinem{n}'anderen Gear'{n}geworden!?"
+be034-0009 6c94d1f9674fda78 Ramsus{n}"Spielt keine Rolle...{p}Jedenfalls wird es für{n}mich nie 'Licht' geben,{n}solange ich dich nicht{n}beseitige!!"
+be034-0010 0acbb539773ecf10 Ramsus{n}"Tss!{n}Ist das alles, was du{n}zu bieten hast!!{p}Pech für dich!{n}Was auch geschieht...{n}ich kann dich nicht{n}leben lassen!"
+be034-0011 ad2881e78cf27985 Ramsus{n}"Und jetzt der{n}'Gnadenstoß'!!"
+be034-0012 fffac2423904c304 Ramsus{n}"W-was!?{n}Aerods!?{n}Wer zum...!?"
+be034-0014 cbd0c64c1c15a0cc Ramsus{n}"Tss!{n}Mein Haupttank...{n}Fast hatte ich ihn!{p}Verdammt!{n}...Wir müssen uns{n}zurückziehen,{n}Miang!"
+be034-0015 a9a99d82335349c7 Miang{n}"Ja, er sitzt im{n}schwarzen Gear{n}da in der Mitte."
+be034-0016 895b852d34e0c400 ＞Panzerung durchbrochen{wait 30}{n} Wasser flutet Cockpit!{wait 30}{n} Vitalwerte des Piloten{n} sinken...{done 120}
+be035-0000 afe520e9e7d52820 Barriere zerstört{done 60}
+be035-0001 8b97c260227f99e4 Citan{n}"Ich wusste es! Jesiah{n}will sie einsetzen!{n}Wir müssen ihn stoppen!{p}Billy, hörst du mich!?{wait 30}{n}Billy!?...{wait 45} Zwecklos...{n}Er antwortet nicht!!"
+be035-0002 c610e7eb4db31c47 Citan{n}"Zu spät...!{n}Billy!{p}Diese Waffe benutzt{n}ihren Piloten als{n}Sprengkopf!"
+be035-0003 6bfdcc7cab3241ba Billy{n}"Vater..."
+be035-0004 7d4f87865153d36c Billy{n}"Was!?{n}D-dann wird{n}Vater...{p}...O mein {wait 30}Gott!!"
+be035-0005 9a38e80e1ad28ce3 Jessie{n}"Billy, wenn wir unsere{n}Gears vereinen...{p}...knacken wir die{n}Barriere mit einem{n}gemeinsamen Angriff.{p}Ich leih mir mal kurz{n}deine Schulter, also{n}fang an zu zielen."
+be035-0006 0330d4cb18bfd7cd Jessie{n}"Billy, jetzt weißt{n}du's, oder?{p}Steins Lehren waren{n}nichts als Betrug.{p}Dieser erfundene Glaube{n}war nur ein weltliches{n}System, um zerbrechliche{n}Seelen zu trösten.{p}Aber Glaube und Gott sind{n}nichts, was man von{n}anderen kriegt, stimmt's?{p}So was musst du in dir{n}selbst entdecken,{n}und zwar ganz allein.{p}Dinge, die man nicht in{n}Worte fassen kann,{n}die man nicht{n}ausdrücken kann...{p}Geht's bei Gott nicht{n}darum? 'Befrage nicht{n}deinen Gott, denn dein{n}Gott antwortet nicht.'"
+be035-0007 484cf66b1d89a55d Jessie{n}"Ich hab dir als Kind das{n}Schießen beigebracht,{n}damit du Leute rettest.{p}Du sagst, Waffen sind{n}nur Werkzeuge zum Töten.{n}Aber da irrst du dich.{p}'Waffen' töten keine{n}Menschen. 'Menschen'{n}töten Menschen.{p}Hast du dir je die{n}Gesichter der Schnitter{n}angesehen, die du{n}vernichtet hast?{p}Zum Schnitter zu werden{n}ist eine entsetzliche{n}Qual.{p}Um ihre Schmerzen zu{n}lindern, suchen sie{n}Menschenblut und fallen{n}dafür Leute an.{p}Aber den wahren Schmerz{n}in ihren Herzen besiegt{n}das nicht.{p}Nur eins erlöst sie von{n}diesem Schmerz.{n}Und das ist der Tod.{p}Hatten die Schnitter,{n}die du erlöst hast,{n}nicht alle ein{n}friedliches Gesicht?{p}Deine Waffe hat Menschen{n}gerettet, die Schnitter{n}geworden waren. Das kann{n}nicht jeder.{p}Der Glaube, der dir das{n}ermöglicht hat, war kein{n}Betrug...{n}Gott existiert in dir!"
+be035-0008 c25f58633457fcec Jessie{n}"Okay, jetzt!{n}Auf geht's,{n}Billy, los!"
+be035-0009 b6eab6e82be77d36 Jessie{n}"Bringen wir's endgültig{n}zu Ende, was, Stein?{p}Aber eins sollst du{n}wissen: Wenn du stirbst,{n}siehst du Racquel nicht{n}wieder...!{p}Denn für dich geht's{n}direkt in die Hölle!"
+be037-0000 9170833db847bc4e Fei{n}"Wieso willst du auf{n}einmal kämpfen? Bist du{n}verrückt geworden?"
+be037-0001 1f11f9a8cdea1ee2 Fei{n}"Wah!"
+be037-0002 1a04001d38f7db70 Fei{n}"D-das ist{n}dein Ernst?"
+be037-0003 eb6ea4377df2c20d Fei{n}"Ugh uhh...{wait 30} Das ist{n}dieselbe Technik wie{n}meine...!{wait 30} Wieso...?"
+be037-0004 74c7e9cf83c42287 Wiseman{n}"Genug geredet!{n}Nimm das...!"
+be037-0005 b6b615be76263623 Wiseman{n}"Natürlich!{n}Also wehr dich{n}anständig!{p}Sonst gehört{n}dein Leben{n}mir!"
+be038-0000 4cd9fda2a07aa4ec Bart{n}"Wie viele Gears sind{n}das denn!?!{p}Das meiste Kleinvieh hab{n}ich wohl erledigt,{n}aber...!"
+be038-0001 309e45dc71cbd2d9 Bart{n}"Verdammt!!"
+be038-0002 6de02688b63b5159 Barts Offizier{n}"Es sind noch mindestens{n}vier übrig, vielleicht{n}fünf!{p}In Leistung und Technik{n}sind sie allen bisher{n}weit überlegen!"
+be038-0003 88e6e543af4e65dc Barts Offizier{n}"Junger Herr!!{n}Sie kommen näher!!"
+be039-0000 091afd4558862597 Elly{n}"Wenn es Fei und den{n}anderen die kleinste{n}Fluchtchance gibt...{p}Dann kämpfe ich! Und{n}wenn es mich das Leben{n}kostet!!"
+be039-0001 a7e3d402d12c0fd3 Elly{n}"Sie sind zu schnell!!"
+be039-0002 7b442450d168d66b Elly{n}"Unterlegen...{n}Selbst im Omnigear...{p}Aber... ich kann nicht{n}einfach...{n}Nein... nicht so..."
+be039-0003 6c924160fe97ce66 Elly{n}"Ich darf nicht{n}verlieren!!"
+be039-0004 c40cf3f0bd3a8782 Elly{n}"M-muss...{n}irgendwie... sie...{n}aufhalten..."
+be039-0005 6e5a54262700b92b Elly{n}"Gestoppt!?{n}Jetzt oder nie!{n}Haaaaaaaaaah!"
+be039-0006 efdb1fe442b00724 Elly{n}"Geschafft!?"
+be039-0007 a3643b843c854242 Elly{n}"W-wie kann das...!?{n}Ich dachte, es hätte{n}irgendwie gewirkt..."
+be039-0009 7fc469f20b5db1ef Elly{n}"Argh...!{n}... Keuch...{n}Keuch..."
+be039-0010 e6b78f7ec33620dd "Mädel, das tat weh!{n}Das zahl ich dir heim!!"{p}"Unsere Kraft zu{n}unterschätzen war ein{n}Fehler!"
+be039-0011 6a2943e01c4dd398 "Hmmm, kein Ergebnis.{n}Nichts zu machen,{n}Mugwort.{p}Es wird Zeit, die{n}Sache zu beenden."
+be039-0012 c91ad6da73d68795 "Gahahahah!{n}Endlich am Boden!?"{p}"War ja zu erwarten.{n}Mehrfache Brüche,{n}schwerer Blutverlust...{p}Würd mich nicht wundern,{n}wär das Cockpit ein{n}Meer aus Blut."{p}"Schlimmstenfalls tot!{n}Gah hah hah hah!!"
+be039-0013 008ca3add3e99642 "Was zum... !?{n}Nach so viel Schaden{n}kannst du unmöglich noch{n}stehen..."
+be039-0014 b1daf5c401cdac79 "M-Mugwort!!?"
+be039-0015 64b61953c6a60129 "Du Biest! Meinem{n}Partner so was anzutun!"
+be040-0000 1e494d804b2315ce Citan{n}"Oh, ein wilder{n}Hengst, wie?{p}Dann wird es höchste{n}Zeit, dass jemand{n}dich zureitet..."
+be040-0001 3b789e0f988740f3 Citan{n}"Verstärkung!?"{done 30}
+be040-0002 a1ca44ac2427f058 Citan{n}"Verglichen mit dem{n}Schmerz meiner Freunde{p}ist eurer gar{n}nichts...!!{p}Ich kann nicht zulassen,{n}dass Leute wie ihr{n}weiter Wehrlose quälen.{p}Ich trete an ihrer{n}Stelle gegen euch an.{wait 20}{n}Kommt!"
+be040-0004 2ca85c62076e880f Broyer{n}"H-hey,{n}das tut weh!!"
+be040-0005 d60ef24887a8efe7 Broyer{n}"??{wait 20}{n}Wovon redest du!?"
+be041-0000 9a1d8256bf29c6eb Miang{n}"...Hähäm.{wait 20}.{wait 20}.{wait 20}{n}Adieu, Jungs..."
+be041-0001 ff116f2f63057e19 Miang{n}"Na,{wait 60} sind wir{n}aber stark{wait 20}.{wait 20}.{wait 20}."
+be042-0000 c658248796275094 Miang{n}"Heh...{wait 60} Na gut...,{n}fangen wir noch einmal{n}ganz von vorn an.{p}Glaubst du, diesmal{n}besiegst du mich?"{wait 30}
+be042-0001 6d2fc2deef6965d7 Fei{n}"Was zum...!?{n}Ich dachte, ich hätte{n}dich besiegt...!?"
+be042-0002 0a65435f1338f3f5 Krelian{n}"Solange ihr nicht ihre{n}Atomstruktur{n}zersetzen könnt,{p}habt ihr kaum eine{n}Chance.{p}Normale Angriffe sind{n}nutzlos gegen jemanden,{n}der sich mithilfe von{p}Nanomaschinen{n}regenerieren kann."
+be044-0000 3b70951ae92090ec Ramsus{n}(U-unmöglich...){done 60}
+be044-0001 f72e4f238a9b7893 Ramsus{n}(Ugh! H-Hil...)
+en004-0000 1e912822f996130c Schakal
+en004-0003 fb31de1fa274eef4 Geldkäfer
+en004-0004 103aebf6de034abf Pleitekäfer
+en004-0006 532079a31eb89276 Panzerlarve
+en004-0009 39129b464dbbbc0a Schakalstoß
+en004-0011 8772919b8a8b084c Mampf-mampf/HP-Raub
+en004-0012 28a75430615c20a0 Schwarm
+en004-0013 1d1dc519c882ea52 Überfall
+en004-0014 759d161a8086acbb Weggelaufen...
+en006-0000 e042cb7d9ef66a2c Gigafuß
+en006-0003 69755d7686311957 Soldat
+en006-0009 3b5c4737119b7058 Konter
+en006-0010 1cb28ef2d1252922 Tritt
+en006-0011 391b22b86b23ab08 Schlürfen
+en008-0000 bc2072dbd0ef2e57 Waldelf
+en008-0002 1bdf346a0016b0b8 Sturzbomber
+en008-0007 f7c35e7c1be4c99e Zwerg
+en008-0009 78b20492eaa983f7 Konter!
+en008-0010 bf924afd36e052f4 Angriff reflektiert!
+en008-0011 07ad3e8a40e9a9e8 Flattern
+en008-0013 3315c4133dff0375 Liegt auf der Lauer
+en008-0014 657722eeae84a40a Ich halt's nicht aus!
+en010-0000 92418b3666954139 Aveh-Korporal
+en010-0002 f1890bc944a518e5 Aveh-Soldat
+en010-0006 b0b780b9bce39b1c Aveh-Wache
+en010-0008 4249ac87fd9d8490 Shakhan-Wache
+en010-0010 741c651dcbfdd26a Freund
+en010-0011 0f8ddc57db8a419f Feuer aus Maschinenraum!
+en012-0000 92690f0ea0bedb1b Sandmann
+en012-0002 fcdd777ae5762034 Blechrobo
+en012-0003 62a1f833468faba1 Dünenmann
+en012-0004 ea9d9e544c99cee7 Neoblechrobo
+en012-0005 1badae34832ab424 Supablechrobo
+en014-0004 c1190e80c005156e Hammerkopf F1
+en014-0005 b95b0f04cb04dff7 Weckkuss
+en014-0010 a11ac912f4877170 Giftausstoß
+en014-0011 4d86b83c0c95f907 Liebeslied/HP 1/2 (alle)
+en018-0009 ce811f5b55cdd00b "Das ist für ganz Lahan!"
+en018-0010 8e573b077d71559d "Das ist für Timothy!"
+en018-0011 59243d0025348e1a "Das für meine Schwester!"
+en018-0012 4ed202f3cdee1674 "Du Abschaum!"
+en018-0013 c44cd394ca593d0a "Schlag doch zurück!"
+en018-0014 249fca9e051f736d "Du verdammter..."
+en018-0015 a47ad1dcc97d967b Nach dem Ereignis
+en018-0016 569d2b0ff2ceb8d5 "Was für ein Weichei!"
+en018-0017 b6642338cc3f3f94 "Ich mach dich fertig!"
+en020-0000 8570010cd66cd9d4 Alpha-Weltall
+en020-0009 8240cf36fb08e58f Reaktion
+en022-0000 9354be40862ff76b Assassine
+en022-0010 616b548f1929f8a3 Netz
+en022-0011 6366698cec21dc03 Hi-hi-hi-hi～!
+en022-0012 245e08efda6feeef Tod, Tod, Tod!
+en022-0013 0ccafab932d45018 Gleich bist du tot!
+en024-0000 dd42c8f9f85cc943 Rankar-Drache
+en024-0005 894d6f3020d44ad4 Rankar R
+en024-0006 917758d48723ebd6 WM Rankar 1
+en024-0007 f12c61d4bd78424f WM Rankar 2
+en024-0009 7d09281bffdad8ed "Ich töte dich～"
+en026-0002 6ab0833ab853a4d9 Panzerwespe
+en026-0003 9d8d757927cef99a Säurefrosch
+en026-0004 bed24d3034bec664 Sandhai
+en026-0005 a4d3d3ae0525b0d5 Meeräsche
+en026-0006 76f3549b0a7c601b Regenfrosch
+en026-0009 9a9e2a92ef724607 Freunde erscheinen!
+en026-0010 4af928237b7186e6 Regenruf/Wasserangriff alle
+en026-0011 f046bb7b21d4b997 Säure
+en026-0012 28b1a7e6d2b9d84a Der Schwarm
+en026-0014 54f8a79d5fe5d976 Im Wasser kein Angriff!
+en028-0003 1ed50ea9c8271b46 Echt-Weltall
+en028-0009 8b846ef1104ba631 Aerod/Äther
+en030-0000 8a4fc05b1b24f1f6 Klauenritter
+en030-0002 90832fa437a6d044 Schwertritter
+en030-0003 d58132951db55cae Ägisritter
+en030-0004 78f7908f32053485 Stabritter
+en030-0005 6365a7f2b171728f Klauenritter R
+en030-0006 4948bbf3c2e3dd0d Schwertritter R
+en030-0007 f47578a3fd8e82a7 Ägisritter R
+en030-0008 4060ac545763c824 Stabritter R
+en030-0010 215ac8872fe362e2 Rammbock/Panzerung -
+en030-0011 7bf4b42ab6d09a9b Megastrahl/Strahl
+en030-0012 91421d880d4c58be Strahler/Strahl
+en032-0009 c0e2c85f59e33b76 Es bebt!
+en032-0010 c490fda2f5deb96e Es taucht ab!
+en032-0011 4a8b68c57089b57d Es dreht sich!
+en032-0012 c38c7442dad2f5a7 Sehr erfreut!
+en032-0013 633ef20c5b7116f3 Massengrenze/HP halbiert
+en032-0014 739bf6d962722920 Rechte Seite ist kraftlos.
+en032-0015 23ed9130e95a9915 Linke Seite ist kraftlos.
+en032-0016 f1fc7e72b55bb2cd Vollständige Selbstzerstörung
+en032-0017 e9c62948eef0e4e1 Danach: keine Xenobarriere.
+en032-0018 08d403c4119f3715 Schaden annulliert
+en034-0003 4881fb0e6ada13a6 Mechaniker
+en038-0002 01c50dd801fb0c89 Miangs Gear
+en038-0008 b64f801cfd70f162 Spiegelpose/ahnt Angriff
+en038-0011 90041bd04db70906 Spiegelpose/ahnt, kontert
+en038-0012 d27565173f049346 Repariert Gear
+en038-0013 4ab4614ffb75f584 Entfernt Status
+en038-0014 9623769c95be3da2 Megaflamme/Ätherangriff
+en038-0015 a3aad058cf433d7c Elektroarm/Elektroangriff
+en038-0017 f6a3712d521cac57 Nereidenwirbel/Wasserangr.
+en038-0018 c7fe0a6c2e2c34fc Konter: Nereidenwirbel
+en040-0000 b0f947fc058a61d2 Kalamität
+en040-0009 aee1024939691d70 Helm zerstört, Abwehr sinkt
+en040-0010 19c44a3f8d19cb7f "Ich bring dich um!"
+en042-0010 be0ce691740e309e Auch Ätherangriff steigt
+en042-0011 3acec91102f4259b Auch Ätherabwehr steigt
+en042-0012 0c58b131b3ea01f8 Welle#4 Verwüster/Ätherangr.
+en042-0013 a70deaadea535433 Ätherangriff steigt
+en042-0015 7d0051bc0786b136 Ätherangriff sinkt
+en042-0017 a8e86a213e0867e8 Welle#3 Vernichter/HP auf 1
+en042-0018 a10f37b7912afb7b Flammenpose/sammelt Kraft
+en042-0022 aae757835c31a976 Flammenpose unbrechbar
+en042-0023 534df68ee9b644df Flammenpose gebrochen!
+en042-0024 ec4fad0419574a44 Terraflamme/Ätherangriff
+en042-0025 8ac2ce5bda7064cd Beendet Flammenpose
+en042-0026 771d253614251d8d Sammelt Kraft!
+en044-0000 8c17070d9dfee9f5 Nomaden-Reparaturbot
+en044-0002 ac4ef5f17a1c8163 Schrottsammler
+en044-0009 f3014d60cbc350b8 Reparatur/Gear-HP +
+en044-0010 2f67db7498af1f03 Volltanken/Treibst. +
+en044-0011 abfbe0ef51c2a5f2 Goldklumpen gefunden!
+en044-0012 14394f8cd3a79c5f Schwermetall gefunden!
+en044-0013 28c26b03c9069f5d Isolier-Pz. gefunden!
+en044-0014 9d854185d9bc5b95 Rückzug
+en046-0002 580ba4a3036f6eb5 Speersoldat
+en048-0000 b09d4136e7ff0425 Modersack
+en048-0002 fd1f5899866bccd5 Schläger
+en048-0003 54e11e16e59f3c73 Verlassener
+en048-0004 d8a1d425bd409a22 Waise
+en048-0009 933390203c0f0f1f Konter bei Todesstoß
+en048-0011 2dba7b40815e37f3 "Mama, Mama!"
+en048-0012 fd25c516c6a0e8dd Schlägt zurück
+en048-0013 b859a1357b2a3268 Ätherkonter
+en048-0014 8085fc4143b14641 Ätherscheibe
+en050-0000 115c0fa559df6214 Quakstamm
+en050-0002 60df80831991169d Verbotener
+en050-0009 318f7c4bb20e4b6f Megahieb/Schaden=HP-Verlust
+en052-0002 2df80ebc9b39519c Shakhan-Wache
+en052-0003 6837368d83341fff Wachmaschine
+en052-0004 50cf08a6980d3dd8 Shakhan-Mönch
+en052-0005 96847e4d7c648945 Söldner
+en052-0006 67601d65c4be9068 Verteidiger
+en052-0011 df7ec57ef61919f6 Meteorschlag
+en052-0012 149ca0fffb1c0f56 Rattenfieber
+en052-0013 8e5d39c8cdb8d32e Kritischer Treffer!
+en052-0014 761fdae34fabfa8b Zielt auf die Arme!
+en052-0015 3fd95ef638b4dcd9 Zielt auf die Beine!
+en052-0017 0c6996c80da63f3f Heilstrahl
+en052-0019 65c119a9ce34b3c2 EP-Brecher/Schaden = EP x10
+en052-0020 fd2d6f7848d243f7 Explosion/HP von allen x1/2
+en052-0021 52c2543300616173 Todesstoß-Konterprogramm
+en054-0000 b59d9072c8469f2a Verkehrsstau
+en054-0009 4edd23383abe8ded Alarmstrahl/Äther
+en054-0010 d67e480ad7a11bce Sperrstrahl/Äther
+en056-0002 a20f2e7e7cf59b1f Eintagsfliege
+en056-0009 dce390b72beddcda "Ich töte dich"
+en056-0012 ab46569bec624bed Lädt auf
+en056-0013 4eb7c4fe5476cb54 Blitz
+en056-0014 41925deb2224a0f2 Elektroangriff
+en058-0009 b935bf552ece0d19 Stahlfaust
+en060-0009 05cc14b68431f02d Aerod/Strahlangriff
+en060-0011 f137565550a8429d Super Aerod/Strahlangriff
+en060-0012 7076f3ada21299c1 Drohne versteckt sich
+en060-0013 53ec46302d386aa8 Drohne taucht auf
+en060-0014 914bd3dd3b2f9cf2 Drohne nach Angriff weg
+en060-0015 b88d11c39c422e0a Super Aerod zerstört!
+en062-0000 e282387fd293d300 Schlitzer
+en062-0002 4fed1814356b7e17 Phobie
+en062-0004 49b335a9c54d7096 Todfresser
+en062-0010 8882483c4470a910 Hei...len...
+en062-0011 7e04182b1a340302 He...ilen...
+en062-0012 a3bf3023501c0e40 Salz
+en062-0013 054bd968efaa12ca Frisst Todesstoß-Nutzer!
+en066-0002 20a01d4c77db0764 Pflanzer
+en068-0000 2ea003b12054172e Kleinfuß
+en068-0002 868aa054a6088ebd Solaris-Wache
+en068-0003 d07193c5fdc2562e Sicherheitswürfel
+en068-0009 b1811e10391ec4fd Abw. +/Äth.-Abw. -
+en068-0011 8b820b5a1a5c7f1d Äth.-Abw. +/Abw. -
+en068-0012 f472082b1eeca570 Kurzstrahl/Strahl
+en070-0000 3276bb7c9248dabe Adlerschütze
+en070-0002 710a6d20d7a759c0 Adlerpanzer
+en070-0003 f3b063fe079751ad Adlerklinge
+en072-0000 147fa8f4f9a09735 Weißer Ritter
+en072-0002 b91e5e07997ae634 Zitadelle
+en072-0009 731f2cd13195276a Gel-Atem/Gelangriff
+en072-0011 8e3b10177dbf48dd Schallknall/Schall
+en072-0012 bd9e209916395c03 Lawinenbohrer
+en074-0002 fbe7bf6d70fa5707 Mammut
+en076-0000 88ed0c52a98d9782 Beschwörer
+en076-0003 970da4f0db2709d3 Kampfdrohne
+en076-0009 357789122cb2d03c Ätherangriff alle
+en076-0010 0b37ca33bb889244 Beschwörung/Äther
+en076-0011 41e91dd194cf4615 Wind-Ätherschuss
+en076-0012 98166c5d31489d4d Feuer-Ätherschuss
+en076-0013 b1e168b09916481c Wasser-Ätherschuss
+en076-0014 335c777e00814236 Zauberraum
+en076-0015 4f406bff3efbb5da 'Herzinfarkt!'
+en078-0002 b53fa33941284600 Fis-6-Mechaniker
+en078-0009 ed2ea9c9eb3cee60 Schaltet hoch
+en078-0011 c3ca66c52d06e368 Überhitzt
+en078-0012 55a27f4d97f4651b Kühlt ab
+en078-0014 0c9e024636437cd4 Abwehr steigt auch
+en078-0015 4833e72bcd67c1d6 Tempo steigt auch
+en078-0016 0eabb8c8d55237e8 Angr., Abw., Tempo -
+en078-0017 19f82b1f891f7147 Klemmt, steht still!
+en078-0018 9ff7cbdfa57baab3 Endlich geht's wieder!
+en080-0002 a84587b5c267c897 Todessense
+en080-0012 8fca61fc2232518b Konterschlürfen/Tankraub
+en080-0013 004397f0c9acadd6 Schlürfen/Tankraub
+en082-0000 0a90782ee0228d4c Hüpfer
+en082-0002 19619abec1a748b1 Kleiner Kobold
+en084-0000 81c93cd09278c751 Tränen
+en084-0003 ae91921681f720ac Neo-Tränen
+en084-0004 d3697ec77f7fe7dc Neo-Gimmick
+en084-0009 25b3193b02343eec Vereinigung erhöht Kraft
+en084-0011 6520f62816f637e2 Kreis/raubt alle MP
+en086-0009 157841d5b9a61e52 Raketenpod/Äther
+en088-0000 6f3dd0fbad50486f Sandtrampler
+en088-0002 57e391ba0abb1736 Quadrafuß
+en090-0002 d84911fc56cf0af9 Sufal-Gear
+en090-0005 be583535653b7fe8 Sufal-Masse
+en092-0009 63a0890ba066d2e0 "Ich kämpfe auch mit!"
+en092-0010 c92529fe5ed993cd "Viel Glück, Bart!"
+en092-0015 bb644865c336c77f Stirbt er, sterben alle
+en092-0016 e4664dc2328e7ebe Beendet Spiegelpose
+en092-0017 c07413f9f92379c6 Spiegelpose nimmt zu
+en092-0018 8f70ac96e1b09d38 Statusabwehr
+en094-0000 ba3b7cb38caab3bc Hauptkanone
+en094-0002 c02899f6328a7ade Nebenkanone
+en094-0010 7d56f89351a56d9b Lädt Kefeinzel-Kanone!
+en094-0011 e6b391dee8ad1a10 Deck räumen!
+en094-0017 ef4c16f9a4147d71 Kefeinzel feuert!
+en096-0009 3b6b1c09135e69a9 Joes Fans greifen an
+en096-0010 59e160d48547d8d9 Joes Fans jubeln ihm zu
+en096-0011 a5d18d9ad56c6946 Grrroßartig!
+en096-0012 979fcf6bbc8febff Und dynamisch!
+en096-0013 9de5531caebe06b4 Glückspille
+en096-0014 322d47bb86600c63 Kraftpille
+en096-0015 bfc31fb9e065c6e0 Seltsame Pille
+en096-0016 471280fa86beb775 Hey, es ist Joe-Zeit!
+en096-0019 0b5bd1cda2ee516d Seht meine Zauberpillen.
+en098-0000 10ddeafc18aae289 Riesen-Wels
+en098-0013 468bfc0b0e8b05ce Entfernt Gear-Status
+en098-0017 4d6d5873c0277dfa Wächst bei Äthertreffern
+en098-0019 35d2ad25e8c78afc Abwehr sinkt
+en100-0000 4f937c8fa6b8208c Nashorn
+en100-0002 2dc3f0e857ad4658 Flederratte
+en102-0000 ea1af826bcef7e71 Gebler-Wache
+en102-0002 da7d236aefefe20a Schwertkämpfer
+en102-0009 b89f6ea86300e848 Normale Munition
+en102-0013 716f5cbfd263566a Sprengmun./Feueräther
+en108-0009 b05cf6cd13b3ce38 Ignas-Sturm/Feueräther
+en108-0010 12eb64c4c102c0f2 Beginnt, Torenergie zu saugen
+en108-0011 ce10e599c381f772 Saugt Torenergie
+en108-0012 a11ba92e22523f29 Beginnt zu provozieren
+en108-0013 c9812ae12671fa66 Provoziert
+en108-0014 e12452d6a23c7d3b Beginnt zu überhitzen
+en108-0015 520b4f528967aea4 Überhitzt
+en108-0016 e5d4c9abf0fb7db2 Zyklus fertig, von vorn
+en108-0017 aa8d028273391838 Kommt nicht an dich heran
+en108-0018 c9d7bf2026246ef9 HP halbiert
+en108-0019 dc84825223184b93 Lädt- Angriff verkürzt Zeit
+en108-0020 120f903a98ef9f24 Siegelfaust
+en108-0021 86a206234fb9b1f6 Flammenpose/Kraft für Angriff
+en108-0026 3f251fea8482421e Sammelt Kraft
+en110-0009 33e33656616748d0 Windschwert
+en110-0010 8e5434271a883786 Erdschwert
+en110-0011 79369b5083185d48 Feuerschwert
+en110-0012 eb9712a5f35492e3 Wasserschwert
+en110-0013 ed5c056e573a52eb Erdschwert weg
+en110-0014 6bdbae15ee16093d Windschwert weg
+en110-0015 210b1a346509e6d0 Wasserschwert weg
+en110-0016 9965fd9d45ee8205 Feuerschwert weg
+en112-0009 98959885b111c339 Ich hab ein mieses Gefühl...
+en112-0010 55564f75481aacea "Sollten wir abhauen?"
+en112-0011 d99a76a563285295 Selbstzerstörung
+en112-0012 c7681cbc42188bf5 Selbstmodifikation
+en112-0017 aab85fce3f46055e Tolone: "Lasst mich nur..."
+en112-0019 42bd6fba90b60b44 Kelvina: "Ich versuch's."
+en112-0020 5061e0eaf6f203e4 Seraphita: "Na warte."
+en112-0021 8113ab4d89bac3de Dominia: "Die erledige ich!"
+en112-0022 9e6da1332bf96cc5 Kishinklinge!
+en112-0025 6662417654c1ab96 Wirbelwind/Wind
+en112-0026 49c76071c0b2a618 Nereidenwirbel/Wasser
+en112-0027 5f426197db3e6fb7 Roooaaaarr/Feuer
+en114-0003 2486bd4624fd95c7 Henker
+en114-0009 335437f7b11612fd Magie auf alle
+en114-0010 9188c59066a3ed80 Ereignis - Elly allein
+en114-0011 8a095d4f2f52eeea Felsbrechertritt
+en114-0012 f6e6fbf9f9cb2fb7 Grahf-Strahl/MP→HP-Abzug
+en114-0013 a475156079e29b6b Super-Lenkschuss
+en116-0009 5b46c0784d036f84 Positronenstrahl/Windäther
+en116-0010 560dc927c7eed043 Tolone "Lasst mich nur..."
+en116-0012 ecfe55cf84358038 Seraphita "Na warte."
+en116-0013 30257c07d770605d Ätherangriff steigt
+en118-0000 d1241af9e7050ab1 Schneeroboter
+en118-0002 5784026b2dce897d Roboter
+en118-0010 189578843c70fad6 Verwandlung
+en120-0000 23a92b23fcb116d1 Schnellfeuer
+en120-0002 0d868e1e1044996a Brecher
+en120-0003 ec62fe0b2d9ffbc3 Treibstofftank
+en120-0010 07f595426cffa087 Selbstzerstör./Feuer
+en122-0000 86baa687ef547f42 Aragonit
+en122-0002 d75f6a72bcdbc538 Meermann
+en126-0009 070aff49195388de Himmlische Salbung
+en126-0010 1982d328d2a14b23 Irdische Salbung
+en126-0011 565d090d18d7710f Raum & Zeit/nur einer handelt
+en126-0013 fd05d5a0679623b9 Zielerfassung/kontert Ziel
+en126-0014 451f68ef6b632f75 Heilung/stellt wieder her
+en126-0015 39c9895385719c97 Treibstoffraub/Treibst. -
+en126-0016 bfda92dbf2fbd6a0 Deus-Pfeiler Metatron besiegt
+en126-0017 af20141b2e6b6245 Irdische Salbung versiegelt
+en126-0018 2a8023276b375a91 Deus-Pfeiler Sundel besiegt
+en126-0019 7d964e29b4dfa97b "Heilung" versiegelt
+en126-0020 b66791b0c77b45a3 Deus-Pfeiler Harlute besiegt
+en126-0021 93df715ce8e26f84 Himmlische Salbung versiegelt
+en126-0022 0a2bd9e02e54d788 Deus-Pfeiler Marlute besiegt
+en126-0023 de7ab1e05ab5b11c "Treibstoffraub" versiegelt
+en126-0024 b9d5c2d1c0bdfd35 Kontert Ziel-Gear
+en126-0025 f73b3ee79c88b0f7 Kontert alle
+en126-0027 b3ee12d0643ebcf4 Countdown gestoppt
+en126-0035 b5187981474828bc Nur eine Aktion
+en128-0016 762989c12daf1b97 Letzter Bruch
+en128-0017 33438d8c5596fcbf Kosmosbrecher
+en128-0018 2bca533e173bd20f Deus' Donnerkeil/Engel
+en128-0019 55d047c4cf0f042c Einige Deus-Pfeiler besiegt
+en128-0020 561b9036b4c76c9b Alle Deus-Pfeiler besiegt
+en130-0002 df7f577cf80bbc02 Fort Hurrikan
+en130-0009 5d2136c0ecb3d0de HP aller halbiert
+en132-0000 26c9fe61e9123ea0 Sockel
+en132-0002 39d955aabcd86d33 Luftschreiter
+en132-0003 ff07d094e5c17bf6 Adlerflügel
+en134-0002 e30e82beb3cde477 Greif
+en136-0002 5e967cb02cc7e583 Blutsbruder
+en136-0003 c83d280614d603a6 Blutsbrüder
+en136-0009 2c31a373d2b534e9 Blutregen/Feuer auf alle
+en136-0011 2b3f323ab2e5bc08 Mord/raubt alle HP
+en136-0012 3edc045f4c99e443 Schrei/sperrt Äther etc.
+en136-0013 82e2bb83711cf70a Gel/Konfusion
+en140-0000 9f70c8ff711da5bb Pickingente
+en140-0002 fa9a75f781598276 Klein-Allemange
+en140-0009 58ab173cc49fa839 Liebesblick
+en140-0011 3461285102947127 Picking! Ente!
+en142-0009 3835ca0b7a542f01 Flammenhölle!
+en144-0002 55e061bd1b7c1ebb Drache
+en144-0009 a17887d7c4e4fdbe Drachenatem/Äther
+en146-0000 144f2194fd6bb74a Windseraph
+en146-0002 a71f0eaeaf976f6c Erdseraph
+en146-0003 a2350da32d8437e7 Kraftseraph
+en146-0009 b7b992afaf6856a0 Heiligenschein
+en146-0011 de58945004ca8db6 Heiligenschein/Engelangriff
+en146-0012 04c3a86afaf6f740 Erzengelrakete/Engelangriff
+en146-0013 0e503b82f490164f Schaden = 10 x restliche EP
+en148-0000 928fe16c400f3cd1 Schwertseraph
+en148-0002 b6aebef8696b2efc Heilseraph
+en148-0003 2dc93dbb638e6042 Feuerseraph
+en148-0004 d68c22cf136d9b57 Wasserseraph
+en148-0013 5d2a793387edfeda Barmherziges Herz
+en148-0014 3bd53c74b1b2f127 Weihwasser/Wasseräther

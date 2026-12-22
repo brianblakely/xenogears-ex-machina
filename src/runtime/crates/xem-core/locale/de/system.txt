@@ -1,0 +1,603 @@
+s001-0000 9f67151d1fc27246 Kreischer
+s001-0001 73a92291a9f88870 Wirbeltritt
+s001-0002 3b2eb1d047f159f2 Durchbruch
+s001-0003 6ebf9863cc4fa836 Doppelschock
+s001-0004 90d387d6e38cf4de Himmelsstoß
+s001-0005 67ffa9c96fc79774 Funkenschlag
+s001-0006 1c3d493254aca25c Stacheltritt
+s001-0007 ae67d646ffcb4f68 Anemoschock
+s001-0008 f0b908d65162b5ff Terrastoß
+s001-0009 b90949eb1d4de8ba Thermohieb
+s001-0010 c1fd80419de09245 Aquafrost
+s002-0007 616a9b6e4da5821f Weidenwind
+s002-0008 dcdf78f81dfa568b Seltenerde
+s002-0009 a928073eb8704d94 Höllenfeuer
+s002-0010 230132411af069d7 Tsunamieis
+s003-0000 9626e7a9edc3c0fb Kopfjäger
+s003-0001 f5fd1a2918a119c9 Doppelschall
+s003-0002 d7b15a4476eefd29 Rhythmusstoß
+s003-0003 63b2a8b790786dfd Dynamik
+s003-0005 b69d3e99c7a31de7 Armschiene
+s003-0006 7bb78ef2fae904b9 Justitia
+s003-0007 ed0c5551fcc7326f Engel
+s003-0008 dca378d8dade10c7 Erdbrecher
+s003-0009 2963de9c2853b8a4 Protuberanz
+s004-0000 1218dce03e70e5cd Adamsapfel
+s004-0001 98f34748b9803b2f Ballerwut
+s004-0002 d3dfff236358e7d2 Höllensalve
+s004-0003 15b35c73874d5864 Nussknacker
+s004-0004 b4363ee099c18b04 Luftwandler
+s004-0005 f22787cdd5888bbd Satanssalve
+s004-0007 10051a70b705f8c0 Wahrtraum
+s004-0008 56cf0ae434e5f0ee Himmelstor
+s004-0009 a9304e9a9dd3fe5f Herzfreund
+s005-0000 fcb184d58edd8428 Rico-Rakete
+s005-0001 f1dce7e824e6320f Todestrieb
+s005-0003 b1d5cc6052ca07f6 Drachenfaust
+s005-0004 b57c9bd718e919eb Feuerbombe
+s005-0005 e47d83b0e31aebcf Pfahlramme
+s005-0006 5b9370ebebd85995 Drehschlag
+s005-0007 972e179b7355e2a8 Todesrolle
+s005-0008 da4e08772e432c8d Flammenlasso
+s005-0009 bf4e641ca68ef2e3 Höllensturz
+s006-0000 5b6434fa029e0ad0 Beinschere
+s006-0001 01c25c5a4416cf23 Wogenbrecher
+s006-0002 4783242810ecf061 Beinkreisel
+s006-0003 739a8d53d14609e6 Hammerkopf
+s006-0004 f453f96e162b8135 Großer Arm
+s006-0005 4cf8cc0aee9aeb45 Spalter
+s006-0006 b0b42df34cf08c70 Flugarm
+s006-0007 00c2a852f92931dd Tornadohand
+s006-0009 dd8dcf106024f35c Schattentier
+s009-0007 980207d1d8591553 Festwind
+s009-0008 db9ef8041b1d0570 Grollerde
+s009-0009 22056fde0ddf0b54 Feuerdunst
+s009-0010 9a87142112550c4a Kristallflut
+s017-0001 2d7baad44328f988 Kampfanzug
+s017-0002 a27a4e0d9a234ad2 Fechtanzug
+s017-0003 c760f5552748448c Lederweste
+s017-0004 c12ae2c73e923624 Metallweste
+s017-0005 076f7ed0c589a330 Metalljacke
+s017-0006 00df1bc137441fc0 Pinguinmantel
+s017-0007 5fa3402ca15c30e8 Kriegsrüstung
+s017-0008 c162a43eddc5b162 Purpurweste
+s017-0009 08febc9f8c303719 Schwarzleder
+s017-0010 c4d80106d7000086 Goldweste
+s017-0011 d83f5c1453bb8493 Alltagskluft
+s017-0015 5028e3cd4b2dc01a Brautkleid
+s017-0016 8384b0a4fa1bc97b Kampfmütze
+s017-0017 b82b7204dc3e37b5 Fechtmütze
+s017-0018 94e740407e41ad61 Lederhut
+s017-0019 57f75ec358b9f469 Metallhelm
+s017-0020 6a3f503be95cf4a7 Kriegshelm
+s017-0021 e9eda2ec58f8900d Federmütze
+s017-0022 1bc4b6284b1b5107 Schwarzhelm
+s017-0023 dba1ecfca4a8e626 Goldkapuze
+s017-0024 f60c48798ab90ba4 Alltagshaube
+s017-0026 8c00e961bbb14c6b Bellonatunika
+s017-0027 0c8389f2fb6ba6f5 Derwischkleid
+s017-0028 a26204412610d4bd Nixenrüstung
+s017-0029 2a19bae8f637a5f5 Bestienrobe
+s017-0030 aee419080e7a5e0d Henkersrobe
+s017-0031 6a7170331562dace Engelsrobe
+s017-0032 28d340bd52acbe64 Göttinnenrobe
+s017-0033 f65876c95af92599 Segenshabit
+s017-0034 5419e8dc44adc970 Damenkleid
+s017-0035 f343a8a33cab12e8 Weißes Barett
+s017-0036 f4d7b30b96c2a628 Silberbarett
+s017-0037 b89e05547d09c3f0 Rubinhelm
+s017-0038 bf471c7060f06250 Sternenlicht
+s017-0039 6c230effe65b54e3 Bunter Turban
+s017-0040 ff27b206508d0e2d Damenhaube
+s017-0041 6c3ee3d8bbd7aa59 Segenshelm
+s017-0042 61c45d922d7eea26 Sternenmütze
+s017-0043 5b66f99c3e944b1b Rote Rüstung
+s017-0044 2fa3da1c6184cb10 Eisenrüstung
+s017-0045 d1eccfb799c58afb Ritterrüstung
+s017-0046 1b1acef8d793b4c2 Dunkelrüstung
+s017-0047 66eecbb688808f20 Rosenwams
+s017-0048 2bef98162beef2ed Mörderrobe
+s017-0049 213d6f5ba8fb59c1 Männermantel
+s017-0050 e780f49b0671c42d Heldenkostüm
+s017-0051 c27cb8c07e6f12e6 Legendenrobe
+s017-0052 8ce536c56319bcc8 Königsrüstung
+s017-0053 ce6325f4880acbfc Eisenhelm
+s017-0054 fa003e6625fd9740 Ritterhelm
+s017-0055 91d528c99ef8d8e3 Dunkelhelm
+s017-0056 f8043bcadb1a505b Königshelm
+s017-0057 15be5d4a4f8ce2ae Kaiserhelm
+s017-0058 23b0a31e41667d9f Herrenhut
+s017-0059 083076a6e17ff8fd Pilotenanzug
+s017-0060 31721ffb06e644ff Kampfweste
+s017-0061 a1d2062c6ac17925 Heiligenhabit
+s017-0062 668cd23ca42e2182 Teufelskleid
+s017-0063 81399fe6c3397bb0 Flauschkleid
+s017-0064 ad623205b8c5341e Kampfkleid
+s017-0090 fb62bb2ca717c7d4 Kraftring
+s017-0091 8b75148019ffa606 Kraftring S
+s017-0092 e0addf72a278764a Vitalring
+s017-0093 4557f92353b3aeb6 Vitalring S
+s017-0094 79af1e657a8c27dc Brille
+s017-0095 d22e5bf6b4d6e97e Superbrille
+s017-0096 2f4d2f807c7b9c6f Steppschuhe
+s017-0097 82e1b1a98c66c1d3 Eliteschuhe
+s017-0098 d9600c9c96ae97d6 Ätherstein
+s017-0099 bf6c5b0ee24d0018 Ätherstein G
+s017-0100 4309d5b47b92b26a Antiäther
+s017-0101 ad5295ecba64c7fd Antiäther G
+s017-0102 4a98607cf6c25eb0 Tempo-Ring
+s017-0103 d4cc8c564e87ad82 Tempo-Ring S
+s017-0104 ef64c3b1ddcd3a9f Galanter Gurt
+s017-0105 7c35372a5b1ceca7 Yamatogurt
+s017-0106 2da63e64d2bbfc69 Sparäther
+s017-0107 2ddb6174636e6c39 Zauberring
+s017-0108 f0f471f051eb5eaa Herkulesring
+s017-0109 69427a7dd2a74b47 Händlerkarte
+s017-0110 638d7071bfd7df39 Heilsanhänger
+s017-0111 87cc65be589ae8f5 Glücksmünze
+s017-0112 4e73e05f5fc9953e Lebensstein
+s017-0113 33e6870978f42927 Krisenkraft
+s017-0114 13ec2497d752a47a Wächterring
+s017-0115 f6d42a5561c29908 Ausweichring
+s017-0116 7d9c4bfaa439521f Dunkelmantel
+s017-0117 3cfab622a1f1a545 Kampfschürze
+s017-0118 a6f0fd81435a1068 Körperschutz
+s017-0119 5d1c0e546ff8ce66 Geistesschutz
+s017-0120 3d0779726ef07a10 Giftschutz
+s017-0121 4fe09579c51e4113 Schlafschutz
+s017-0122 1343b470a5ff39d4 Sonnenbrille
+s017-0123 1e0a9c291279533c Hirnschutz
+s017-0124 906da0179de78ba4 Temposchuhe
+s017-0125 67cbb39d31adfc9d Muskelgurt
+s017-0126 5c9853296e2622a4 Doppeläther
+s017-0127 d5d794d577d89e1a Ätherschutz
+s017-0128 d1d07b0f6bde5059 Windring
+s017-0129 38ad4ef0741a9303 Erdring
+s017-0130 756d73a4c0da18f1 Feuerring
+s017-0131 fd1c984e62d8efe4 Wasserring
+s017-0132 93307e058b6a80e5 Ätherumkehr
+s017-0133 197763ac21f57f40 Ätherschleier
+s017-0134 6bd1aaedad1e0206 Äthermaximum
+s017-0135 a71239fd7632f413 Fei-Puppe
+s017-0136 5e9a89a8c72247e2 Bart-Puppe
+s017-0137 da3883ee53335f03 Billy-Puppe
+s017-0138 a1ba66be77a91bff Elly-Puppe
+s017-0139 55e808b0201ac12e Emer-Puppe
+s017-0140 ed70c9bfd41c0d28 Nixenring
+s017-0141 5031a6973732c1b5 Combostern
+s017-0142 85da97f17aab82a2 Chu-chu-Idol
+s017-0143 b3d0cbf6e2dd3487 Andenkenkette
+s018-0010 fbd48597b92ce7e8 Annehmen
+s018-0011 b1d8597bcf6b32b6 Abbruch
+s018-0017 2cf7d154d64e0022 Geg.
+s018-0018 dd047f7374e17520 Team
+s018-0019 fded5a0c48d0680d Selbst
+s018-0020 8d38c25db42dbf6d Gegenstände
+s018-0021 2fbd87cfbe60080b Gold
+s018-0022 c16cf90c269550fa 1
+s018-0023 dd670d73753530c5 Alle
+s018-0024 27c70c86f2760bd4   gelernt.
+s018-0025 31d1307d15a84133 R. Hand
+s018-0026 86a185174113995c L. Hand
+s018-0027 9d6426fbef150321 Links
+s018-0028 4e4b61948a9f7a2b Zurück
+s018-0029 543f3719f354960c Waffe
+s018-0030 e64fd9440858326a Munition
+s018-0031 aaf4fd735911442e Zone
+s020-0000 7db048f4b67a8c1b Lenkschuss
+s020-0001 c95577622ce8d705 Chi-Heilung
+s020-0002 cdae56762451d0ff Eisenmut
+s020-0003 771ecdf138417d12 Gegenkraft
+s020-0004 87a8cdef9ddd417b Yang-Kraft
+s020-0005 e4400487746eb764 Yin-Kraft
+s020-0006 832d2510754c8ddd Strahlkraft
+s020-0007 e6cc523e94b57543 Urknall
+s020-0016 6fa28edd32572d0a Anemoblitz
+s020-0017 4c82fb180a6831ca Terralanze
+s020-0018 2492cf7787c8a935 Thermowürfel
+s020-0019 21697fa0fef1b56c Aquaeis
+s020-0020 d86c8d9469c88f38 Anemobrand
+s020-0021 10caf449b707702a Terrasturm
+s020-0022 93fa5f4e9f09f583 Thermodrache
+s020-0023 cc93fd2cd4ffd13c Aquanebel
+s020-0024 b7a06ee6ca99b632 Anemowelle
+s020-0025 619c25781590d180 Terrageist
+s020-0027 906358b60ff4ed88 Aquafürst
+s020-0048 61d962f59a390235 Lachkrampf
+s020-0049 408e8911943a6b98 Himmelstaler
+s020-0050 99adffb6223fd8d6 Weißer Köder
+s020-0051 6b6a6f351fd31c89 Roter Duft
+s020-0052 86abb4921a59010c Blauer Duft
+s020-0053 00fa88017388723f Weißer Duft
+s020-0054 2947e6870bc3e280 Windmodus
+s020-0055 6ea1455c204ef4f6 Erdmodus
+s020-0056 b614a56e88292588 Feuermodus
+s020-0057 83ce319f2134809d Wassermodus
+s020-0064 7fa557177065ed06 Reines Licht
+s020-0065 1fe4f2c84e85baf7 Heilstrahl
+s020-0066 48cc29a7a90c3acb Himmelslicht
+s020-0067 7c75a875be27502c Götterruf
+s020-0068 03b61e37f6e13f9a Götterblick
+s020-0069 7091b865552ebaea Windschild
+s020-0070 5406ef3fa68f79b0 Erdschild
+s020-0071 c015f48526628362 Feuerschild
+s020-0072 490f526279866387 Wasserschild
+s020-0073 1abc3707bf969f54 Göttermorgen
+s020-0080 9f7bff265f1cc55c Stahlfaust
+s020-0081 c089e5c89c5118e6 Stahlkörper
+s020-0082 aa57180a7196bae7 Stahlgeist
+s020-0083 e12a3646762dfe27 Stahlwille
+s020-0112 96c95a0d36ec3d0b Waldtanz
+s020-0113 e4ae6353b11faa43 Culen-Gebet
+s020-0114 697756be88acebbb Myrm-Gebet
+s020-0115 9628baaab1d8da2f Totstellen
+s020-0116 72728883f33d226d Jungfernkuss
+s020-0117 2e2381c22f6143f6 Waldwind
+s020-0118 d32a4f99b216bf79 Erdgnom
+s020-0119 81343beb86d8b035 Urmythos
+s020-0128 1580923ad577383e Robostrahl
+s020-0129 88da5d0b943987a7 Roborakete
+s020-0130 b91db5e0df3f9da1 Robofaust
+s020-0131 860f1f6f0f832d6f Robotritt
+s020-0132 a854b028b4a49c45 Gravokanone
+s022-0015 7174b3914e9fd0ca Weißstern
+s022-0016 576ca8a81516f79d Braunstern
+s022-0017 5aaa9c004c442ea6 Rotstern
+s022-0018 19767e4237d02ffd Blaustern
+s022-0019 2f14b83c8b4c3418 Hartstern
+s022-0020 ad6fab9a78f5ba38 Tempostern
+s022-0021 8cace38ae71ccfb6 Tragödin
+s022-0022 8f7f6e555c5d7fbf Komödiantin
+s022-0025 3d669493727bebde Blaurose
+s022-0026 46eb5658f34d3aed Rotrose
+s022-0027 e5cfa5c3298311c9 Schwarzrose
+s022-0032 5c66e6df5e285585 Samsons Haar
+s022-0033 c6fff5bd02e66f93 Debug-Objekt
+s022-0034 dc87d94cf392864d Debug-Technik
+s022-0035 5420d14ab7a19b96 Windschwach
+s022-0036 47e44ff59f35e334 Erdschwach
+s022-0037 c53efc84110417c6 Feuerschwach
+s022-0038 eb61dfcbcdb9dcb5 Wasserschwach
+s022-0039 08d09de37cb58abf Stopp!
+s022-0040 7ff2423fef197b08 Schlaf!
+s022-0041 e2952e8d1af0f0ec Schwächling
+s022-0042 651b16271d226204 Konfusion
+s022-0043 e99c0908d36649af Panzerlos
+s022-0044 7a4ef63f504203e3 EXP-Kugel
+s022-0045 5ef54f6bbcda113b Combokugel 10
+s022-0047 924d93f3f9d9965c Option
+s022-0050 23f8130dcfc3b808 Notzelt
+s022-0051 ba5079eed7a24cf4 KRF-Drive
+s022-0052 ed6e99fe586763fc VIT-Drive
+s022-0053 d5315554ae8f6168 ÄTH-Drive
+s022-0054 b97dba7df73e7de8 ÄTHABW-Drive
+s022-0055 8e66e4157996b67e HP-Drive
+s022-0056 8895d6b93ff2dd3b EP-Drive
+s022-0058 16be6cbe6689401e Hob-Fleisch
+s022-0060 8d5768b2eb9f3b14 Fangzahn
+s022-0061 60a11b1ecc180378 Augapfel
+s022-0062 2637995a45ee98d1 Schuppen
+s022-0063 0b436c4691443641 Bizfrucht
+s022-0065 930bc041461c5f72 Aribeere
+s022-0066 9f7f3eb9089ddffd Rettich
+s022-0067 ed93be3609c7e712 Duriansaft
+s022-0068 0f01bc1b04a03961 Nisan-Wasser
+s022-0069 887025ee016b4c12 Aveh-Wasser
+s022-0070 b122419d3d146088 Spielpistole
+s022-0072 d2cc156e4d76c2f7 Anoret-Samen
+s022-0073 8d95a8a16c52a194 Anoret-Frucht
+s022-0074 6e71ab9e1a2ab502 Bulimy-Samen
+s022-0075 f13afd3fc0686133 Bulimy-Frucht
+s022-0076 4d3cccad12abf319 SSP-Orden
+s022-0077 1fb8df644765505f Versteckorden
+s022-0078 cca3b71118c37938 Fangorden
+s022-0079 77f011637f1fe8ca Nixenträne
+s022-0080 7801075ec31a780f UFO-Foto
+s022-0081 f049fc53d7d1495e Generalschl.
+s022-0082 737a4676d51bb315 Kanalschl.
+s022-0083 498cc0f8d6119ffe Glöckchen
+s022-0084 2dfce1935db4ec22 Buch 1
+s022-0085 2e2243935dd4aee5 Buch 2
+s022-0086 2e1edd935dd1cbbc Buch 3
+s022-0087 72baab3e9475300b Spinne
+s022-0088 2c0aedd0c49c1695 Vogelei
+s022-0089 ee63cef054f49395 Hundefutter
+s022-0090 ff1d71ff7c879dd9 Goldklumpen
+s022-0091 d8841c605644677c Spinnennetz
+s022-0092 fef8d2cd9c62bacd M-Disk
+s022-0093 a79866d486b23a89 Chu-chu-Puppe
+s022-0096 5b5a3536d4970adf Kabinenschl.
+s022-0097 428145e02bc702ef Kislev-Karte
+s022-0098 ec192a0c332057a4 Merkava-Karte
+s022-0099 c4dc6abd6f005464 Shevat-Karte
+s022-0100 7adfb4c6c41c9961 Stein
+s022-0101 ac1a9a381f9e5302 Morgenstein
+s022-0102 7ed5bd62496ae6c9 Abendstein
+s022-0103 19a5173f0b84c550 Nachtstein
+s022-0104 9bcc30868c647646 Goldbarren
+s022-0105 62c3e7914058157b Elfenbein
+s022-0106 1349ad60f96adfd5 Militärkarte
+s022-0107 bed3c1a769e1204d Arbeitspass
+s022-0108 1877e219fcd7be70 Dreckplakette
+s023-0001 ace3bf25291e834a Zauberstab
+s023-0002 799ea1888b04f826 Arkanstab
+s023-0003 96ada35a3fa0d43b Hitzestab
+s023-0004 bdc1084dfb2b150e Mondstab
+s023-0005 e2dc9e6600a64cb2 Kriegsstab
+s023-0006 b9e9386c0d58f198 Donnerstab
+s023-0007 48352c168796fb37 Steinstab
+s023-0008 0f8c2ac9ea2e02d6 Flammenstab
+s023-0009 5e96c3bea9add219 Eisstab
+s023-0010 b66488e8a0731e89 Königinstab
+s023-0011 377837789b1ce473 Sprengstab
+s023-0012 3e4dc4a61ba59bc2 Dunkelstab
+s023-0013 773a60316a590c24 Chaosstab
+s023-0014 8b44ea1e4cd22806 Psychostab
+s023-0015 c89b98e80e550603 Schädelstab
+s023-0016 dc143518c6918be2 Ledergeißel
+s023-0017 12a80468e339f72b Eisengeißel
+s023-0018 06758baa8981f2c1 Knallgeißel
+s023-0019 d0e7826764c8ab29 Kobraknaller
+s023-0020 dda0cf9ca30e6545 Natternstich
+s023-0021 66e36279a7862466 Schwarzotter
+s023-0022 c791b945d1146230 Silberblut
+s023-0023 d75ea47887efc10d Auspeitscher
+s023-0024 598bed44b8e243a1 Wüstenwurm
+s023-0025 d25f61435ac2a4ec Schallwelle
+s023-0026 7635594351afad7e Wundergeißel
+s023-0027 95443ec416053ba3 Thors Donner
+s023-0028 5458338c94485a95 Todesotter
+s023-0031 0b0417dffd7edec6 Pist.B&J M10
+s023-0032 b491b2d8d71f6495 Pist.B&JM686
+s023-0033 070f3ab52b7f6fc8 Pate
+s023-0034 d0f0d90f93f9597e Arkebuse
+s023-0035 f04d4741dcab0ab0 Ätherpistole
+s023-0037 95ea1b0070c3fd4a Schrotflinte
+s023-0039 a940befa83b9fdb2 Sengokustahl
+s023-0040 6bbf84e3f6ef6f98 Yamameklinge
+s023-0041 6b6e5d4ac7239dbf Yamotoklinge
+s023-0042 d56eb23a9512e9e3 Mumyoklinge
+s023-0050 cbeade2eddc65d56 Mun. B&JM10A
+s023-0051 0b2768a2cb038928 Mun. B&JM10S
+s023-0052 1283f152b00bf41b Mun. B&JM10X
+s023-0053 c4c59a25b37f6437 Mun.B&JM686A
+s023-0054 a00e48c5bfdc3c81 Mun.B&JM686S
+s023-0055 ae9ce82d7f36b508 Mun.B&JM686X
+s023-0056 2e3fcd64c4df6c17 Patenkugel
+s023-0057 2c7aa7611b3f3c42 Schrot 50
+s023-0058 87a146774e1b0081 Schrot 60
+s023-0059 8c2cd8744515f348 Schrot 70
+s023-0060 3ca6bd12426837c7 Schrot 80
+s023-0061 3bf36205582b2943 Mun. MatAero
+s023-0062 82f1d0fcd5eff9ae Mun.MatTerra
+s023-0063 c0869ce221e63764 Mun. MatPyro
+s023-0064 d2cd4e8e64fd7a26 Mun.MatHydro
+s023-0065 3d15f60898046f4f Mun.MatLumin
+s023-0066 f17efe2ef5bbd1cd Mun.MatUmbra
+s023-0067 c8048ff10c0a1b2d Mun. ÄtWind
+s023-0068 77e448f7528558df Mun. ÄtErde
+s023-0069 e9f59bc968c9b331 Mun. ÄtFeuer
+s023-0070 6756ef74a085f6b6 Mun.ÄtWasser
+s023-0071 f0798c9f8c9c2971 Mun. ÄtLicht
+s023-0072 9f61883904da26f5 Mun.ÄtDunkel
+s030-0003 2365cc6bd43dc77c Doppelschlag
+s030-0004 ccb9d7f82efe5318 Hartschlag
+s030-0005 7a6beca9ea54ab98 Prügelsturm
+s030-0006 eb8d0c76b9ef919f Schallstoß
+s030-0007 f22a7536d2186c67 Herzstoß
+s030-0008 4a9886e83d677e77 Megaschlag
+s030-0009 27cdfe93ecd5b163 Blitzstoß
+s030-0010 dadb845e3f412dbd Hohe Diva
+s030-0011 b8166caf198f01f8 Flammentanz
+s030-0012 77e433b10bddffc3 Blitzflegel
+s030-0013 e9d5e8e6edc6e7eb Blaue Salve
+s030-0014 4079e37f997e13f9 Dunkle Diva
+s032-0003 d781716393e17b84 Kettenhieb
+s032-0004 59521f42a7809c6a Schlagnatter
+s032-0005 c6f878360675140d Funkenwelle
+s032-0006 bab1863909f60fab Blutnatter
+s032-0007 97be763032d48e4b Hiebsturm
+s032-0008 9cbfabb811bce5e0 Todeskanone
+s032-0009 64b9326c873e5301 Tanzwelle
+s032-0010 2861e2841952f475 Doppelnatter
+s032-0011 c5bf8ca3cfd00114 Luftstoß
+s032-0012 567f2a81c86b64e2 Meteorfall
+s032-0013 a2fc60fc9909fc02 Totentanz
+s032-0014 621543889dca4e17 Seelenende
+s033-0003 c2eb336d715e90f0 Doppelknall
+s033-0004 58744c09e7b53e6c Hartknall
+s033-0005 e41c668f38245b72 Hartschuss
+s033-0006 7278151178c4d99d Feuerstoß
+s033-0007 6f8452d6b2125f91 Wuchtschuss
+s033-0008 03523946ce737c03 Himmelsfaust
+s033-0009 cfe3e7cbf0d9ae19 Brandschuss
+s033-0010 ba039aaad6d98bb8 Hart-Gatling
+s033-0011 575227778236091a Luft-Gatling
+s033-0012 204d5ba21df7edd0 Tausend
+s033-0013 6370e949a99ea22a Himmelsstieg
+s033-0014 2913221fe1be86b2 Himmelsseele
+s034-0003 2f14ff5086746ff6 Bohrkrieg
+s034-0004 c173d2d4d23ff3e6 Bombenkopf
+s034-0005 f35c68de4f3ce9f4 Bohrhammer
+s034-0007 d01c7e4cb2bf0d39 Wirbel D
+s034-0009 9c66675ff09bbf27 Megakörper
+s034-0011 e55f01227e956593 Schrott
+s034-0012 e36176de09221c19 Bohrkaiser
+s034-0013 6141c0c879768458 Stoßkaiser
+s034-0014 b50269fa4ea7d5a0 Eisenkaiser
+s036-0003 d3e049e9803d3db9 Megahammer
+s036-0004 9a30d18ecb958371 Dynakampf
+s036-0005 4d60bbd95a99fba9 Gravofaust
+s036-0006 fc403a51a2eb61a7 Dynasturm
+s036-0007 0aa095884ab89f93 Kopfsprung
+s036-0008 ecc60a1c39c0e4dc Gravopresse
+s036-0009 905eb161409d0aba Meteorpresse
+s036-0010 190b3e2c930ce06c Eisenbruch
+s036-0011 f652d648712f31ec Eisensturm
+s036-0012 5ab1a30ba08052a5 Flammenstoß
+s036-0014 e6129bd146a66c73 Marias Hieb
+s037-0003 0d5a4272de4abbdd Armschlag
+s037-0004 74af77fa4ba90783 Luftschlag
+s037-0005 035c259cba446da2 Tanzschlag
+s037-0006 f033d57b1afddd92 Satanshand
+s037-0007 d41275d813be0c9a Satansgriff
+s037-0008 7088023d504a0c50 Satansvogel
+s037-0009 ac8d053ec320fe07 Todesdreh
+s037-0010 73fba8c7ba7651db Todesjagd
+s037-0011 ad31be0b6c4074e7 Requiem
+s037-0012 cf40f7c6e18c8e56 Dunkelwelle
+s037-0013 101ae1a20117ba4c Dunkelmacht
+s037-0014 3831911d1dd8b47f Dunkelwelt
+s040-0006 b467cc5d8a8163db Blutgeißel
+s050-0001 5606349dc24b6b04 Extra-Pz.
+s050-0002 91f12e2427829570 Extra-Pz.+1
+s050-0003 9224282427ade4d7 Extra-Pz.+2
+s050-0004 9220c22427ab01ae Extra-Pz.+3
+s050-0005 921d5c2427a81e85 Extra-Pz.+4
+s050-0006 9219f62427a53b5c Extra-Pz.+5
+s050-0007 9216902427a25833 Extra-Pz.+6
+s050-0008 92132a24279f750a Extra-Pz.+7
+s050-0009 967017661263ec72 Extra-Pz. DX
+s050-0010 a243f6dfab918858 Leicht-Pz.+1
+s050-0011 a24090dfab8ea52f Leicht-Pz.+2
+s050-0012 a23d2adfab8bc206 Leicht-Pz.+3
+s050-0013 9a2fd0353d956527 Silber-Pz.
+s050-0014 da66624cccb02e4b Silber-Pz.+1
+s050-0015 aafd2101e0fae68e Leichtmetall
+s050-0016 5d18441dbf892c93 Schwermetall
+s050-0017 cdb30d0b41775b63 Strahlschutz
+s050-0018 d14cf98163067975 Spiegel-Pz.
+s050-0019 26eabb943918c04d Spiegel-Pz+1
+s050-0020 d7cf1437b90b2d42 Glimmer
+s050-0021 1db7da004922c093 Isolier-Pz.
+s050-0022 3455ef37bfac4237 Isolier-Pz+1
+s050-0023 5e9d452d3d201424 Molekül-Pz.
+s050-0024 73109f0561b8cf42 Druck-Pz.
+s050-0025 f74e45f4db7254a2 Druck-Pz.+1
+s050-0026 9f602306d8589ba2 Stoßschutz
+s050-0027 2a7f5d78df5fafaf Siegel-Pz.
+s050-0028 15386e2cab3cb613 Siegel-Pz.+1
+s050-0029 3d324393bb821e5b Engel-Pz.
+s050-0030 85e9c9f151f5a7c7 Engel-Pz.+1
+s050-0031 8e74aef156c3aa01 Engel-Pz. S
+s050-0032 211c60560f75789a Äther-Pz.
+s050-0033 ed5071684b26169a Äther-Pz.+1
+s050-0034 ed3f73684b17a6cd Äther-Pz.+2
+s050-0035 ed3c0d684b14c3a4 Äther-Pz.+3
+s050-0036 d389f466618c308f Windhülle
+s050-0037 9001a172d78b4b71 Erdhülle
+s050-0038 f8e37835682ca667 Feuerhülle
+s050-0039 335cf3330cb8f57a Wasserhülle
+s050-0040 2b86b1713547cb81 Guss-Pz.
+s050-0041 ae8ea322535f2237 Alter Chip
+s050-0042 d336b8dfd1c86ce3 Simpler Chip
+s050-0043 fece5841034255ec Reakt.-Chip
+s050-0044 4ee3a47b9590f3c7 Abwehrchip
+s050-0045 4cc35234dffe591d Chip A
+s050-0046 109cf4e1419cee7c Chip B
+s050-0047 fc5e4ad6a0eab653 Chip C
+s050-0048 cbf8828d35a985b2 Chip D
+s050-0049 f2fe1edfb1636af9 Chip E
+s050-0050 9e0c9e2ddaa7f788 Chip F
+s050-0051 f9f3148cc76fcf9f Chip G
+s050-0052 06316213646d5f95 Chip A+1
+s050-0053 9046817b3cb7d128 Chip B+1
+s050-0054 c6913fe59b66bbdf Chip C+1
+s050-0055 bb060f8648484cd2 Chip D+1
+s050-0056 dd03bbe5b0143689 Chip E+1
+s050-0057 0e27748a9b0d667c Chip F+1
+s050-0058 398b7743fea713c3 Chip G+1
+s050-0060 b249f5ebf6cd2fd4 Strahlsperre
+s050-0061 18ec1f595e16c709 Erdung
+s050-0062 7112b5463a9e2837 Druckmatte
+s050-0063 56d4f552f0c89e44 Luftdichtung
+s050-0064 962f6914b822b623 Rauschfilter
+s050-0065 6ac03c29bee3bd54 Anti-Engel
+s050-0066 2ee74e9580cb017e O2-Flasche
+s050-0067 84f5b6534195ada8 Magnetmantel
+s050-0069 f0f829f25801a6d1 Goldplatte
+s050-0070 691809b7c15f20b9 Siegelwall
+s050-0071 5efeec7b53e32179 Tuningmodul
+s050-0073 e3ca1a8fe731d568 Windstein
+s050-0074 888c45ba18be62f2 Erdstein
+s050-0075 d8127c67422e7280 Feuerstein
+s050-0076 59aa656aa25c9d2f Wasserstein
+s050-0077 a6e83cd75b540c12 Spritsparer
+s050-0079 504dd7c213097f69 Kraftmagie
+s050-0080 bc310b03049a59ca Linsenschutz
+s050-0081 390d2b1ceadf8f1a Doppelhülle
+s050-0082 ec5de9d1af901968 Schwerthülle
+s050-0083 dc3c99d95df600eb Magieschutz
+s050-0084 e10e92bb8bc38b9c Motorschutz
+s050-0085 3aa13c4445190830 Pilotschutz
+s050-0086 19436ebf86864c20 Tankschutz
+s050-0087 f6aa7a7d96de5360 Panzerkitt
+s050-0088 8d252c12cc3ee05c Laufschutz
+s050-0089 2e3ce32e6cd09067 Panzerschutz
+s050-0090 3609f25fb0bf725a Rahmen HP10
+s050-0091 6a61fc5fce8042d8 Rahmen HP30
+s050-0092 5937ce5fc4d2eb6e Rahmen HP50
+s050-0093 8cb6585fe1daf1ac Rahmen HP70
+s050-0094 7b55ca5fd7ff67b2 Rahmen HP90
+s050-0095 28ed997a8f832358 Effektlöser
+s050-0096 cdb1d0584b1c3d0b Todbringer 1
+s050-0097 cdd066584b36397c Todbringer 2
+s050-0098 cdd3cc584b391ca5 Todbringer 3
+s050-0101 88cd29bacd0121d2 Lader A
+s050-0102 f9793fc23fdb5db4 Lader S
+s050-0103 f5f4c47f08816081 Lader X
+s050-0104 1e9d7e913db4cf23 Lader Z
+s051-0001 0abdb4dcb117ade1 ZauberstabG
+s051-0002 adf82d0439d3d404 ArkanstabG
+s051-0003 82b0cdd3f07e6353 EisenfaustG
+s051-0004 49f0bc689b8007a0 SchonstabG
+s051-0005 aa61f15a1eb65857 HitzestabG
+s051-0006 051fae8f4bf4adae DonnerstabG
+s051-0007 48e19548652ab303 SteinstabG
+s051-0008 99a31718ec90fd14 FlammenstabG
+s051-0009 687441fa52be2bed EisstabG
+s051-0010 30de939ff616cf55 ChronostabG
+s051-0011 114effd57866e04f RauchstabG
+s051-0012 f1a38bf7b5a63ffa ChaosstabG
+s051-0016 8a47b282e05ec128 LedergeißelG
+s051-0017 f2a87edc476d3b9d EisengeißelG
+s051-0018 6acddff4f6743988 KnallgeißelG
+s051-0019 74b2abe4a9940f88 NatterstichG
+s051-0020 a64f6e1dbc854de2 Schw.OtterG
+s051-0021 f2343624e1f0271d SilberblutG
+s051-0022 706e875bf95bf45e ThordonnerG
+s051-0023 c392f76a016f80c3 SchallwelleG
+s051-0031 8eee37679b6610aa Pist. G-M10
+s051-0032 5d8670c87f94132f Pist. G-M686
+s051-0033 7c5bdfd4fe22c4e3 G-Pate
+s051-0034 e1d3ab1ea11b386d G-Arkebuse
+s051-0035 ae45cccc7f83fe7e G-Äth.Pist.
+s051-0037 318fa1ca54da014a G-Gatling
+s051-0041 748dc1bc41265aad Yamatoklinge
+s051-0042 ce5e397e7a2ffe79 Kijinklinge
+s051-0043 f4eab32a7d74381e Kishinklinge
+s051-0050 c2184957d3fb0cdc Mun. G-M10A
+s051-0051 fdce668d62af97ea Mun. G-M10S
+s051-0052 78e8e84d8aa724cd Mun. G-M10X
+s051-0053 334273e4a896e5d1 Mun. G-M686A
+s051-0054 9f12d6ac506b392b Mun. G-M686S
+s051-0055 97b64dfc6b62ce38 Mun. G-M686X
+s051-0056 f94c735394f17bb2 G-Patenkugel
+s051-0057 4325a77a47645439 Mun. G-GG040
+s051-0058 7ad9d6c801ec90d3 Mun. G-GG060
+s051-0059 1d6e4bfe5f5ce62d Mun. G-GG080
+s051-0060 1f54fc823c40de92 Mun. G-GG100
+s051-0061 b133fca2ea7c5743 Mun. G-MAero
+s051-0062 f8326b9a684127ae Mun.G-MTerra
+s051-0063 35c7377fb4376564 Mun. G-MPyro
+s051-0064 480de92bf74ea826 Mun.G-MHydro
+s051-0065 b25690a62a559d4f Mun.G-MLumin
+s051-0066 66bf98cc880cffcd Mun.G-MUmbra
+s052-0000 bb68acfc68a9c47f HP-Reparatur
+s052-0002 2cf0218a8262a5ab Thorwelle
+s052-0003 89fa59149fc4848a Flammenhölle
+s052-0017 8493e8642456bf7b Ygg-Bomben
+s052-0018 cd5b34095f798371 Ygg-Kanone
+s052-0021 ab7ab527f5151ea5 Jessiekanone
+s052-0033 3e0825e5e994692e Raketenpod
+s052-0034 a171823455026526 Gravokanone

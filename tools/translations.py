@@ -17,7 +17,8 @@ src/runtime/crates/xem-core/locale/<language>/*.txt, hold one line per text:
 12's message 3; s22-0005: system data resource 22's entry 5; and so on, see
 GROUPS), <hash> the original's 16 hex digits, and the translation is markup:
 characters, which the font of the language turns into glyphs
-(xem_core::locale, the extra glyphs it composes from the game's own), and
+(xem_core::locale: the extra glyphs it composes from the game's own, or a
+font of the language's own, font.txt, tools/hanzi_font.py), and
 controls in braces, the codes window_reveal_text interprets ({n} a new line,
 {p} a page, {wait 30}, {name 128}, ...; CONTROLS below). A line without a
 translation translates its text to nothing.
@@ -194,11 +195,13 @@ class Token:
 
 class Characters(dict):
     """The characters a language adds to the font and their two-byte codes;
-    `wide` holds those the game draws 3 columns wide."""
+    `wide` holds those the game draws 3 columns wide, and `font` is set for a
+    language with a font of its own (FONT_PAGES), which writes without spaces."""
 
-    def __init__(self, codes=(), wide=()):
+    def __init__(self, codes=(), wide=(), font=False):
         super().__init__(codes)
         self.wide = frozenset(wide)
+        self.font = font
 
 
 def glyph(code: int, char: str, columns: int = 0) -> Token:
@@ -259,6 +262,22 @@ def encode(markup: str, extra: dict[str, int] | None = None) -> bytes:
 
 
 EXTRA_GLYPHS = 0xFF20  # a language's added letters: 0xFF20 on (src/port/locale.c)
+# A script the game's font has no letters for (Chinese) brings a font of its
+# own, locale/<language>/font.txt: a line a character, then its 11 rows of 12
+# columns, three hex digits a row, the leftmost column the high bit. Character
+# n of the file is the two-byte glyph of page FONT_PAGES[n // 238], second
+# byte 0x10-0xFD (past the controls, short of the game's own two-byte glyphs'
+# first bytes), drawn 3 columns wide (src/port/locale.c xem_font_glyph). While
+# the language is active the font's two-byte threshold is the first of these
+# pages (xem_core::locale::activate), so no text it shows may hold the game's
+# own glyphs from there up (`misread`).
+FONT_PAGES = range(0xE0, 0xF0)
+FONT_SECOND = range(0x10, THRESHOLD)
+# The stat panels' words and the rows of letters (SMALL) are drawn in such a
+# language from characters 7 rows tall, private-use ones of its font, 12
+# pixels each; the original's letters advance 6 in a word and 8 in a row.
+SMALL_FONT = re.compile(f"[{chr(0xE000)}-{chr(0xF8FF)}]+")
+SMALL_FONT_COLUMNS = {"word": 4, "row": 3}
 
 
 def glyph_columns(code: int) -> int:
@@ -873,11 +892,41 @@ WORK_RE = re.compile(r"^(?P<where>[a-z]+\d{3}-\d{4})(?: \[(?P<flags>[^\]]*)\])?(
 HERE = "here"
 
 
+def read_font(path: Path) -> dict[str, tuple[int, ...]]:
+    """A font.txt's characters in its order, each its 11 rows of 12 bits."""
+    glyphs = {}
+    for line in path.read_text().splitlines():
+        if not line or line.startswith("#"):
+            continue
+        char, rows = line.split(" ")
+        glyphs[char] = tuple(int(rows[at : at + 3], 16) for at in range(0, 33, 3))
+    return glyphs
+
+
+def misread(text: Text) -> bool:
+    """Whether a text left as the original holds glyphs of its own a language
+    with its own font reads as that font's (the developers' Japanese
+    placeholders; no other text does)."""
+    return any(FONT_PAGES[0] <= token.code < THRESHOLD or token.code >> 8 >= THRESHOLD and token.code != 0xFFFF
+               for token in tokens(text.markup) if token.kind == "glyph")
+
+
+def untranslated(texts, extra: Characters, done) -> list[Text]:
+    """The texts a translation lacks: those worth one not in `done` (hashes),
+    and any the language's own font would misread."""
+    return [t for t in texts if t.hash not in done and (translatable(t) or extra.font and misread(t))]
+
+
 def language_characters(language: str) -> Characters:
     """The characters a language adds to the font, from its glyphs.txt
     (`<char> <base> <accent> ...` lines): two-byte glyphs 0xFF20 on in file
     order (a second byte past the controls' 00-0F), those marked `wide` 3
-    columns wide."""
+    columns wide; or the characters of its own font (font.txt, FONT_PAGES)."""
+    font = SHIPPED / language / "font.txt"
+    if font.exists():
+        extra = {char: FONT_PAGES[0] + n // len(FONT_SECOND) << 8 | FONT_SECOND[n % len(FONT_SECOND)]
+                 for n, char in enumerate(read_font(font))}
+        return Characters(extra, extra, font=True)
     path = SHIPPED / language / "glyphs.txt"
     extra, wide = {}, set()
     for line in path.read_text().splitlines():
@@ -928,9 +977,11 @@ def problems(original: Text, translation: str, extra: dict[str, int], own_layout
         if len(page) > rows:
             found.append(f"a page of {len(page)} lines (at most {rows})")
             break
-    if original.small and not SMALL[original.small].fullmatch(translation):
-        found.append(f"not spelled with the small font's letters, digits and full stop ({SMALL[original.small].pattern})")
     widest = max(max(p) for p in new_pages)
+    if original.small and getattr(extra, "font", False) and SMALL_FONT.fullmatch(translation):
+        widest = SMALL_FONT_COLUMNS[original.small] * len(translation)
+    elif original.small and not SMALL[original.small].fullmatch(translation):
+        found.append(f"not spelled with the small font's letters, digits and full stop ({SMALL[original.small].pattern})")
     if widest > columns:
         found.append(f"a line of {widest} columns (at most {columns}, {columns // 2} letters)")
     return found
@@ -960,13 +1011,18 @@ def may_add_pages(original: Text) -> bool:
 # Marks a line never begins with: French sets them after a space ("Quoi ?"),
 # which stays with the word before it.
 NO_BREAK_BEFORE = "?!:"
+# A language with a font of its own writes without spaces: its lines break
+# between any two characters but before a mark that closes or after one that
+# opens, and never within a word or number of the game's narrow letters.
+NO_LINE_START = "，。、；：？！…—～·・”’）》〉」』％%,.:;?!)\"'"
+NO_LINE_END = "“‘（《〈「『("
 
 # Where `paginate` ends a page: after a sentence's closing mark, a clause's,
 # or a word (closing quotes and controls that show nothing may follow), and
 # what each costs beside a page more and a line broken in two.
-SENTENCE_ENDS = ".!?…‥！？"
-CLAUSE_ENDS = ",;:"
-CLOSING = "\"')”」』"
+SENTENCE_ENDS = ".!?…‥！？。"
+CLAUSE_ENDS = ",;:，；：、"
+CLOSING = "\"')”」』’）》"
 SENTENCE_END, CLAUSE_END, WORD_END = 0, 2, 6
 PAGE, BROKEN_LINE = 4, 1
 
@@ -983,13 +1039,27 @@ def page_end(toks: list[Token]) -> int:
     return WORD_END
 
 
-def paginate(lines: list[list[Token]], rows: int) -> list[list[list[Token]]]:
+def breaks(line: list[Token], at: int) -> bool:
+    """Whether a line written without spaces may break before its token `at`
+    (NO_LINE_START): between two characters of which one is wide, or beside
+    an insertion; a control that shows nothing stays with what it follows."""
+    after = line[at]
+    before = next((t for t in reversed(line[:at]) if t.kind == "glyph" or t.kind in INSERT_COLUMNS), None)
+    if before is None or after.kind != "glyph" and after.kind not in INSERT_COLUMNS:
+        return False
+    if before.kind == "glyph" and before.char in NO_LINE_END or after.kind == "glyph" and after.char in NO_LINE_START:
+        return False
+    return any(t.kind in INSERT_COLUMNS or t.columns == 3 for t in (before, after))
+
+
+def paginate(lines: list[list[Token]], rows: int, refill=None) -> list[list[list[Token]]]:
     """A page's lines in pages of at most `rows` lines that end where a
     sentence ends where they can, else a clause. A page may end within a
     line, after a sentence or a clause, its rest beginning the next page.
     The pages are the cheapest by PAGE a page, `page_end` an end and
     BROKEN_LINE a line broken there (a page more rather than an end after a
-    word, two pages more no), then the most even."""
+    word, two pages more no), then the most even. A language written without
+    spaces gives `refill`, a page's lines as they will fill it."""
     space = lambda t: t.kind == "glyph" and t.code == CODES[" "]  # noqa: E731
     pieces: list[tuple[int, list[Token], list[Token]]] = []  # its line, its tokens, the spaces after it there
     for number, line in enumerate(lines):
@@ -1003,6 +1073,9 @@ def paginate(lines: list[list[Token]], rows: int) -> list[list[list[Token]]]:
                     pieces.append((number, line[start:at], line[at:end]))
                     start = at = end
                     continue
+            elif refill and at > start and breaks(line, at) and page_end(line[start:at]) < WORD_END:
+                pieces.append((number, line[start:at], []))
+                start = at
             at += 1
         pieces.append((number, line[start:], []))
 
@@ -1010,11 +1083,21 @@ def paginate(lines: list[list[Token]], rows: int) -> list[list[list[Token]]]:
         (before, toks, _), after = pieces[y - 1], pieces[y][0]
         return page_end(toks) + (BROKEN_LINE if before == after else 0)
 
+    def page(x, y):  # the lines of pieces x to y
+        made: list[list[Token]] = []
+        for at in range(x, y):
+            number, toks, _ = pieces[at]
+            if at > x and pieces[at - 1][0] == number:
+                made[-1] = made[-1] + pieces[at - 1][2] + toks
+            else:
+                made.append(list(toks))
+        return made
+
     best = [((0, 0), 0)]  # by pieces paged: the least (cost, sum of squared page lengths), where the last page begins
     for y in range(1, len(pieces) + 1):
         options = []
         for x in range(y - 1, -1, -1):
-            count = pieces[y - 1][0] - pieces[x][0] + 1
+            count = len(refill(page(x, y), x)) if refill else pieces[y - 1][0] - pieces[x][0] + 1
             if count > rows:
                 break
             (cost, even), _ = best[x]
@@ -1023,27 +1106,22 @@ def paginate(lines: list[list[Token]], rows: int) -> list[list[list[Token]]]:
     pages, y = [], len(pieces)
     while y:
         x = best[y][1]
-        page: list[list[Token]] = []
-        for at in range(x, y):
-            number, toks, _ = pieces[at]
-            if at > x and pieces[at - 1][0] == number:
-                page[-1] = page[-1] + pieces[at - 1][2] + toks
-            else:
-                page.append(list(toks))
-        pages.append(page)
+        pages.append(page(x, y))
         y = x
     return pages[::-1]
 
 
 def wrap(original: Text, translation: str, extra: dict[str, int], own_layout: bool = False) -> str:
     """The translation with every line too wide for its window broken at its
-    spaces (never before one of NO_BREAK_BEFORE, and keeping its indent).
+    spaces (never before one of NO_BREAK_BEFORE, and keeping its indent), or
+    between characters where the language writes without them (`breaks`).
     Where a page may be added, a page with more lines than the window's rows
     has each sentence's lines filled anew (a line that ends a sentence, a
     speaker's name above their quoted words and indented lines stay as they
     are); if it still has too many, it is split into pages at sentences'
     ends where it can (`paginate`), each filled anew."""
     columns, rows = limits(original, own_layout)
+    unspaced = getattr(extra, "font", False)
     toks = tokens(translation, extra)
     split: list[list[list[Token]]] = [[[]]]
     for token in toks:
@@ -1068,24 +1146,33 @@ def wrap(original: Text, translation: str, extra: dict[str, int], own_layout: bo
                 lead += 1
             if any(space(token) for token in line[:lead]):
                 indent, line = line[:lead], line[lead:]
-            words, current = [], []
+            words, current = [], []  # each word and whether a space parts it from the one before
+            spaced = False
             for at, token in enumerate(line):
                 follows = line[at + 1] if at + 1 < len(line) else None
-                if space(token) and not (current and follows is not None and follows.kind == "glyph"
+                if unspaced and current and breaks(line, at) and not space(token):
+                    words.append((current, spaced))
+                    current, spaced = [token], False
+                elif space(token) and not (current and follows is not None and follows.kind == "glyph"
                                          and follows.char in NO_BREAK_BEFORE):
                     if current:
-                        words.append(current)
-                    current = []
+                        words.append((current, spaced))
+                    current, spaced = [], True
                 else:
                     current.append(token)
             if current:
-                words.append(current)
+                words.append((current, spaced))
+            # No line of a single character ends a paragraph.
+            if unspaced and len(words) > 1 and not words[-1][1] \
+                    and sum(t.kind == "glyph" and t.char not in NO_LINE_START for t in words[-1][0]) == 1:
+                last, _ = words.pop()
+                words[-1] = (words[-1][0] + last, words[-1][1])
             row = list(indent)
-            for word in words:
-                if row and row != indent and width(row) + 2 + width(word) > columns:
+            for word, spaced in words:
+                if row and row != indent and width(row) + 2 * spaced + width(word) > columns:
                     lines.append(row)
                     row = []
-                if row and row != indent:
+                if row and row != indent and spaced:
                     row.append(glyph(CODES[" "], " "))
                 row.extend(word)
             lines.append(row)
@@ -1103,13 +1190,14 @@ def wrap(original: Text, translation: str, extra: dict[str, int], own_layout: bo
                     and page_end(out[-1]) != SENTENCE_END and not (speaker and len(out) == 1)):
                 while space(out[-1][-1]):
                     out[-1].pop()
-                out[-1] += [glyph(CODES[" "], " "), *line]
+                joined = unspaced and any(t.kind == "glyph" and t.columns == 3 for t in (out[-1][-1], line[0]))
+                out[-1] += line if joined else [glyph(CODES[" "], " "), *line]
             else:
                 out.append(list(line))
         return out
 
     def opens_with_quote(line):
-        return next((t.char == '"' for t in line if t.kind == "glyph" and not space(t)), False)
+        return next((t.char in '"“' for t in line if t.kind == "glyph" and not space(t)), False)
 
     out_pages = []
     for number, page in enumerate(split):
@@ -1117,7 +1205,8 @@ def wrap(original: Text, translation: str, extra: dict[str, int], own_layout: bo
         if len(lines) > rows and may_add_pages(original):
             speaker = number == 0 and len(page) > 1 and opens_with_quote(page[1]) and not opens_with_quote(page[0])
             lines = fit(sentences(page, speaker))
-            parts = paginate(lines, rows) if len(lines) > rows else [lines]
+            refill = (lambda part, at: fit(sentences(part, speaker and not at))) if unspaced else None
+            parts = paginate(lines, rows, refill) if len(lines) > rows else [lines]
             out_pages.extend(fit(sentences(part, speaker and not at)) for at, part in enumerate(parts))
         else:
             out_pages.append(lines)
@@ -1229,7 +1318,7 @@ SAME = "same.txt"  # texts whose translation is the original (<where> <hash>)
 
 def shipped_files(language: str) -> dict[str, list[str]]:
     return {path.name: path.read_text().splitlines() for path in sorted((SHIPPED / language).glob("*.txt"))
-            if path.name not in ("glyphs.txt", SAME)}
+            if path.name not in ("glyphs.txt", "font.txt", "LICENSE.font.txt", SAME)}
 
 
 def same_as_original(language: str) -> set[str]:
@@ -1289,7 +1378,7 @@ def merge(args) -> int:
             files[SAME].append(f"{where} {original.hash}")
             continue
         files[file_for(where)].append(shipped_line(where, original.hash, translation))
-    missing = [t.where for t in texts.values() if translatable(t) and (t.where, False) not in work]
+    missing = [t.where for t in untranslated(texts.values(), extra, {texts[where].hash for where, here in work if not here and where in texts})]
     out = SHIPPED / args.language
     out.mkdir(parents=True, exist_ok=True)
     for name in [*FILES, SAME]:  # every file xem_core::locale embeds, empty or not, and the list
@@ -1347,7 +1436,10 @@ def check(args) -> int:
     for digest in same & seen:
         print(f"{SAME}: {texts[digest].where} is translated and listed as the same")
         bad += 1
-    missing = [t for t in texts.values() if translatable(t) and t.hash not in seen and t.hash not in same]
+    if extra.font and len(extra) > len(FONT_PAGES) * len(FONT_SECOND):
+        print(f"font.txt has {len(extra)} characters (at most {len(FONT_PAGES) * len(FONT_SECOND)})")
+        bad += 1
+    missing = untranslated(texts.values(), extra, seen | same)
     print(f"{len(seen)} translations checked, {len(entries)} in one entry alone, {len(same)} the same as the original, "
           f"{bad} problems, {len(missing)} texts untranslated")
     for text in missing[:20]:

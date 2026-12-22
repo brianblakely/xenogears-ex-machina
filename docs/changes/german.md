@@ -1,0 +1,1 @@
+- The game's text can now be read in German: choose **Settings → Gameplay → Language → Game text → Deutsch**. Dialogue, narration, menus, item and ability names and descriptions, shop, save and battle messages, enemy names and place names are translated, and so are the movie subtitles, with ä, ö and ü drawn from the game's own font and an ß drawn to match it.

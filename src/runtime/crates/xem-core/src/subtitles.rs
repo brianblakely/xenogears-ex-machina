@@ -73,6 +73,8 @@ fn source(language: Language) -> &'static str {
         Language::French => include_str!("../subtitles/fr.txt"),
         Language::Italian => include_str!("../subtitles/it.txt"),
         Language::Spanish => include_str!("../subtitles/es.txt"),
+        Language::German => include_str!("../subtitles/de.txt"),
+        Language::SimplifiedChinese => include_str!("../subtitles/zh-Hans.txt"),
         Language::Japanese => include_str!("../subtitles/ja.txt"),
     }
 }
@@ -114,6 +116,14 @@ struct Subtitles {
     /// Every language's added letters and their codes (`locale::glyphs`).
     glyphs: Vec<locale::Glyph>,
     added: Added,
+    /// The codes of Simplified Chinese's lines, its own font's beside those.
+    chinese: Added,
+}
+
+impl Subtitles {
+    fn added(&self, language: Language) -> &Added {
+        if language == Language::SimplifiedChinese { &self.chinese } else { &self.added }
+    }
 }
 
 static SUBTITLES: LazyLock<Result<Subtitles, String>> = LazyLock::new(read);
@@ -179,7 +189,8 @@ fn read() -> Result<Subtitles, String> {
     }
     let glyphs = locale::glyphs()?;
     let added = locale::added_codes(&glyphs);
-    Ok(Subtitles { lines, texts, japanese, glyphs, added })
+    let chinese = locale::language_codes(Language::SimplifiedChinese, &glyphs)?;
+    Ok(Subtitles { lines, texts, japanese, glyphs, added, chinese })
 }
 
 /// Every line, in the order the files give them (by disc, movie and frame).
@@ -313,11 +324,13 @@ fn compose(base: [u16; GLYPH_ROWS], recipe: &locale::Glyph) -> [u16; GLYPH_ROWS]
     rows
 }
 
-/// A subtitle's glyphs, line by line, in the game's font: its markup
-/// encoded as the game's text is (`locale::encode`).
-fn game_glyphs(memory: &dyn GameMemory, subtitles: &Subtitles, markup: &str) -> Option<Vec<Vec<Glyph>>> {
+/// A subtitle's glyphs, line by line, in the game's font and the installed
+/// one of a language that ships its own: its markup encoded as the game's
+/// text is (`locale::encode`).
+fn game_glyphs(memory: &dyn GameMemory, subtitles: &Subtitles, language: Language, markup: &str) -> Option<Vec<Vec<Glyph>>> {
     let font = Font::game(memory)?;
-    let encoded = locale::encode(markup, &subtitles.added).ok()?;
+    let added = subtitles.added(language);
+    let encoded = locale::encode(markup, added).ok()?;
     let mut lines = vec![Vec::new()];
     let mut bytes = encoded.bytes.iter().copied();
     while let Some(byte) = bytes.next() {
@@ -332,10 +345,14 @@ fn game_glyphs(memory: &dyn GameMemory, subtitles: &Subtitles, markup: &str) -> 
                 let recipe = subtitles.glyphs.get(usize::from(second.checked_sub(locale::FIRST_GLYPH as u8)?))?;
                 (u16::from_be_bytes([0xFF, second]), compose(font.rows(memory, 0, recipe.base)?, recipe))
             }
+            byte if locale::FONT_PAGES.contains(&byte) => {
+                let second = bytes.next()?;
+                (u16::from_be_bytes([byte, second]), locale::font_rows(memory, byte, second)?)
+            }
             byte if byte >= 0x10 && u16::from(byte) < font.header[2] => (u16::from(byte), font.rows(memory, 0, byte)?),
             _ => return None,
         };
-        lines.last_mut()?.push(Glyph { rows, advance: subtitles.added.columns(code) * COLUMN_PIXELS });
+        lines.last_mut()?.push(Glyph { rows, advance: added.columns(code) * COLUMN_PIXELS });
     }
     Some(lines)
 }
@@ -415,7 +432,7 @@ pub fn draw(memory: &dyn GameMemory, line: &Line, language: Language) -> Option<
     let markup = text(line, language)?;
     let lines = match language {
         Language::Japanese => japanese_glyphs(memory, subtitles, markup)?,
-        _ => game_glyphs(memory, subtitles, markup)?,
+        _ => game_glyphs(memory, subtitles, language, markup)?,
     };
     Some(picture(&lines))
 }
@@ -501,7 +518,7 @@ mod tests {
                 let narrow = if code < 0x100 { code - 0x10 < 0x3F } else { code >> 8 == 0xF8 && code & 0xFF < 0x15 };
                 if narrow { 8 } else { 12 }
             }).sum(),
-            _ => locale::encode(line, &subtitles.added).unwrap().columns * COLUMN_PIXELS,
+            _ => locale::encode(line, subtitles.added(language)).unwrap().columns * COLUMN_PIXELS,
         }).max().unwrap()
     }
 
@@ -516,7 +533,7 @@ mod tests {
                         let missing: String = markup.replace("{n}", "").chars().filter(|c| !subtitles.japanese.contains_key(c)).collect();
                         assert!(missing.is_empty(), "{where_}: no code for {missing:?}");
                     }
-                    _ => assert!(locale::encode(markup, &subtitles.added).is_ok_and(|e| e.bytes[..e.bytes.len() - 1].iter().all(|&b| b == 0x01 || b >= 0x10)),
+                    _ => assert!(locale::encode(markup, subtitles.added(language)).is_ok_and(|e| e.bytes[..e.bytes.len() - 1].iter().all(|&b| b == 0x01 || b >= 0x10)),
                         "{where_}: {markup:?} has a control or a character the font lacks"),
                 }
                 // 8 pixels clear each side of the 320 the movies are (Perfect

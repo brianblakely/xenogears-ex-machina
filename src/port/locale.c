@@ -61,6 +61,18 @@
  * letter as the original rows set theirs, the slots it leaves showing its
  * last letter again in place, as the original rows repeat theirs.
  *
+ * A script the game's font has no letters for (Chinese) brings a font of its
+ * own, installed with the translations: its character n is the two-byte glyph
+ * 0xE0 + n / 238, 0x10 + n % 238, 3 columns wide, drawn through 0xFFFF like
+ * the rest (no second byte is a first byte of the game's own two-byte glyphs,
+ * so a window whose language changes under it still ends where its text does).
+ * The host lowers the font's two-byte threshold to 0xE0 while that
+ * language is active, as it does to 0xF0 for Japanese. The stat panels' words
+ * stand 8 pixels apart, too close for the font's 11 rows and beyond the small
+ * font's letters: such a language's are written in characters 7 rows tall and
+ * drawn into the labels' page, and the Gear shop's FUEL and WEIGHT show the
+ * stat words' pictures in place of their letters.
+ *
  * With no language active (the original's English) every function is the
  * original's. The port keeps no data of its own.
  */
@@ -89,7 +101,8 @@ typedef struct {
     u32 glyphs;      /* address of `glyph_count` XemLocaleGlyph */
     u32 glyph_count;
     u32 japanese;    /* address of the XemLocaleJapanese, or 0: language `languages` + 1 */
-    u32 reserved[2];
+    u32 font;        /* address of a shipped language's own font, 11 halfwords a character, or 0 */
+    u32 font_count;  /* its characters */
 } XemLocaleHeader;
 
 /* Language n (1-based) follows the header at n - 1. */
@@ -400,6 +413,31 @@ static s32 xem_japanese_active(void) {
     return header != NULL && header->japanese != 0 && header->active == header->languages + 1;
 }
 
+/* A shipped language's own font (xem_core::locale): pages 0xE0-0xEF of 238
+ * characters, each second byte 0x10-0xFD. */
+#define XEM_FONT_FIRST_PAGE 0xE0
+#define XEM_FONT_LAST_PAGE 0xEF
+#define XEM_FONT_FIRST_SECOND 0x10
+#define XEM_FONT_PAGE_GLYPHS 238
+
+/* The rows of that font's glyph (first, second), or NULL when it is none of
+ * its: every installed language's, whichever is active. */
+static const u16 *xem_font_glyph(u16 first, u16 second) {
+    const XemLocaleHeader *header;
+    u32 index;
+
+    if (first < XEM_FONT_FIRST_PAGE || first > XEM_FONT_LAST_PAGE || second < XEM_FONT_FIRST_SECOND ||
+        second >= XEM_FONT_FIRST_SECOND + XEM_FONT_PAGE_GLYPHS) {
+        return NULL;
+    }
+    header = xem_locale_header();
+    index = (first - XEM_FONT_FIRST_PAGE) * XEM_FONT_PAGE_GLYPHS + (second - XEM_FONT_FIRST_SECOND);
+    if (header == NULL || header->font == 0 || index >= header->font_count) {
+        return NULL;
+    }
+    return (const u16 *)(XemUintptr)header->font + 11 * index;
+}
+
 /* The rows of glyph (first, second) of a font block (text_install_font:
  * halfword 1 the glyphs' offset, 2 the threshold, 3 the two-byte pages'
  * offset, 6 the first one-byte code) of `bytes` bytes: a one-byte glyph
@@ -529,6 +567,9 @@ s32 text_get_glyph_width(u16 first, u16 second) {
     if (glyph != NULL) {
         return (glyph->flags & XEM_LOCALE_GLYPH_WIDE) ? 3 : 2;
     }
+    if (xem_font_glyph(first, second) != NULL) {
+        return 3;
+    }
     if (xem_japanese_glyph(first, second, &columns) != NULL) {
         return columns;
     }
@@ -543,10 +584,13 @@ void text_draw_glyph(s32 first, u16 second, u16 *image, s16 stride, s32 plane) {
     s32 from;
     s32 to;
     s32 row;
-    const u16 *japanese = glyph == NULL ? xem_japanese_glyph((u16)first, second, &from) : NULL;
+    const u16 *rows = glyph == NULL ? xem_font_glyph((u16)first, second) : NULL;
 
-    if (japanese != NULL) {
-        xem_draw_rows(japanese, image, stride, plane);
+    if (glyph == NULL && rows == NULL) {
+        rows = xem_japanese_glyph((u16)first, second, &from);
+    }
+    if (rows != NULL) {
+        xem_draw_rows(rows, image, stride, plane);
         return;
     }
     if (glyph == NULL || font == NULL) {
@@ -597,10 +641,26 @@ void text_draw_glyph(s32 first, u16 second, u16 *image, s16 stride, s32 plane) {
 #define XEM_LABEL_CLUT_X 0
 #define XEM_LABEL_CLUT_Y 0x1D1
 
+/* The stat panels' words, a part a letter of the sheet's small font. */
+#define XEM_WORD_FIRST 0xDE
+#define XEM_WORD_LAST 0xF8
+#define XEM_WORD_WEIGHT 0xE6
+#define XEM_WORD_FUEL 0xF5
+#define XEM_WORD_PARTS 12
+#define XEM_SMALL_ADVANCE 6
+
+/* Whether a text begins with a character of a shipped language's own font. */
+static s32 xem_text_in_font(const u8 *text) {
+    return text[0] != 0 && xem_font_glyph(text[0], text[1]) != NULL;
+}
+
 /* Draw each command label the active language translates into texture page
  * (448, 256), left to right and down in 13-row lines, and make its entry
  * one part showing it, where the original's first part was (two rows up, as
- * the font's 13 rows centre on the original's 9). */
+ * the font's 13 rows centre on the original's 9). A stat panels' word in the
+ * language's own font is drawn alike: its characters are 7 rows tall from
+ * the glyph's first, which the line image holds one row down, and it ends
+ * where the original's last letter ended. */
 void xem_locale_menu_labels(u16 *sheet) {
     u16 *image = NULL;
     const XemLocaleText *found;
@@ -615,19 +675,22 @@ void xem_locale_menu_labels(u16 *sheet) {
     s32 column;
     s32 at_x = 0;
     s32 at_y = 0;
+    s32 word;
     s16 left;
+    s16 right;
     s16 top;
 
     if (sheet == NULL || xem_locale_language() == NULL) {
         return;
     }
-    for (id = XEM_LABEL_FIRST; id <= XEM_LABEL_LAST; id++) {
+    for (id = XEM_WORD_FIRST; id <= XEM_LABEL_LAST; id = id == XEM_WORD_LAST ? XEM_LABEL_FIRST : id + 1) {
+        word = id <= XEM_WORD_LAST;
         entry = (s16 *)((u8 *)sheet + sheet[id + 2]);
-        if (entry[0] < 1 || entry[0] > 8) {
+        if (entry[0] < 1 || entry[0] > (word ? XEM_WORD_PARTS : 8)) {
             continue;
         }
         found = xem_locale_lookup((const u8 *)entry, 4 + sizeof(SheetPart) * entry[0]);
-        if (found == NULL) {
+        if (found == NULL || (word && !xem_text_in_font((const u8 *)(XemUintptr)found->text))) {
             continue;
         }
         if (image == NULL) {
@@ -665,11 +728,14 @@ void xem_locale_menu_labels(u16 *sheet) {
         LoadImage(&rect, (u_long *)image);
         DrawSync(0); /* the transfer reads the line image, which the next label reuses */
         first = (SheetPart *)(entry + 2);
-        left = first->x;
+        left = right = first->x;
         top = first->y;
         for (part = first + 1; part < first + entry[0]; part++) {
             if ((s16)part->x < left) {
                 left = part->x;
+            }
+            if ((s16)part->x > right) {
+                right = part->x;
             }
             if ((s16)part->y < top) {
                 top = part->y;
@@ -679,8 +745,8 @@ void xem_locale_menu_labels(u16 *sheet) {
         first->v = at_y;
         first->w = width;
         first->h = XEM_LABEL_ROWS;
-        first->x = left;
-        first->y = top - 2;
+        first->x = word ? right + XEM_SMALL_ADVANCE - width : left;
+        first->y = top - (word ? 1 : 2);
         first->mode = 0;
         first->clut_x = XEM_LABEL_CLUT_X;
         first->clut_y = XEM_LABEL_CLUT_Y;
@@ -696,7 +762,7 @@ void xem_locale_menu_labels(u16 *sheet) {
     }
 }
 
-/* The stat panels' words and the small font's cells: digits, capitals and
+/* The small font's cells: digits, capitals and
  * small letters from these entries, the full stop at 0x91. A letter's
  * advance in pixels, as the original words space them, 4 bits a letter
  * from A (or a), eight letters a constant (A-H, I-P, Q-X, Y-Z). They are
@@ -704,14 +770,10 @@ void xem_locale_menu_labels(u16 *sheet) {
  * shadow stack, and the game keeps a stack address in RAM
  * (sprite_load_image_rect), so port data would move the game's memory
  * even with no language active. */
-#define XEM_WORD_FIRST 0xDE
-#define XEM_WORD_LAST 0xF8
-#define XEM_WORD_PARTS 12
 #define XEM_SMALL_DIGITS 0x00
 #define XEM_SMALL_CAPITALS 0x0A
 #define XEM_SMALL_LETTERS 0x24
 #define XEM_SMALL_STOP 0x91
-#define XEM_SMALL_ADVANCE 6
 #define XEM_SMALL_CAPITAL_ADVANCES 0x77667777, 0x77786764, 0x78776677, 0x67
 #define XEM_SMALL_LETTER_ADVANCES 0x66566666, 0x66683643, 0x78666656, 0x66
 
@@ -849,10 +911,13 @@ static void xem_row_store(void *table, s32 size, s32 slot, s32 value) {
 
 /* Spell the row of `slots` letters from slot `first` of an overlay's tables
  * (a slot's sheet image in `images`, its x in `xs`, entries of `size`
- * bytes) as the active language translates it. */
-void xem_locale_letter_row(void *images, void *xs, s32 size, s32 first, s32 slots) {
+ * bytes) as the active language translates it. One it translates in its own
+ * font shows the picture of the stat word `word` of the same meaning (0:
+ * none has it), which xem_locale_menu_labels drew, in every slot. */
+void xem_locale_letter_row(void *images, void *xs, s32 size, s32 first, s32 slots, u16 *sheet, s32 word) {
     const XemLocaleText *found;
     const u8 *text;
+    const s16 *entry;
     s32 k;
     s32 letters;
     s32 slot;
@@ -867,6 +932,18 @@ void xem_locale_letter_row(void *images, void *xs, s32 size, s32 first, s32 slot
         return;
     }
     text = (const u8 *)(XemUintptr)found->text;
+    if (xem_text_in_font(text)) {
+        if (sheet == NULL || word == 0) {
+            return;
+        }
+        entry = (const s16 *)((u8 *)sheet + sheet[word + 2]);
+        x = xem_row_value(xs, size, first) - (s16)((const SheetPart *)(entry + 2))->x;
+        for (slot = first; entry[0] == 1 && slot < first + slots; slot++) {
+            xem_row_store(images, size, slot, word);
+            xem_row_store(xs, size, slot, x);
+        }
+        return;
+    }
     for (k = 0, letters = 0; text[k] != 0; k++) {
         if (text[k] != XEM_TEXT_SPACE && xem_small_cell(text[k], &advance) < 0) {
             return;
@@ -902,9 +979,9 @@ void menu_load_resources(void) {
     xem_original_menu_load_resources();
     xem_locale_menu_labels(xem_menu_sheet());
     xem_locale_menu_words(xem_menu_sheet());
-    xem_locale_letter_row(menu_field_block_part_images, menu_field_block_part_x_table, 4, 10, 8);
-    xem_locale_letter_row(menu_detail_part_images, menu_detail_part_x_table, 4, 5, 8);
-    xem_locale_letter_row(menu_detail_part_images, menu_detail_part_x_table, 4, 24 + 5, 8);
+    xem_locale_letter_row(menu_field_block_part_images, menu_field_block_part_x_table, 4, 10, 8, NULL, 0);
+    xem_locale_letter_row(menu_detail_part_images, menu_detail_part_x_table, 4, 5, 8, NULL, 0);
+    xem_locale_letter_row(menu_detail_part_images, menu_detail_part_x_table, 4, 24 + 5, 8, NULL, 0);
 }
 
 void item_shop_load_resources(void) {
@@ -917,8 +994,8 @@ void gear_shop_load_resources(void) {
     xem_original_gear_shop_load_resources();
     xem_locale_menu_labels(xem_menu_sheet());
     xem_locale_menu_words(xem_menu_sheet());
-    xem_locale_letter_row(gear_shop_gear_values_frame_images, gear_shop_gear_values_frame_x_table, 2, 3, 4);
-    xem_locale_letter_row(gear_shop_gear_values_frame_images, gear_shop_gear_values_frame_x_table, 2, 8, 6);
+    xem_locale_letter_row(gear_shop_gear_values_frame_images, gear_shop_gear_values_frame_x_table, 2, 3, 4, xem_menu_sheet(), XEM_WORD_FUEL);
+    xem_locale_letter_row(gear_shop_gear_values_frame_images, gear_shop_gear_values_frame_x_table, 2, 8, 6, xem_menu_sheet(), XEM_WORD_WEIGHT);
 }
 
 void member_change_load_resources(void) {

@@ -1,0 +1,29 @@
+# The letters German adds to the game's font (docs/runtime.md, Languages).
+# The port composes each from a glyph of the player's own font (directory
+# (0, 1) file 6) and rows drawn here for this project (MIT, like the rest of
+# this repository): no glyph of the original is copied.
+#
+# A glyph's rows are the font's 11 rows of 12 columns (row 0 the top; small
+# letters span rows 3-9, capitals 1-9, descenders reach row 10).
+#
+#   accent <name> <row>=<columns 0-4, # drawn> ...
+#   <char> <base glyph> <accent> [drop=<rows>]
+#
+# The base is a narrow glyph of the font, or `blank` for its space (the
+# font has no letter ß could be made from, so its rows are all drawn here).
+# drop= takes those rows out of the base letter and moves the rows above them
+# down (a capital, shortened to rows 3-9, leaves room for its points). A
+# letter another language adds too is drawn alike (fr/glyphs.txt,
+# en-x-pw/glyphs.txt): its code is the same in every language. The game draws
+# each as a narrow letter. German writes SS for ß among capitals.
+
+accent diaeresis 1=.#.#.
+accent eszett 1=.###. 2=#...# 3=#...# 4=#..#. 5=#.#.. 6=#..#. 7=#...# 8=#...# 9=#.##.
+
+ä a diaeresis
+ö o diaeresis
+ü u diaeresis
+ß blank eszett
+Ä A diaeresis drop=2,4
+Ö O diaeresis drop=3,7
+Ü U diaeresis drop=3,7
