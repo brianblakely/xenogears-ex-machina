@@ -1,0 +1,47 @@
+font.txt: the characters of Simplified Chinese, from the 12-pixel face of the
+/efont/ Unicode bitmap fonts 0.4.2 (efont-unicode), fitted to the game's 11 rows
+by tools/hanzi_font.py, some redrawn for this project. Their notice:
+
+(c) Copyright 2000-2001 /efont/ The Electronic Font Open Laboratory.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the team nor the names of its contributors
+   may be used to endorse or promote products derived from this font
+   without specific prior written permission.
+
+THIS FONT IS PROVIDED BY THE TEAM AND CONTRIBUTORS ``AS IS'' AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE TEAM OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS FONT, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+The /efont/ fonts include 12-pixel glyphs of the public-domain K12 (Toshiyuki
+Imamura) and Shinonome fonts and of Baekmuk Gulim, whose notice is:
+
+(c) Copyright 1986-2000, Hwan Design Inc.
+
+You are hereby granted permission under all Hwan Design propriety rights
+to use, copy, modify, sublicense, sell, and redistribute the 4 Baekmuk
+truetype outline fonts for any purpose and without restriction; provided,
+that this notice is left intact on all copies of such fonts and that Hwan
+Design Int.'s trademark is acknowledged as shown below on all copies of
+the 4 Baekmuk truetype fonts.
+
+BAEKMUK BATANG is a registered trademark of Hwan Design Inc.
+BAEKMUK GULIM is a registered trademark of Hwan Design Inc.
+BAEKMUK DOTUM is a registered trademark of Hwan Design Inc.
+BAEKMUK HEADLINE is a registered trademark of Hwan Design Inc.

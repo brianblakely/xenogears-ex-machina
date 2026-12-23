@@ -53,8 +53,8 @@ fn word(session: &mut Session<NativeModule>, address: u32) -> u32 {
 
 /// Where the Japanese text lies: after the shipped languages' image.
 fn in_japanese(pointer: u32) -> bool {
-    let shipped = xem_core::locale::IMAGE.as_ref().unwrap().bytes.len() as u32;
-    pointer >= xem_core::locale::BASE + shipped && pointer < xem_core::locale::BASE + 0x0100_0000
+    static SHIPPED: std::sync::LazyLock<u32> = std::sync::LazyLock::new(|| xem_core::locale::build().unwrap().bytes.len() as u32);
+    pointer >= xem_core::locale::BASE + *SHIPPED && pointer < xem_core::locale::BASE + 0x0100_0000
 }
 
 /// Field 12's opening message in a window: its text pointer.

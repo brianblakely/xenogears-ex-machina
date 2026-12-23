@@ -1,0 +1,447 @@
+f700-0000 24d0a38b4009fcaf Fei{n}"Elly wird wieder ganz die{n}Alte! Daran glaube ich{n}weiter.{p}Aber selbst wenn nicht...{n}werde ich trotzdem... ...Na{n}ja, sagen wir, auch darauf{n}bin ich vorbereitet!"
+f700-0001 437873cdadee7cf3 Zephyr{n}"Sie müssen das nicht tun,{n}wenn Sie nicht wollen,{n}wissen Sie.{p}Ihr Gegner ist der Mensch,{n}den Sie lieben...{p}Wenn Sie jetzt aufhören,{n}wird Ihnen niemand einen{n}Vorwurf machen."
+f700-0002 cfaf06787ff774a7 Fei{n}"Aufzuhören hätte keinen{n}Sinn.{p}Alles, wofür ich gekämpft{n}habe und wofür ich lebe,{n}würde dann jede Bedeutung{n}verlieren...{p}Die Menschen sollen frei{n}sein.{p}Niemand soll von anderen{n}gefesselt werden, und{n}niemand soll andere{n}fesseln...{p}In mir ist etwas, das sich{n}nach dieser Freiheit sehnt,{n}und etwas, das mir Hoffnung{n}gibt.{p}Darum kämpfe ich, um wahre{n}Freiheit zu erringen! Denn{n}noch leben wir!{p}Wir kämpfen, um zu leben.{p}Das ist der Grund, warum{n}ich kämpfe. Es ist der{n}Beweis, dass ich ein Mensch{n}bin.{p}Ich habe es meinem Vater{n}versprochen, und auch mir{n}selbst:{p}Ich werde Elly aus Deus'{n}Fesseln befreien, ich werde{n}sie retten..."
+f700-0003 6c07c92b91a43276 Zephyr{n}"Ich verstehe.{wait 20} Dann lassen{n}Sie uns weiter daran{n}glauben...{p}Und auf ein Wunder{n}hoffen..."
+f700-0004 97fee81aabafd0bb Fei{n}"Der Doc sagt, sein{n}Zustand hat sich deutlich{n}gebessert.{p}Kahr scheint seinen{n}Lebenswillen{n}wiedergefunden zu haben."
+f700-0005 ac3795e0084e91bb Fei{n}"Zwischen ihm und mir ist{n}so viel passiert...{p}Wenn dieser Kampf vorbei{n}ist, will ich mich mit{n}Ramsus eins gegen eins{n}messen, sportlich,{p}nicht im Krieg, sondern{n}als Kampfkünstler."
+f700-0006 808cf3063169d2f7 Fei{n}"Vielleicht..."
+f700-0007 bc8bdaff3c3ac114 Citan{n}"Ja, nun, anfangs hatte er{n}den Glauben an sich selbst{n}verloren,{p}aber jetzt geht es ihm{n}besser.{p}Kahr hat sich aufgerafft{n}und einen wahren Sinn in{n}seinem Leben gefunden.{p}Wenn er sich entschließt,{p}auf unserer Seite zu{n}kämpfen, wird das unsere{n}gesamte Kampfkraft{n}erheblich steigern."
+f700-0008 f4e54ff8f31e0f32 Zephyr{n}"Der Schnee fällt immer{n}weiter...{wait 20} Sanft deckt er{n}alles auf dieser Welt zu...{p}Unseren Kummer, unsere{n}Befleckung, unsere{n}Fehler...{wait 20}{p}Könnten wir sie doch nur{n}ebenso leicht auslöschen...{p}Was haben wir...{wait 20} was habe{n}ich...{wait 20} nur getan...{wait 20} wonach{n}gestrebt...{wait 20} in diesen 500{n}Jahren?"
+f700-0009 dd254ca5c8c68f9f Zephyr{n}"Übrigens...{wait 20}{p}Wie geht es dem Menschen,{n}den Sie aus der Merkava{n}gerettet haben?{p}Ich hörte, er hat das{n}Bewusstsein{n}wiedererlangt..."
+f700-0010 a144287976b8b188 Zephyr{n}"Ich bin sicher, er{n}wünscht sich dasselbe."
+f700-0011 07670a5fa825aadf Zephyr{n}"Fei... Darf ich Sie etwas{n}fragen?{p}Es geht um Elly...{wait 20} Was,{p}wenn sie nicht wieder sie{n}selbst wird, auch wenn wir{n}den Bann des Zohar{n}brechen..."
+f701-0000 839b988fd14ae110 Nehmen Sie dieses Schwert{n}und zahlen Sie's ihnen{n}heim!
+f701-0001 524b1ffda61cf896 Ich bin ein gefeierter{n}Experte für Gear-Waffen...{wait 20}{n}Aber in letzter Zeit gibt{n}es keine interessante{n}Arbeit...{p}Kein Mann hat mehr den{n}Mumm, sich von mir eine{n}Waffe für den Kampf gegen{n}Deus schmieden zu{n}lassen...{p}Wenn Sie mir ein schickes{n}Schwert bringen, mache ich{n}daraus jederzeit etwas{n}wirklich Großartiges für{n}Sie...{p}Aber ich arbeite für{n}keinen, der so unverschämt{n}ist, mir eine Waffe zu{n}zeigen, die noch an seinem{n}Gear montiert ist!
+f701-0002 edb2f0b5b578a9fb Ohh... die Kishinklinge!{wait 20}{n}Da haben Sie ja ein{n}ausgefallenes Schwert.{p}Sieht interessant aus!{wait 20}{n}Lassen Sie mal sehen!
+f701-0003 6f512672385fbfb1 Das ist ja großartig{n}geworden!{wait 20} Als hätte man{n}Pflugscharen zu einem{n}Schwert geschmiedet!{p}Nehmen Sie dieses Schwert{n}und zahlen Sie es Deus und{n}seinen Legionen heim!
+f701-0004 6238e62672a13f2f Die 'Kishinklinge' wurde{n}verbessert!
+f701-0005 1a141ae97cf27c59 'Kijinklinge' erhalten!
+f703-0000 ad3b74a194a5f3f0 Fei{n}"Das Innere von Deus ist{n}jetzt vollständig{n}kartiert.{p}Okay!{wait 20} Los geht's, Leute!"
+f703-0001 95cbca30483cf8d7 {speed 255}Willst du zurück?{n}    Ja{n}    Nein
+f703-0002 7bec726c91fced8b Es ist 1006.
+f706-0001 a691e12391dd37ac Elly{n}"...! Fei, sieh mal!"
+f706-0002 9507459ca7a7cb12 Elly{n}"Glaubst du, wir müssen{n}durch dieses Tor,{p}um in die untere Etage zu{n}kommen?"
+f706-0003 09512eca49ae17af Elly{n}"Also los, Fei."{n}    Ins Tor springen{n}    Noch nicht
+f706-0004 d7a0ad76812daf22 Elly{n}"Was, was ist das?"
+f706-0005 3580212b223c53bc Elly{n}"Sehen wir es uns genauer{n}an."
+f706-0006 0280aa46d718628f Citan{n}"Fei, dort..."
+f706-0007 fc7e0e150de2e1ae Citan{n}"Durch dieses Tor gelangen{n}wir vielleicht in eine{n}tiefere Etage."
+f706-0008 b2f89a5ce711a258 Citan{n}"Wollen wir, Fei?"{n}    Ins Tor springen{n}    Noch nicht
+f706-0009 cfbb3e98d2df70ab Citan{n}"Was mag das wohl{n}sein...?"
+f706-0010 ab3ff8edf8eea876 Citan{n}"Fei, das sollten wir{n}untersuchen."
+f706-0011 f7600c1e219cab27 Citan{n}"Fei, da drüben..."
+f706-0013 ee6417521a3ed2d0 Citan{n}"Wollen wir, Fei?"{n}    Ins Tor springen{n}    Noch nicht
+f706-0014 dad268ae51daa521 Citan{n}"Was mag das wohl{n}sein...?"
+f706-0016 94c3b775b0117fa8 Bart{n}"Hey, Fei. Guck mal da{n}drüben!"
+f706-0017 d9d55b11ff3aedd9 Bart{n}"Sieht so aus, als kämen{n}wir da durch nach unten."
+f706-0018 0350a43b704b5ab3 Bart{n}"Fei, los geht's."{n}    Ins Tor springen{n}    Noch nicht
+f706-0019 7932cce1bb0e4588 Bart{n}"Was zum..."
+f706-0020 833ee03248f000fe Bart{n}"Sehen wir uns das mal{n}an."
+f706-0021 e08468658cf3f52c Billy{n}"Nanu? Da drüben..."
+f706-0022 3f70dc06635eb939 Billy{n}"Ich glaube, wir müssen{n}durch dieses Tor,{p}um in die untere Etage zu{n}gelangen."
+f706-0023 4298ca2566252b32 Billy{n}"Wollen wir?"{n}    Ins Tor springen{n}    Noch nicht
+f706-0024 a6c31a2641d36604 Billy{n}"Was mag das für ein Gerät{n}sein?"
+f706-0025 66d96533cf1c2956 Billy{n}"Wollen wir es uns{n}ansehen?"
+f706-0026 ebb45cf7776e9bd1 Rico{n}"He, Fei. Sieh dir das{n}an."
+f706-0027 bd6c135d55a0285d Rico{n}"Das Tor führt in die{n}untere Etage!"
+f706-0028 08fdc3ea5182da6e Rico{n}"Fei, wir gehen."{n}    Ins Tor springen{n}    Noch nicht
+f706-0029 78a19d92360bf7d3 Rico{n}"Was zum Teufel ist das?"
+f706-0030 8167d10386b6db62 Rico{n}"Fei, sieh mal nach."
+f706-0032 5ae2930681161a08 Emeralda{n}"Sieht aus, als geht's da{n}runter..."
+f706-0033 06ec1e2a05135f2b Emeralda{n}"...Gehen wir?"{n}    Ins Tor springen{n}    Noch nicht
+f706-0034 fc38674b33a74a53 Emeralda{n}"Was ist das...?"
+f706-0035 4342fe0a79d64d80 Emeralda{n}"...Siehst du nach?"
+f706-0041 f7772d29dd079e0a {name 7}{n}"Fei, was ist das da?"
+f706-0042 c218dc590ff161b5 {name 7}{n}"Da kommen wir bestimmt{n}runter.{wait 20} Schnell, gehen wir{n}hin."
+f706-0043 6b5fa3b4eb82becd {name 7}{n}"Los geht's!"{n}    Ins Tor springen{n}    Noch nicht
+f706-0044 667542fd0611569f {name 7}{n}"Was ist denn das?"
+f706-0045 7bbc979bb316d330 {name 7}{n}"Sieh mal nach!"
+f706-0046 4030e4b6f87d1898 Maria{n}"Fei, sieh bitte einmal{n}dort drüben."
+f706-0047 f656b25ec0d20d17 Maria{n}"Durch dieses Tor könnten{n}wir nach unten gelangen."
+f706-0048 6fadf384a801ccf3 Maria{n}"Fei, wir sollten gehen."{n}    Ins Tor springen{n}    Noch nicht
+f706-0049 7f9533424ea498e8 Maria{n}"Was glaubst du, wozu{n}dieses Gerät dient, Fei?"
+f706-0050 a386c58f57e453a3 Maria{n}"Fei, meinst du, wir{n}sollten es untersuchen?"
+f706-0051 29a2401c739ebbc6 {speed 255}Willst du nach oben?{wait 10}{n}    Ja{n}    Nein
+f706-0077 180eb3c94892ca4a Gear-Reparatursystem{n}aktiviert...
+f710-0000 116a1269aa560f6b Ich habe auf dich{n}gewartet, Fei!!
+f710-0001 db9d1559ede30611 Ramsus{n}"Fei{wait 5}...{wait 20} Wärst du doch nur{n}nie geboren worden{wait 5}..."
+f710-0002 316427f464c76710 "Ich{wait 5}...{wait 20} Ich{wait 5}...{wait 20} Das klären{n}wir jetzt ein für alle{n}Mal!!"
+f710-0003 371d3dc91370c3c3 Fei{n}"Hör auf, Ramsus!{wait 20}{p}Welchen Grund hast du,{n}immer weiter gegen mich zu{n}kämpfen!?{p}Für wen kämpfst du!?{wait 20} Warum{n}hast du ständig eine{n}Rechnung mit mir offen!?{wait 20}{n}Sag mir, warum!"
+f710-0004 2f7ab2a60fab2fd1 Ramsus{n}"Das ist alles deine{n}Schuld{wait 5}...{p}Wärst du nur nicht{n}aufgetaucht und hättest{n}mir meine Zukunft{n}zerstört{wait 5}..."
+f710-0005 722d2c3add319d23 Mein Leben{wait 5}...{wait 5} wurde mir in{n}einem Nanoreaktor in{n}Krelians Labor gegeben.{p}Geboren als überlegenes{n}Wesen, das über allen{n}Menschen steht{wait 5}...{wait 30} Doch{n}dann{wait 5}...
+f710-0006 71324606e3a3d367 Ramsus{n}"Nur weil es dich gibt, hat{n}man mich weggeworfen{wait 5}...!{p}Ich war dazu bestimmt, der{n}Stellvertreter Gottes zu{n}sein{wait 5}...{wait 5} mit der Macht des{n}Kaisers.{p}Ich war dazu bestimmt, das{n}höchste aller Wesen zu{n}sein, mit der Macht,{p}absolut über alles zu{n}herrschen!{p}Aber{wait 5}...{wait 30} ich habe alles{n}verloren{wait 5}...{wait 5} deinetwegen!!"
+f710-0007 897916252c8f38a4 Fei{n}"M-meine Mutter{wait 5}...?{wait 20}{n}Woher{wait 5}...{wait 5} kennst du sie{wait 5}...?{wait 20}{n}Ramsus{wait 5}...!"
+f710-0008 fb1224b374177bca Dominia{n}"Kommandant! Bitte hören{n}Sie auf!{p}Kommandant, wenn das wahr{n}ist, was Sie sagen, dann{n}ist das erst recht ein{n}Grund, nicht zu kämpfen!{p}Krelian hat Sie nur{n}benutzt, er und{wait 5}..."
+f710-0009 57b35c7dae23b9b0 Ramsus{n}"Schweig!!{wait 20} Du{wait 5}...{wait 5} selbst{n}du{wait 5}...{wait 5} wagst es, mich zu{n}tadeln!?{p}Ich habe dich davor{n}bewahrt, als{n}Versuchsobjekt zu enden,{p}und jetzt wendest du dich{n}gegen mich!?"
+f710-0010 2924880613fffb26 Dominia{n}"Sie irren sich!{wait 20} Wir{n}wollen doch nur Ihr{n}Bestes..."
+f710-0011 1a7876a2ae7397ec Ramsus{n}"Schweig!!{p}Am Ende kann nur ich{n}selbst mir helfen!{wait 20} Nur ich{n}allein kann das in Ordnung{n}bringen!"
+f710-0012 ebfe46aa0eb22eda Ramsus{n}"Das ist dein Ende!!{wait 20} En{n}garde!{wait 20} Ich komme, Fei!!"
+f710-0013 a36c46d5f799cc5b Fei{n}"Was ist das{wait 5}...?"
+f711-0001 a79540d1ff019ab6 Hier wurde Kahr geboren.{wait 20} Und{n}hier entstand sein Hass auf{n}dich{wait 5}...
+f712-0001 0336e71d534bbbcb Citan{n}"Halt!!{wait 20} Fei!{p}Gib das System nicht{n}frei!!"
+f712-0002 19a4213c2d1e512a Bart{n}"Citan, warte!!{p}Wir bringen uns nur selbst{n}in Gefahr!{wait 20} Erst mal nichts{n}wie weg hier!!"
+f712-0003 10000ca52f13b554 Miang{n}"Nun ist die Zeit des{n}großen Erwachens{n}gekommen!"
+f712-0004 fb02553ce5419b89 Miang{n}"Das ist die wahre{n}Bedeutung der{n}-Anima-Relikte-...{p}Ihren jeweiligen -Animus-{n}zu erlangen und zur{n}-Persona- zurückzukehren.{p}Die Anima-Relikte sind in{n}Wahrheit ein Satz von{n}Teilen,{p}aus denen -Deus- besteht,{n}die körperliche{n}Manifestation Gottes.{p}Sie erlangen ihre{n}ursprünglichen Kräfte und{n}Funktionen zurück,{p}indem sie mit dem ihnen{n}bestimmten Partner{n}verschmelzen...{p}Ein Omnigear, der sein{n}Anima-Relikt verloren hat,{n}ist nur noch eine{n}Marionette.{p}Er wird zu einem bloßen{n}Gefäß, einem Behälter ohne{n}Inhalt."
+f712-0005 c0a9bbe90d85adcd Krelian{n}"Und auch dieses Mädchen{n}war dazu bestimmt, eins{n}mit Gott zu werden...{p}Ihr müsst wissen... Auch{n}Elhaym ist in Wahrheit{n}einer der Teile Gottes..."
+f712-0006 d5e057545e883454 Krelian{n}"Einfach gesagt: Ihr habt{n}mir geholfen,{p}alle Teile Gottes hier{n}zusammenzubringen.{p}Ihr seid ein Haufen dummer{n}Narren.{wait 20} Als wärt ihr{n}allesamt Clowns..."
+f712-0007 4d04721454d6ebd9 Miang{n}"Ihr habt an die Legende{n}geglaubt,{p}wie unsere Welt und das{n}Universum erschaffen{n}wurden...{p}Aber diesen Mythos haben{n}das Ministerium und ich{n}vor langer Zeit selbst{n}erfunden,{p}weil er unseren Zwecken{n}diente."
+f712-0008 b4d04f7bad5b05a5 Miang{n}"Ihr werdet feststellen,{p}dass auch die Omnigears{n}eurer Freunde alle tot{n}sind...{p}Ich meine eure Freunde,{p}die sich von euch getrennt{n}haben und auf einem{n}anderen Weg{n}hierhergekommen sind...{p}Sie alle waren Teile{n}Gottes, die einst zerlegt{n}wurden, doch nun sind sie{n}hier wieder versammelt."
+f712-0009 dc0c9f9c85ea197c Krelian{n}"Ja. Es ist wahrhaftig die{n}Zeit für die Auferstehung{n}Gottes."
+f712-0010 b8c0fefc29f9420e W-wofür war das alles...{wait 20}{n}Alles, was ich bis jetzt{n}getan habe...
+f712-0011 556813cdae9deda5 Fei{n}"Was ist das...?{wait 30} ...!!{wait 30} Das{n}ist{wait 20} Elly!!"
+f712-0012 5c1727be8f6abd5a Fei{n}"Verdammt,{wait 5} was ist hier{n}los!?{p}Hä!?{wait 20} Hey{wait 5}...{wait 5} Ist das{wait 5}...!?"
+f712-0013 816ada4ada0c75a1 Fei{n}"Unsere Omni{wait 5}...?{wait 20} Nein, das{n}ist es nicht!!{p}Sind das{wait 5}...{wait 20} unsere{n}Anima-Relikte!?"
+f712-0014 926f6fd2a86e3fd2 Fei{n}"Sie werden verschlungen{n}von... Deus...!?"
+f712-0015 39de732a5b128c2c Fei{n}"Deus... verschlingt{n}unsere Anima-Relikte!?"
+f712-0016 efe77c2f5b207b7a Fei{n}"Wovon zum Teufel redet{n}ihr da!?"
+f712-0017 cf6d0c382d47df2e Fei{n}"Das ist gelogen!!{wait 20} Wie{n}kann das wahr sein...?"
+f712-0018 2a52bc458829ced0 Citan{n}"Gwah...!{wait 20} Ist das...{n}etwa...!?"
+f712-0019 24eb88bdf1bc972c Bart{n}"W-was zum!?{p}M-mein Körper...{wait 20} Es fühlt{n}sich an, als würd ich in{n}Stücke gerissen!!"
+f712-0020 258f9218179616c5 Bart{n}"Es, es...{wait 5} zieht mich{n}rein...!!"
+f712-0021 18e6295a601ad73c Bart{n}"Was ist los?{wait 20} Mein{n}Omnigear{wait 5}...{wait 5} rührt sich{n}nicht!?{p}Als wäre er tot{wait 5}...!?"
+f712-0022 9d7491991b4c1b95 Rico{n}"Gwah...!?{wait 20} W-was ist das{n}für ein furchtbarer{n}Schmerz...!?"
+f712-0023 006f8511684d6502 Rico{n}"Dieses Deus-Ding!?{wait 20} Will{n}das uns etwa{n}verschlingen!?"
+f712-0024 92e7abdc4d53d908 Rico{n}"Mist, was ist los? Mein{n}Omnigear rührt sich nicht!{p}Als wäre er... tot."
+f712-0025 a8ce86d5ae83e640 Billy{n}"Argh...!?{wait 20} Ich werde in{n}Stücke gerissen!?"
+f712-0026 a912a3884cd97fbf Billy{n}"Dieses Ding...!{wait 20} Dieses{n}Ding versucht... uns alle{n}zu fressen!?"
+f712-0027 c391a0023e0e13fa Billy{n}"Was ist los? Mein{n}Omnigear... Er bewegt sich{n}nicht.{p}Ich glaube, er ist tot..."
+f712-0029 b6364b712426c9cf {name 7}{n}"...?{wait 20} Was ist denn los!?"
+f712-0030 12af78a2f01b2296 Maria{n}"Uh...!!{wait 20} Was ist das...!?"
+f712-0031 f706c15068a48a83 Citan{n}"Es sind unsere...{wait 20}{n}Omnigears!?"
+f712-0032 b146c71e5f454703 Citan{n}"Versucht es, die{n}Anima-Relikte aus unseren{n}Omnigears herauszulösen!?"
+f712-0033 ae48cf981b24349d Citan{n}"...{p}Es scheint, die{n}Anima-Relikte sind dem{n}Feind in die Hände{n}gefallen."
+f712-0035 47dfa1532b72a2fe Willst du hineinspringen?{wait 20}{n}    Ja{n}    Nein
+f713-0002 e44a683de3a1b4f3 Bart{n}"Fei, tut mir leid, dass{n}wir so spät kommen.{wait 20}{p}Unsere Omnigears haben den{n}Geist aufgegeben.{p}Egal, beeilen wir uns und{n}retten wir Elly!"
+f713-0003 9acd011674db7ac5 Rico{n}"Schade, dass wir den{n}Kampf verpasst haben.{wait 20}{p}Unsere Omnigears sind{n}unterwegs liegen{n}geblieben.{p}Egal... Beeilen wir uns{n}und retten wir Elly!"
+f713-0004 a4ab018f58866cc4 Citan{n}"Verzeih, dass wir so spät{n}kommen.{p}Mein Omnigear hat auf dem{n}Weg hierher den Dienst{n}versagt.{p}Nun, wie auch immer,{n}beeilen wir uns und retten{n}wir Elly!"
+f713-0005 f6c12f8f3b9a5a22 Billy{n}"Es tut mir leid! Mein{n}Omnigear ist auf dem Weg{n}hierher ausgefallen.{p}Jetzt sollten wir Elly{n}herunterhelfen, bevor es{n}zu spät ist!"
+f713-0006 dbbab1537cc40fa2 {name 7}{n}"Ich wollte euch nicht chu{n}lange warten lassen.{p}Jetzt machen wir den{n}Oberboss fertig.{p}Aber chuerst müssen wir{n}Elly retten!"
+f713-0008 9fd6c2e40b9a98dd Fei{n}"Wovon redest du da!?{wait 20}{n}Warum muss Elly geopfert{n}werden!?"
+f713-0011 eed65129cba3ff79 Fei{n}"Ja, ich weiß!"
+f713-0012 ee9273570ed0152d Fei{n}"Halt durch, Elly! Ich hol{n}dich jetzt da runter."
+f713-0013 52708efe9279593b Krelian{n}"Ich hätte euch gern dafür{n}gelobt, dass ihr es bis{n}hierher geschafft habt{wait 5}...{p}Aber all eure Mühe war{n}umsonst.{wait 20} Die Auferstehung{n}von -Deus- steht{n}unmittelbar bevor.{p}Das Opfer dieses Mädchens{n}wird 'Gott' erwecken."
+f713-0014 2033dc3f1dc43197 Krelian{n}"Das braucht ihr nicht zu{n}wissen.{wait 20} Für euch alle ist{n}hier alles zu Ende{wait 5}..."
+f713-0015 930f42f157cef169 Krelian{n}"Hmpf...{wait 20} Du bist es{n}nur..."
+f713-0016 bd8e4b7d19243466 Krelian{n}"Ein jämmerlicher Abklatsch{n}von Leben.{wait 20} Du bist ja nicht{n}einmal ein Mensch!{p}Kahaha...{wait 20} Hah hahaha...!"
+f713-0018 c269da88e92bdf55 Miang{n}"Was tust du hier,{wait 20} Kahr?"
+f713-0019 bbb9e567b1f27df1 Miang{n}"Deine Existenz hatte nur{n}einen einzigen Zweck...{wait 20}{n}Kaiser Cain zu beseitigen.{p}Cains Wille war dem der{n}Menschen zu ähnlich{n}geworden. Er sorgte sich zu{n}sehr um sie.{p}Er hatte seinen Auftrag{n}vergessen, Gott{n}wiederzuerwecken. Darum{n}wurdest du erschaffen.{p}Du wurdest nur gemacht, um{n}unser größtes Hindernis zu{n}beseitigen{wait 5}...{wait 5} Cain.{p}Aber als das ursprüngliche{n}Lebewesen besaß Cain{n}absolute Macht.{p}Damit du dich gegen Cain{n}wendest, musste dein Geist{n}auf einen einzigen Punkt{n}gerichtet werden.{p}Doch als künstliche{n}Lebensform warst du{n}psychisch instabil.{p}Darum{wait 5}...{wait 5} haben wir uns Feis{n}Existenz zunutze gemacht.{wait 20}{n}Groll{wait 5}...{wait 10} Das ist die Quelle{n}deiner Stärke.{p}Und du hast unsere{n}Erwartungen ganz{n}hervorragend erfüllt.{p}Aber{wait 5}...{wait 5} jetzt haben wir{n}keine Verwendung mehr für{n}dich.{wait 10} Hast du das noch{n}nicht begriffen?{p}Du bist Abfall. Und da du{n}nun mal Ausschuss bist,{n}warum verschwindest du{n}nicht einfach?{wait 20}{p}Hah hah hah."
+f713-0020 af828e33aa8a5a7e Miang{n}"Nun, was mache ich mit{n}euch allen{wait 5}...{p}Tja,{wait 5} ich kann euch nicht{n}einfach töten{wait 5}...{wait 5} wo ihr mir{n}doch so gut gedient habt.{p}Also{wait 5} erlaube ich euch zur{n}Belohnung,{wait 5} ebenfalls{n}geopfert zu werden{wait 5}...{wait 5}{p}und zusammen mit diesem{n}Mädchen in Deus{n}aufzugehen{wait 5}..."
+f713-0022 0ef3712159fd274e Miang{n}"Gut{wait 5}...{wait 5} Genau so wollte{n}ich es, Kahr{wait 5}...{p}Es ist mein Schicksal,{n}dass ich mich nicht selbst{n}töten kann{wait 5}...{p}Nun{wait 5}...{wait 5} sind{wait 5}...{wait 5} alle{wait 5}...{wait 5}{n}meine Wünsche{wait 20} in{wait 5}...{wait 5}{n}Erfüllung{wait 5}...{wait 5} gegangen.{wait 30}{n}Ich{wait 5}...{wait 5} danke{wait 5}...{wait 5} dir{wait 5}...!"
+f713-0023 21ddc22097a07932 Ramsus{n}"Und was ist mit mir{wait 5}...?{wait 20}{n}Meine Existenz{wait 5}...{wait 5} Welchen{n}Zweck hatte sie?"
+f713-0024 fe4418b0553b0d50 Ramsus{n}"Ich... Ich...{wait 20} Wofür wurde{n}ich geboren?{wait 20} Wofür habe{n}ich gelebt?"
+f713-0025 e01ff22b14d0839d Ramsus{n}"...{wait 20} Miang..."
+f714-0001 75761f3740e3895d Billy{n}"S-sie hat meine Pistole{n}genommen...!?"
+f714-0002 1d239bc228e9bb04 Bart{n}"W-warum hast du das{n}getan,{wait 20} Elly...?"
+f714-0003 5095eb8257df5137 Citan{n}"Elly!?{wait 20} Was ist mit dir{n}geschehen!?{wait 20} Wie konntest{n}du nur!?"
+f714-0004 2ea4932d3db91807 Bart{n}"Sag bloß nicht, man hat{n}sie{wait 5}...{wait 5} einer Gehirnwäsche{n}unterzogen!?"
+f714-0005 6b54b1547be0f85e Krelian{n}"Mit Gehirnwäsche hat das{n}nichts zu tun..."
+f714-0006 7237288105b8b6db Citan{n}"Mit der Mutter eins{n}werden...?"
+f714-0007 c573d9e74ead6e0c Krelian{n}"Dieses Mädchen{wait 5}...{wait 5} Elhaym{n}ist unsere 'Mutter'."
+f714-0008 9e538581ebadc12b Elly{n}"Ja. Ich bin die Mutter{n}aller Menschen..."
+f714-0010 f4275b93ccef7c89 Bart{n}"Was faselst du denn da!?{wait 20}{n}Komm zu dir, Elly!!"
+f714-0011 0140ad31f14608d2 Elly{n}"Ihr seid so{n}begriffsstutzig wie{n}immer...{wait 20}{p}Aber ich mache euch keinen{n}Vorwurf...{p}Nun gut. Ich werde euch{n}alles erklären."
+f714-0012 15e58bb87bef7fd2 Elly{n}"Dieser Deus, den ihr Gott{n}nennt, ist ein{n}'interplanetares{n}Invasionswaffensystem',{p}das in uralter Zeit von{n}Menschen eines anderen{n}Planeten gebaut wurde.{p}Er wurde als automatische{n}Waffe geschaffen, die nach{n}eigenem Willen handelt, um{n}einen Zielplaneten unter{n}Kontrolle zu bringen.{wait 20}{p}Aber das müsstet ihr aus den{n}Aufzeichnungen Razaels ja{n}wissen.{p}Jedenfalls geriet Deus bei{n}einem Testlauf außer{n}Kontrolle. Er setzte seine{n}Macht frei und vernichtete{n}einen ganzen Planeten.{p}Die Schöpfer von 'Deus'{n}hielten seine unermessliche{n}Macht für eine zu große{n}Bedrohung und schalteten ihn{n}daher gewaltsam ab.{p}Um die Ursache des Problems zu{n}untersuchen, wurde sein Kern{n}ausgebaut und auf ein{n}interplanetares{n}Auswandererschiff verladen,{p}das ihn zu einem anderen{n}Planeten bringen sollte.{p}Als der zerlegte Deus dies{n}bemerkte, leistete er{n}Widerstand. Er versuchte, das{n}Passagierschiff, das ihn{n}transportierte, in seine{n}Gewalt zu bringen.{p}Doch als letztes Mittel gegen{n}die Flucht von Deus zerstörten{n}seine Schöpfer unerwartet das{n}ganze Schiff, sodass es auf{n}diesen Planeten stürzte.{p}Deus wusste, dass er weder der{n}Explosion noch dem{n}bevorstehenden Aufprall{n}entgehen konnte, und so{n}trennte er seinen Kern vom{n}Energiereaktor 'Zohar'."
+f714-0014 e1b3e408846088c9 Elly{n}"Ja, der 'Zohar'... Er{n}treibt alle Gears auf{n}diesem Planeten an.{p}Er ist der Hauptgenerator,{n}der seine Energie an die{n}Sklavengeneratoren in{n}unseren Gears überträgt.{p}Er ist auch die Quelle{n}aller Ätherkraft, die die{n}Bewohner dieses Planeten{n}nutzen.{p}Aus den{n}Energieverschiebungen,{p}die beim Verwirklichen{n}möglicher künftiger{n}Phänomene entstehen...{p}...kann dieser{n}'Zohar-Modifikator'{n}unendliche Mengen an{n}Energie erzeugen."
+f714-0015 44a6443f4f60837d Bart{n}"Die Quelle all unserer{n}Ätherkraft!?"
+f714-0016 cc2a7bc8a5463764 Citan{n}"Willst du damit sagen,{p}dass all unsere Energie{n}aus diesem einen Reaktor{n}oder Motor stammt?"
+f714-0017 33b93a5c45e0d30e Elly{n}"Ja, aber das ist noch{n}nicht alles...{p}Der vom Zohar abgetrennte{n}Kern, der 'Biocomputer{n}Kadomony', stürzte auf{n}diesen primitiven Planeten.{p}Er aktivierte die{n}-Persona-, seine{n}Lebenserhaltungsanlage,{p}die organisches Material{n}erzeugen kann.{p}Mit ihr schuf er sich ein{n}genetisches System für den{n}Tag, an dem Deus{n}auferstehen sollte.{p}So wurden dort die ersten{n}Menschen erschaffen...{wait 20}{p}Kaiser Cain und die{n}Ältesten des{n}Gazel-Ministeriums."
+f714-0018 52d0fd093204fff7 Rico{n}"Soll das heißen, der{n}Kaiser und diese{p}Gazel-Tattergreise waren{n}Menschen, die aus Deus{n}geboren wurden!?"
+f714-0019 a5696aa1e813aa27 Elly{n}"Wisst ihr, warum das{n}Gazel-Ministerium die{n}Anima-Relikte und eure{n}Körper haben wollte?{wait 10} Nun,{n}der Grund ist folgender...{p}Bevor sie Menschen wurden,{n}waren die Körper des{n}Ministeriums Teil der{n}organischen Elemente im{n}Kernschaltkreis, aus dem{n}'Deus' bestand.{p}Es gab zwei Arten{n}organischer Elemente. Der{n}weibliche Typ hieß 'Anima',{n}der männliche Typ 'Animus'.{p}Sie wurden außerdem mit der{n}Fähigkeit geschaffen, zu{n}mobilen Waffen zu werden,{p}indem sie mit Maschinen{n}verschmelzen, die sich als{n}Terminal-Interface-Waffen{n}für Deus eignen.{p}Mit anderen Worten: Die{n}Omnigears, die ihr benutzt{n}habt, waren eine Form dieser{n}Waffen.{p}Die Mitglieder des{n}Ministeriums, die Animus{n}waren, sollten zur Zeit der{n}Auferstehung Gottes wieder{n}eins mit ihrer abgetrennten{n}Anima werden...{p}Doch in einem Krieg vor 500{n}Jahren verloren sie alle{n}ihren physischen Körper.{p}Da beschlossen sie, ihren{n}eigenen Genfaktor aus{n}bestimmten menschlichen{n}Nachfahren zu gewinnen, die{n}die passenden DNA-Sätze in{n}sich trugen.{p}All das, damit jeder von{n}ihnen wieder eins mit seiner{n}Anima werden konnte."
+f714-0020 1158f3d7555ad97f Maria{n}"Nachfahren!?"
+f714-0021 c62d1937daf7f705 Bart{n}"Dann sind wir alle...!?"
+f714-0022 129423b3c3d5ba54 Elly{n}"Ja,{p}ihr Menschen seid alle{n}Nachfahren von Cain und{n}dem Gazel-Ministerium...{p}Sie wurden aus der{n}-Persona- geboren, bekamen{n}Kinder und vermehrten{n}sich.{p}Sie folgten dem Programm{n}in ihrem Innern,{p}den schwer beschädigten{n}Deus eines Tages{n}auferstehen zu lassen."
+f714-0023 535d50d7c4818bd0 Citan{n}"Alle Menschen auf der{n}Welt wurden nur{n}erschaffen,{p}um Deus auferstehen zu{n}lassen!?"
+f714-0024 3699d0b714764b55 Elly{n}"Ja.{wait 20} Aber nicht nur, um{n}seinen alten Körper{n}wiederherzustellen.{p}Mehr als die Hälfte von{n}Deus besteht aus{n}biologischen Teilen.{wait 20}{p}Erinnert ihr euch an die{n}mutierten Menschen?{p}Das alles waren Menschen,{n}die dazu bestimmt waren,{n}Ersatzteile für Deus zu{n}werden."
+f714-0025 29921b99660ada2b Billy{n}"Wir Menschen sind...{wait 20}{n}Teile für Gott..."
+f714-0026 7b3c471835cb71f7 Elly{n}"Ja, fast alle Menschen{n}sind dazu bestimmt, Teile{n}von Deus zu werden.{p}Doch ihr, die ihr hier{n}versammelt seid, seid{n}anders.{p}Man könnte sagen... ihr{n}seid diesem Schicksal{n}entronnen,{p}weil ihr über viele{n}Generationen hinweg{n}existiert habt...{p}In Wirklichkeit gab es{n}nicht genug Teile für{n}Deus...{wait 20} Aber Krelian hat{n}ausgeglichen, was fehlte.{p}Dass es weniger Teile{n}wurden, lag daran,{p}dass die Menschen über{n}viele Generationen hinweg{n}lebten...{p}Doch dieser Mangel am{n}Faktor Mensch wurde durch{n}die Nanomaschinen{n}ausgeglichen,{p}die Krelian geschaffen hat.{p}Und nicht nur das: Seine{n}Nanomaschinen fügten{n}weitere Funktionen hinzu.{p}So hat sich Deus zur{n}perfekten Waffe{n}entwickelt."
+f714-0027 6b8f5f0ae1d7148d Fei{n}"Elly{wait 5}...{p}Was ist mit dir{n}geschehen{wait 5}...?{wait 20} Warum{wait 5}...{wait 5}{n}weißt du{wait 5}...{wait 5} das alles{wait 5}...?"
+f714-0028 d48ae8fced4520c2 Elly{n}"Ich bin Miang.{wait 20} Die Hüterin{n}der Zeit.{wait 20}{p}Die Stellvertreterin{n}unseres Gottes -Deus-.{p}Ich wurde geboren, um die{n}Menschen auf den Weg zur{n}Auferstehung von Deus zu{n}führen."
+f714-0029 a391fbf69475c187 Bart{n}"Das ist doch lächerlich!{wait 20}{n}Miang war bloß..."
+f714-0030 900434f17fc00382 Elly{n}"Eure Auffassungsgabe ist{n}begrenzt...{p}Miangs Faktor steckt in{n}allen Frauen.{p}Sie ist es, die die{n}Generationen überdauert,{n}die Hüterin der Menschen.{p}Wenn die vorige stirbt,{n}erwacht irgendwo eine{n}andere Miang.{p}So ist es in der DNA aller{n}Frauen programmiert.{p}Wer diese Aufgabe erbt, ist{n}nur eine Frage der{n}Wahrscheinlichkeit, Fei.{p}Die Miang dort drüben und{n}ich sind dieselbe Existenz.{wait 20}{p}Wir alle sind Teile von{n}Deus... Alle Hüterinnen der{n}Menschen."
+f714-0031 2b713b628701ad10 Elly{n}"Beenden wir dieses{n}Gespräch.{wait 20} Deus ist{n}erwacht.{p}Ich bin eines der Teile,{n}aus denen Deus besteht.{wait 20}{n}Darum muss ich eins mit{n}ihm werden."
+f714-0032 bbc0fefac8b7878e Citan{n}"Elly!{wait 20} Warum musstest es{n}ausgerechnet du sein?{p}Wenn Miang ein Teil von{n}Deus ist, warum ist es{n}dann nicht schon früher{n}geschehen...?"
+f714-0033 11c26bc54f7a0092 Krelian{n}"Dass sie erwacht ist,{n}genügt noch nicht.{p}Sie mag zwar Miang sein,{n}aber sie ist noch nicht{n}die 'wahre Miang'."
+f714-0034 2b9a5253688a3037 Citan{n}"Die 'wahre Miang'...?"
+f714-0035 8e732dd3fd93d7ea Elly{n}"Gehen wir, Krelian.{p}Nun bleibt nur noch, die{n}Zivilisation dieses{n}Planeten auszulöschen und{p}ihn in seinen alten{n}Zustand zurückzuversetzen.{p}Dann kann ich meine{n}Vereinigung mit dem{n}letzten Bruchstück von{n}Deus vollenden...{p}dem 'Zohar-Modifikator'...{p}Dem Energiereaktor, der{n}auf diesen Planeten fiel{n}und zu unserer Genesis{p}wurde und nun zu unserer{n}Apokalypse..."
+f714-0036 b7db67acdb0cda22 Citan{n}"Die Zivilisation{n}auslöschen!?{p}Wozu soll das gut sein!?"
+f714-0037 504d71fa4351b5db Elly{n}"Wer weiß...?{wait 20}{p}Die Schöpfungen Gottes{n}werden eines Tages ein{n}Hindernis sein.{p}Deshalb müssen sie{n}beseitigt werden.{wait 20} Ich bin{n}nur darauf programmiert,{n}so zu handeln..."
+f714-0038 5faa90eee3f293a1 Krelian{n}"Gehen wir...{p}Es ist Zeit für das{n}Erwachen der wahren{n}'Mutter'."
+f714-0039 56062cf78984d264 Fei{n}"Bitte{wait 5}...{wait 5} warte{wait 5}...{wait 20}{n}Elly{wait 5}...!"
+f714-0040 fdff759c1f27a886 Elly{n}"Leb wohl{wait 5}...{wait 5} Fei.{wait 20} Möge dir{n}ein friedliches 'Erwachen'{n}beschieden sein{wait 5}..."
+f714-0041 53634dff11477085 Citan{n}"Fei!{wait 20} Halt durch!"
+f714-0042 6c8f1c2288a0888f Krelian{n}"Der Großteil meines{n}Körpers besteht aus einer{n}Nanomaschinenkolonie.{p}Nicht nur um der{n}Langlebigkeit willen{wait 5}...{wait 5}{p}sondern auch, um mich mit{n}der 'Mutter' zu{n}vereinen{wait 5}...{p}Wundert euch also nicht.{n}Ein Schaden wie dieser ist{n}recht schnell behoben."
+f716-0000 85b078a5b906c45f Fei{n}"Dieser Schacht scheint{n}nach draußen zu führen.{p}Hier kommen wir{n}wahrscheinlich raus."
+f716-0001 49ee4f1e550da1c9 Fei{n}"Dieser Schacht scheint{n}irgendwie nach draußen zu{n}führen.{p}Aber zum Umkehren haben{n}wir keine Zeit.{wait 20} Schnell{n}weiter."
+f716-0002 f3a3959a2517908f Was möchten Sie?{wait 20}{n}    Figurengegenstände{n}    Gear-Teile{n}    Nichts
+f716-0003 d6b76e1c735770fa Was möchten Sie?{wait 20}{n}        Figurengegenstände{n}        Gear-Teile{n}        Nach draußen{n}        Nichts
+f717-0000 e98e2e85fed8468b Fei{n}"Brauchen wir die Kraft{n}des {name 26}?"
+f717-0001 89755b178f36b761 Fei{n}"Das ist...{wait 20} Deus!?"
+f717-0002 a53de67fa9b46b5a Fei{n}"...{wait 20} Danke, Leute.{p}Deus direkt angreifen...{wait 10}{n}oder erst seine Stützen{n}ausschalten...{wait 10} Was wohl{n}besser ist?"
+f717-0003 5d5c702d5c171517 Citan{n}"Wie ich es mir dachte...{wait 20}{n}Die Kraft des {name 26}..."
+f717-0004 91763ad0549bb5d8 Bart{n}"Brauchen wir die Kraft{n}des {name 26}?"
+f717-0005 72ef166d524668ed Billy{n}"Wie ich es mir dachte...{wait 20}{n}Brauchen wir die Kraft des{n}{name 26}?"
+f717-0006 acce515d32028d67 Rico{n}"Hätten wir nur die Kraft{n}des {name 26}..."
+f717-0007 814c941ff1c25b15 Emeralda{n}"Ich wusste es...{wait 20} Die{n}Kraft des... {name 26}..."
+f717-0008 f30d5024d542cd11 {name 7}{n}"Geht's nicht ohne den{n}{name 26}?..."
+f717-0009 c908c894f305759e Maria{n}"Ich wusste es...{wait 20} Die{n}Kraft des {name 26}..."
+f717-0011 e66e4d9819753cde Citan{n}"Wahrscheinlich."
+f717-0012 2e4d5dd84ad4fb62 Citan{n}"Direkt auf das Zentrum{n}losgehen,{p}statt unnötig Treibstoff zu{n}verbrauchen...{p}Das ist eine Strategie.{n}Doch ich glaube, wir{n}könnten auch erst das{n}besiegen, was es umgibt.{p}Wenn wir zuerst die Kugeln{n}angreifen, die es stützen,{n}wäre es wohl klug, diese{n}Kämpfe uns zu überlassen.{p}Mit ihnen sollten wir{n}fertigwerden, ohne Feis{n}Kräfte aufzubrauchen."
+f717-0013 1181d6eef1af07bb Bart{n}"Wen kümmern diese Kugeln?{n}Zermalmen wir einfach den{n}Kern."
+f717-0014 02dabbe41cc27562 Billy{n}"Ob wir den Kern direkt{n}angreifen oder zuerst die{n}Stützen ausschalten...{p}Das überlassen wir wohl am{n}besten Fei..."
+f717-0015 41669a2f401684ed Rico{n}"Das große Ding in der{n}Mitte ist also der Kern{n}von Deus?"
+f717-0016 ca96cbaeb4aea92c Emeralda{n}"Dann kann er die volle{n}Kraft des {name 26}{n}einsetzen...{p}...Um Deus zu besiegen.{wait 20}{n}Und ja,{wait 5} natürlich,{wait 5} um Elly{n}zu retten!"
+f717-0017 732980c55114a76b {name 7}{n}"Was sind das für vier{n}Kugeln, die sich darum{n}drehen?"
+f717-0018 2f212e166d003257 Maria{n}"Es scheint, als würde die{n}Kraft dieser vier Dinger{n}das Zentrum stützen."
+f717-0019 81daeac3bfca2cc4 Fei{n}"Was...{wait 20} ist passiert?"
+f717-0020 a07e3e9613f09b8e Rico{n}"Mein Gear rührt sich{n}nicht mehr."
+f717-0021 a73e3dada80de556 Citan{n}"Der Zohar-Modifikator hat{n}aufgehört zu arbeiten.{p}Das ist wahrscheinlich der{n}Grund, warum sich unsere{n}Gears nicht mehr bewegen{n}können.{p}Jetzt kommt nur noch eine{n}schwache Energiereaktion{n}vom Kern."
+f717-0022 166bd94761b27cef Fei{n}"Was ist mit Elly? Was{n}geschieht mit ihr in diesem{n}Ding?{p}Die Fesseln des{n}Deus-Systems müssten doch{n}inzwischen von ihr{n}abgefallen sein.{p}Warum bekommen wir dann{n}keinerlei Reaktion!?{wait 10} Wir{n}haben sie in dem Kampf doch{n}nicht auch verletzt...!?"
+f717-0023 2b97482505202f01 Citan{n}"Fei, beruhige dich!{p}Die Sensoren empfangen die{n}Reaktion einer Lebensform{n}im Innern von Deus.{p}Das ist wahrscheinlich{n}Elly.{wait 20} Also sorge dich{n}nicht...{wait 10} Ich glaube, es{n}geht ihr gut!"
+f717-0024 361750751cc692b2 Fei{n}"Elly!{wait 20} Kannst du mich{n}hören, Elly!? Deus ist{n}nicht mehr aktiv.{p}Es ist alles vorbei...{wait 20}{n}Also komm da raus. Zeig{n}mir dein Gesicht! Elly!{wait 20}{n}Elly!"
+f717-0025 3b63146963c3fa1e Bart{n}"W-{wait 20}was zum...? Was{n}passiert hier...!?"
+f717-0026 1e4122ce51fb759f Fei{n}"Doc!? Was ist los? Stimmt{n}was nicht?"
+f717-0027 27ff093aa4be0ce5 Citan{n}"Ich messe jetzt eine{n}gewaltige Menge Energie,{p}die aus dem Innern von Deus{n}kommt.{p}Es scheint, als wäre etwas,{p}das bis jetzt versiegelt{n}war, plötzlich freigesetzt{n}worden und wüchse nun{n}ungeheuer an..."
+f717-0028 9b30af4db675c728 Fei{n}"Das kann nicht sein...{wait 20}{n}die 'Wellenexistenz'!?"
+f717-0029 003862489b0be215 Bart{n}"Die 'Wellenexistenz'?"
+f717-0030 7a6fb1c63914ffce Fei{n}"Das muss es sein.{p}Die 'Wellenexistenz' ist{n}gerade aus ihrem 'Käfig{n}der fleischlichen{p}Existenz' im Zohar befreit{n}worden...{p}Wahrscheinlich versucht{n}sie, in die höhere{n}Dimension zurückzukehren,{p}aus der sie ursprünglich{n}stammt."
+f717-0031 35915b2cbdae71cd Citan{n}"Das heißt...{wait 20} dies ist die{n}Nachwirkung der{n}Dimensionsverschiebung!?"
+f717-0032 1705a95e0db0b207 Rico{n}"Was meinst du mit...{n}'Nachwirkung'!?"
+f717-0033 9bd8e014d0df6c3d Citan{n}"Es ist wie eine{n}Schockwelle,{p}die durch die{n}Dimensionsverschiebung{n}ausgelöst wird.{p}Aber...{wait 5} so viel Energie!?{wait 10}{n}Wenn hier jetzt so viel{n}Energie freigesetzt{n}wird..."
+f717-0034 e0ec92207632d5ac Fei{n}"...Wenn so viel Energie{n}freigesetzt wird...{p}was passiert dann, Doc!?{n}Sag es uns!"
+f717-0035 1386a276bbf3a611 Citan{n}"...Dann wird dieser{n}Planet vernichtet!{p}Diesen Werten nach ist das{n}mehr als genug Energie, um{n}einen ganzen Planeten{n}auszulöschen!"
+f717-0036 3f2ef808349a2d6c {name 7}{n}"Was meinst du damit,{n}chu!?"
+f717-0037 9393768cb6939036 Bart{n}"Das ist doch nicht dein{n}Ernst!?"
+f717-0038 02c9caf78dc837f3 Billy{n}"Wir alle haben so hart{n}gekämpft...{wait 10} nur damit so{n}etwas passiert...!?"
+f717-0039 34b4293e2b9feb9e Fei{n}"Können wir denn... können{n}wir denn gar nichts tun?{p}Können wir die Nachwirkung{n}nicht aufhalten!?"
+f717-0040 ee7fef7ba04db5f7 Citan{n}"Leider können wir nichts{n}tun...{p}Da der Zohar stillsteht,{n}sind fast alle Maschinen,{n}auch unsere Gears, außer{n}Betrieb.{p}Diesmal können wir nichts{n}machen...{wait 10} Um es offen zu{n}sagen{wait 20}... das ist unser{n}Ende!"
+f717-0041 1b45a192613aaefa Bart{n}"Das ist doch total{n}bescheuert! Wie zum Teufel{n}kann das alles so enden!?{p}Wofür haben wir denn bis{n}jetzt gekämpft!?"
+f717-0042 315040707c7e1674 Billy{n}"D-die Vibrationen werden{n}stärker..."
+f717-0043 189179e1c399d79f Rico{n}"Wartet mal...! Nein,{n}diese Vibrationen sind{n}anders!{p}Das muss eine andere{n}Ursache haben..."
+f717-0044 e804b95e155dd80c Maria{n}"Seht!"
+f717-0045 7527ef7189c1d979 Bart{n}"Deus...!"
+f717-0046 43e4497d0dc1af5e Fei{n}"Deus steigt auf!?"
+f717-0047 b79bc09e0225199a {name 7}{n}"Was ist denn jetzt schon{n}wieder!?"
+f717-0048 58cf59c85f9c3573 Citan{n}"Deus setzt seine{n}restliche Energie frei und{p}beginnt zu{n}beschleunigen...{p}Wenn er weiter so{n}beschleunigt, wird er bald{n}die Atmosphäre{n}verlassen..."
+f717-0049 b8640931631096db Fei{n}"Das ist doch nicht{n}etwa...!?"
+f717-0050 898e11640651d1ba Bart{n}"Etwa was!?"
+f717-0051 e0904aa3cc3b2afa Fei{n}"Elly!? Es ist Elly, die{n}Deus bewegt...!"
+f717-0052 9b285a443c06665c Rico{n}"Bist du sicher!?"
+f717-0053 355e699246ec03c8 Fei{n}"Ganz sicher!{p}Elly versucht, uns zu{n}retten, indem sie Deus von{n}unserem Planeten{n}wegbringt!{p}Sie will sich opfern..."
+f717-0054 fde786d62ef22500 Maria{n}"Das kann nicht sein...{n}Oh, Elly..."
+f717-0055 360640439d59251c Billy{n}"Können wir denn nichts{n}tun...?{p}Wir können doch nicht{n}einfach dasitzen und{n}zusehen, oder?"
+f717-0057 0349d629949495ca Fei{n}"Wartet...{wait 5} Es gibt noch{n}etwas, das ich tun kann!"
+f717-0058 b5853682bc0d79a3 {name 7}{n}"Was denn, Fei!?"
+f717-0059 b8b0aba6e0fb98a2 Fei{n}"Mein Gear funktioniert{n}noch.{p}Ohne den Zohar, die{n}Kraftquelle eurer Gears,{n}ist meiner der einzige{n}Gear, der noch aktiv ist.{p}Genau wie Deus hatten mein{n}Gear und ich Kontakt mit{n}dem Zohar. Nur wir können{n}uns jetzt noch bewegen.{p}Ich werde Elly retten!"
+f717-0060 621811f91a18a4c1 Citan{n}"Das ist absurd!{p}Selbst wenn du Deus{n}einholen könntest, hättest{n}du nicht genug Energie für{n}den Rückweg!"
+f717-0061 6d542a25615e60e9 Fei{n}"Trotzdem muss ich gehen.{n}Elly nimmt die ganze Last{n}allein auf sich!{p}Wenn ihr irgendetwas{n}zustößt...{wait 10} will ich bei{n}ihr sein..."
+f717-0062 05e4b9a54cfbda8b Bart{n}"Hey! Warte mal!{p}Du weißt genau, dass ich{n}nicht tatenlos zuseh, wie{n}du mit ihr Doppelselbstmord{n}begehst...{p}falls du das vorhast!"
+f717-0064 de326b5b88c37b51 Bart{n}"...{wait 20} Du kommst gefälligst{n}lebend zurück, hörst du!?{p}Versprich's mir!!{n}Versprich mir, dass du{n}zurückkommst... Dann lass{n}ich dich gehen!!"
+f717-0065 99ef5730f29340e7 Fei{n}"...{wait 20}Danke, Bart.{wait 10} Ich{n}verspreche es.{p}Ich verspreche dir, dass{n}ich zurückkomme...{wait 10} mit{n}Elly!"
+f717-0066 21b62e6e156dc55e Bart{n}"Das will ich dir auch{n}geraten haben."
+f717-0067 2ea51c173734b328 Fei{n}"Ja, klar!"
+f717-0068 fd3b2305fc84ae6a Bart{n}"Na gut! Dann mach, dass{n}du loskommst!"
+f717-0069 f4bbdee579907f35 Citan{n}"Aber...!"
+f717-0070 7708185a81a668a7 Bart{n}"Lassen wir ihn gehen,{n}Citan.{p}Jetzt ist Fei der Einzige,{n}der Elly zurückbringen{n}kann.{p}Wir können da nichts mehr{n}sagen oder tun."
+f717-0071 2c5a5432f1bcc880 Citan{n}"...Du hast recht.{wait 20} Fei,{n}halte dein Versprechen..."
+f717-0072 336f3cacf6336876 Billy{n}"Was auch geschieht..."
+f717-0073 28170d5f9741d46c Maria{n}"Fei und Elly..."
+f717-0074 0e5a867aa71b1cb4 Emeralda{n}"Ihr beide..."
+f717-0075 3f92f33763cc4d71 Rico{n}"Kommt nach Hause..."
+f717-0076 0776e3cf40004bd0 {name 7}{n}"Wir warten auf euch,{n}chu!"
+f717-0077 8866afe53a73afc2 Fei{n}"Ich danke euch...{wait 20} Bart...{wait 20}{n}und euch anderen auch...{p}Also, ich mach mich dann{n}mal auf den Weg...{wait 10} Aber{n}keine Sorge! Ich bin bald{n}wieder da!"
+f717-0078 924f17120b76e3f2 Fei{n}"Das wird wohl die letzte{n}Reise, die wir beide{n}zusammen machen...{p}Ich verlass mich auf{n}dich... Partner!"
+f719-0000 2c055d42eb71178e Wo bin ich...!?
+f719-0001 0320a917e8ca7396 Das ist Elly! Dann bin ich{n}also im Innern von Deus!?
+f719-0002 746ac9a47c3ff393 Nicht ganz.{p}Dein wirklicher Körper ist{n}nur ein physisches Objekt...{wait 5}{n}Er wurde lediglich von Deus'{n}Außenhülle absorbiert.{wait 5} Nur{n}dein Bewusstsein ist hier.{p}Natürlich ist auch das{n}Mädchen, das du vor dir{n}siehst, kein wirkliches{n}Wesen.{wait 5} Dein Bewusstsein{n}erschafft nur ihr Bild.
+f719-0004 f9b08e8e16727ddc Die 'Wellenexistenz'...?{wait 5}{n}Nein...{wait 5} die bist du{n}nicht...!!{wait 5} Wer bist du...?
+f719-0005 29b6f75e7ac8e81d Das kann nicht sein...!?{wait 5}{n}Bist du das, Krelian!?{wait 5} So{n}ist es doch, oder...!?{wait 10}{n}Krelian!{wait 10} Du warst es, der{n}Elly das angetan hat!
+f719-0006 8c299a2a4c01a9c0 Der 'Pfad der Sephirot' ist{n}verbunden.{wait 5}{p}Niemand kann Gott jetzt{n}noch daran hindern, in{n}seine Welt zurückzukehren.{p}Weshalb also bist du{n}hergekommen, Lacan?
+f719-0007 22a4308ffc82059d Ich bin hier, um den{n}Menschen, den ich liebe,{n}mit mir zurückzunehmen!{wait 5}{n}Also gib Elly frei!{p}Das Deus-System ist{n}zerstört. Es ist alles{n}vorbei!{p}Darum frage ich lieber{n}dich...{wait 10} Was hoffst du jetzt{n}noch zu erreichen!?
+f719-0008 ef398d0426e6b1cc Die Zeit, in der alles{n}begann... Der Ort, an dem{n}alles eins war... Dorthin{n}werde ich zurückkehren!
+f719-0009 c2ba1bdcf249c9f5 Was für ein Ort?
+f719-0010 a799b8c1ed6620ff Vor dem Anbeginn des{n}Universums,{wait 5} in den wogenden{n}Wellen der höheren Dimension,{wait 5}{n}war alles eins.{p}Die Wellen, die von dort{n}überflossen, waren es, die{n}dieses unser vierdimensionales{n}Universum erschufen.{p}Die 'Menschheit'{wait 5} und die{n}'Seelen der Menschheit', die{n}daraus geboren wurden,{wait 5} sind{n}nichts als Überreste jener{n}übergeflossenen Wellen.{wait 10}{p}Darum...
+f719-0011 b1aa66f451b4d9a1 Dorthin willst du zurück?{n}Ist es das, was du dir{n}gewünscht hast?
+f719-0012 a9749d1556faedb5 Lacan...{wait 5} Warum sträubst du{n}dich so, eins mit Gott zu{n}werden?{wait 5} Was bindet dich nur{n}an diese elende alte Welt?{p}Welchen Sinn hat es, ein so{n}kurzes Dasein zu fristen...{wait 5}{p}andere zu verletzen,{wait 5} sich{n}selbst zu verletzen,{wait 5}{n}einander aufzureiben...{wait 5} nur{n}um unweigerlich zu sterben{n}und wieder zu Staub zu{n}werden?{p}Alles, was wir uns je{n}wünschen könnten, ist doch{n}hier...{wait 5} Kein Verlangen nach{n}Liebe muss uns mehr{n}quälen...{wait 5} Denn dieser Ort{n}ist erfüllt von der Liebe{n}Gottes.
+f719-0013 6889a4dd8fa1e929 Ich habe die Hoffnung in{n}die Menschen nicht so sehr{n}verloren wie du, Krelian...{p}Eines Tages werden die{n}Menschen einander{n}verstehen! Davon bin ich{n}ehrlich überzeugt!
+f719-0014 e0348e6555fa8cc0 Wie kannst du dir da so{n}sicher sein?{wait 5} Die Menschen{n}werden einander niemals{n}verstehen.{p}Du sagst, sie sei der Mensch,{n}den du liebst.{wait 5} Aber kannst du{n}auch nur sagen, dass ihr{n}beide euch wirklich versteht?{p}Die Menschen halten lediglich{n}bequemen Abstand zueinander{n}und nennen das{wait 5} 'gegenseitiges{n}Verständnis',{wait 5} 'geistige{n}Einheit'{wait 5} oder{wait 5} 'wahre{n}Liebe'{wait 5}...{wait 5} aber das sind alles{n}Lügen!{p}Der Mensch kann keine Bindung{n}zu anderen eingehen, ohne{n}zuerst sich selbst zu{n}täuschen.{wait 5} So wurde er{n}geschaffen.
+f719-0015 f72f188718555a51 Aber das Ego eines{n}Einzelnen kann nicht über{n}das Schicksal aller{n}bestimmen!{p}Die Menschen haben das{n}Recht, ihr Schicksal{n}selbst zu wählen!{wait 5}{p}Dafür haben sie doch einen{n}freien Willen!
+f719-0016 7dd40ad9ca852eaa Und was, wenn dieser 'Wille'{n}selbst vorherbestimmt war?{wait 5}{n}Was dann?{p}Oh, welche Torheit!?!{wait 5} Die{n}Menschen sind nur primitive{n}Lebensformen, die so etwas{n}wie einen freien Willen gar{n}nicht besitzen...{p}Der Menschheit wurde{n}lediglich gestattet, in einem{n}unvollkommenen Zustand zu{n}leben...{wait 5} "so, wie sie ist",{wait 5}{n}"so, wie sie sein wird"{wait 5}...{p}Genau aus diesem Grund...{wait 5}{n}weil die Menschen diesen{n}elenden 'Willen' haben, oder{n}was immer es ist...{wait 5} müssen{n}sie Trauer und Verlust{n}erfahren.{p}Damit einer etwas gewinnt,{n}muss ein anderer es{n}verlieren...{wait 5}{p}Es ist unmöglich, die{n}Menschheit dazu zu bringen,{n}begrenzte "Dinge" und{n}"Zuneigung" zu teilen...{p}Darum kam ich zu dem Schluss,{n}dass alles dorthin{n}zurückgeführt werden muss, wo{n}es begann.{p}Zurück in die Zeit, als alles{n}eins war...{wait 5} Wellen und nichts{n}als Wellen...{wait 5} Es ist nicht{n}mein -menschliches- Ego...{wait 5} Es{n}ist der Wille der 'Wellen'{wait 5}{n}...der Wille{wait 5} -Gottes-{wait 5}...
+f719-0017 3bf4fc5e849a55dc Aber das ist doch in{n}Ordnung...{wait 5} Wir müssen nicht{n}vollkommen sein.{p}Gerade weil die Menschen{n}unvollkommen sind, helfen sie{n}einander beim Leben...{wait 5}{p}Das ist es, was Menschsein{n}bedeutet...{p}Das ist gegenseitiges{n}Verständnis!{wait 5} Das ist{n}'Einheit' und 'Liebe'...{wait 5} Ich{n}bin froh...{wait 5} nein,{wait 5} stolz...{wait 5}{p}ein Mensch zu sein!
+f719-0018 1fb222081526d690 Elly hat die Zukunft,{wait 5} das{n}-Morgen-,{wait 5} in unsere Hände{n}gelegt, damit wir selbst{n}wählen...{wait 10}{p}Und sie versucht, Deus von{n}unserem Planeten{n}fernzuhalten.{p}Sie versucht auch, dein Herz{n}zu heilen...{wait 10} dich,{wait 5} der{n}aufbrechen will,{wait 5} ganz{n}allein,{wait 5} um bei Gott zu{n}sein...{p}Kannst du Ellys Gefühle denn{n}nicht verstehen!?{wait 10} Musst du{n}erst eins mit Gott werden,{n}um all das zu begreifen?{p}Ich verstehe es...{wait 5} Ich kenne{n}ihre Gefühle...{wait 5} als wären es{n}meine eigenen...{p}Ja...{wait 5} sie und ich sind eins!{wait 10}{n}Wir brauchen Gottes Hilfe{n}nicht!!
+f719-0019 e534ce047280017b Nun gut, dann beweise es{n}mir...{wait 10} Zeig mir diese Kraft{n}der Menschen!{wait 10}{p}Zeig mir diese -Liebe-, von{n}der du sagst, sie mache euch{n}unabhängig von Gott...
+f719-0021 dcc04aaa1ee73caf Elly{n}"Fei{wait 10}...{p}Es war Krelian...{wait 10} Krelian{n}hat mich freigelassen..."
+f719-0023 7ed3d0e894a1dec9 Elly{n}"Ja. Als ich eins mit{n}Krelian wurde, habe ich es{n}verstanden...{p}Sein Herz war so voller{n}Trauer.{wait 5} Darum wünschte er{n}sich, dass er und ich eins{n}mit Gott werden...{p}Weil das die Rückkehr zum{n}Anfang von allem wäre...{wait 20} Er{n}sagte zu mir...{p}"Du solltest bei ihm{n}sein..."{wait 10} Das hat er{n}gesagt...{wait 5} Weißt du...{wait 5} Er{n}wusste es längst!{p}Ja, er wusste es längst...{wait 10}{p}was ich fühlte,{wait 5} was du{n}fühltest...{wait 10} Aber weder wir{n}noch er konnten etwas{n}tun...{p}Ihm blieb nur,{n}weiterzugehen...{wait 5}{p}auch wenn er dabei alle{n}Gefühle verlor,{wait 5} alles{n}verlor, was menschlich war!{p}Um der ganzen Menschheit{n}willen...{wait 5} Es gab kein{n}Zurück...{wait 5}{p}Selbst der Blick zurück{n}barg zu viele{n}Erinnerungen...{p}Und dann hätte er{wait 5}...{wait 10}{n}einfach nur noch{n}zurückgewollt{wait 5}...{wait 10} Obwohl er{n}es nicht konnte{wait 5}...{p}Also bitte verzeih ihm...{wait 10}{n}Krelian hat die Menschen{n}mehr geliebt als jeder{n}andere..."
+f719-0024 2f3b65396aa47ae9 Fei{n}"Ich{wait 5}...{wait 10} Irgendwie{wait 5}...{wait 10} habe{n}ich es die ganze Zeit{n}gewusst...{p}Ich wusste einfach, dass{n}er in Wahrheit so ein{n}Mensch war..."
+f719-0025 db1e93684ab06164 Elly{n}"{wait 5}...{wait 10}Es tut mir so leid{wait 5}...{wait 10}{n}Bitte verzeih mir!{wait 5} Ich{n}hatte unrecht...{p}Ich dachte, es wäre{n}richtig, mich selbst zu{n}opfern, um andere zu{n}retten...{p}Aber damit habe ich allen,{n}die ich zurückließ, nur{n}Kummer gebracht.{p}Und aus diesem Kummer wurde{n}noch mehr Kummer geboren.{p}Solange 'ich' in dir{n}weiterlebe, gehört mein{n}Leben nicht mir allein."
+f719-0026 acd446fa2f6d5fe4 Fei{n}"Elly... Das war nicht{n}falsch.{p}Sich für andere zu opfern,{n}ist etwas Edles...{wait 10}{p}Selbst wenn es einem selbst{n}zugutekommt, macht das{n}nichts.{p}Es wird immer jemanden{n}geben, der dadurch geheilt{n}wird...{wait 10} Der eine oder der{n}andere...{p}Die Liebe gewinnt ihren{n}ursprünglichen Glanz erst,{p}wenn der Gebende und der{n}Empfangende miteinander{n}verbunden sind.{p}Sie ist unvollständig, wenn{n}einer von beiden fehlt...{wait 10}{n}Die zwei sind eins.{p}Du warst es, Elly, die mir{n}das beigebracht hat.{wait 20} Ich{n}glaube, das ist es, was{n}Menschsein bedeutet...{p}Jetzt kann ich verstehen,{n}wie wichtig das wirklich{n}ist.{wait 10}{p}Ich weiß nicht, ob es die{n}richtige Antwort ist oder{n}nicht...{p}Aber wir haben viel Zeit,{n}darüber nachzudenken...{p}Das, wonach Krelian selbst{n}die ganze Zeit gesucht{n}hat...{wait 10}{p}Wir werden die Antwort auf{n}all das finden... wir{n}selbst..."
+f719-0027 70010f09914e2f02 Elly{n}"Danke... Fei!"
+f720-0000 c34308775454a960     {speed 255}Spiel starten{n}    nach lahan{n}    nach shitan{n}    nach kislev{n}    nach alulu{n}    orgel-Event{n}    beenden
+f720-0001 6d0f80e3c60897a5     {speed 255}shitan bei Nacht{n}    Angriff auf lahan{n}    Ruinen von lahan{n}    in Arbeit{n}    zum 1. Mal in shevat{n}    Spion kommt nach shevat{n}    beenden
+f720-0002 4a01d02e489627d1     {speed 255}ein Spion kam{n}    ein Gear-Dock{n}    AHAZEHN kam{n}    der Thronbildschirm{n}    Generatorenkampf{n}    Angriff auf Soralis {n}    Gerechtigkeit{n}    Flucht{n}    Loch in melcover{n}    melcover-Engel{n}    zeus{n}    beenden
+f720-0003 27a417db819444b0     {speed 255}chuchu ist sauer{n}    chuchu vs AHAZEHN{n}    maria vs AHAZEHN{n}    maria geht nach Soralis{n}    golgoda{n}    Karbonitschlaf{n}    das Karbonit zerbrach{n}    Schneeversteck{n}    Sonstiges{n}    beenden
+f720-0004 2f844daf0e1200fd Passwort {wait 10}{n}    beenden{n}    beenden{n}    zum Anfang{n}    Test mit Gesicht{n}    Test ohne Gesicht
+f720-0005 0c0514eab7117d71 chuchu{n}"Dies ist ein Test der{n} englischen Version von{n} Xenogears.{p} Ich brauche Liebe, um mich{n} lebendig und wohl zu{n} fühlen. Nur die Liebe{n} allein tut mir gut."
+f720-0006 d65ac9d9670dc393  Dies ist ein Test der englischen{n} Version von Xenogears.{n} Nun liegen vor dir viele Wunder,{n} viele Schätze.{n} Ich finde eine Spur von Trauer,{n} die vorüberzieht.{n} Es braucht Liebe zum Leben.{p} Doch es gibt Augenblicke in der{n} Erinnerung. Kehrt ein vages Bild{n} einstiger Pracht wieder, ziehen{n} Bettler ihre Hand zurück, als{n} genügte dem Tag, was er{n} eingebracht hat.
+f720-0011 b9a97ecde753c6fb {speed 255}Gewicht ändern{n}    yase{n}    futuu{n}    futome{n}    davy
+f722-0000 d58f96e16b0901ff {speed 20}Kartensprung{n}    Stadt Nisan{n}    Kathedrale von Nisan{n}    warte！{n}    zu Map00
+f722-0001 298a5b699a50b8ac     {speed 20}nisan（Stadt）{n}    nis-11{n}    nis-21{n}    nis-31{n}    nis-41{n}    nis-51{n}    nis-61{n}    nis-71{n}    nis-doc{n}    Für kikoshi{n}    Kartentest zur Erkl. {n}    Zurück
+f722-0002 75bae9c5a510e693 {speed 255}Szenario-Flag{n}    Taktik1{n}    Weiter
+f722-0003 3ab98488b4bafb85 {speed 255}Szenario-Flag{n}    Taktik4{n}    Taktik5{n}    Taktik6{n}    Weiter
+f722-0004 546bf3c5663e6de4 Szenario-Flag für Nisan löschen...
+f722-0005 c9efc558e8a5f200 Bits aus{n}    Ankunft in einem Dock{n}    Andocken
+f722-0006 17bbcfe5abee04f8 Szenario-Flag setzen...{p}"setzt Elly wiedersehen{n}(084)"{p}Ankunft in einem{n}Geheimdock...
+f722-0007 70c3942936a27e30     {speed 20}seido1(SW-Karte, Kath. von Nisan){n}    sei-11 (Kathedrale{n}    sei-12 (Kloster{n}    sei-13 (Bilderraum{n}    Treppe1{n}    Treppe2{n}    Zurück
+f722-0008 a866f928392dcfc1 {speed 255}Flag-Einstellung ... g-nisan{n}    Treffen1{n}    Treffen2{n}    Bild1{n}    Bild2{n}    Bild3{n}    Bild4{n}    Bild5{n}    Bild7{n}    Bild8{n}    Pause{n}    Weiter
+f722-0009 d1c549fec96e9132 {speed 255}Kathedrale betreten?{n}    Ja{n}    Nein
+f722-0010 5ef3884ffbc966e3 {speed 255}Szenario-Flag{n}    Bild9{n}    Weiter
+f722-0011 2e505110261e5f03 {speed 20}Kartensprung{n}    Auswandererschiff{n}    Fort Jasper{n}    Warte!{n}    Zurück zu map-00
+f722-0012 6c04545dcb07af0a {speed 255}Rdiels Zimmer{n}    Außenkarte des Schiffs{n}    Zurück
+f722-0013 e3ed82ab7c9ec879     {speed 255}Rettung von Nisan{n}    Äußeres Schott{n}    Großer Friedhof{n}    Schott1{n}    Barts Omnigear{n}    Kontrollraum{n}    Aufstieg{n}    Shakhans Angriff 1{n}    Shakhans Angriff 2{n}    Omnigear erwacht{n}    Nächste Seite
+f722-0014 2b5761cdbe85c65e {speed 255}Außenkarte der Festung{n}    Kanone aufladen{n}    ICB{n}        Vor Betreten von Jasper{n}        Verlassen
+f722-0015 d8d426dcad9662c4 {speed 255}KAZ-GORG setzen{n}    Nisan{n}    Nisan2{n}    Verlassen
+f722-0016 1f4b455f5b0ce7d7 {speed 255}Init(0){n}    Ankunft im Geheimdock{n}    Treffen1{n}    Bild1{n}    Bild9{n}    Pause{n}    Taktik2{n}    Ausführung1{n}    Ausführung5{n}    Abfahrt aus dem Geheimdock{n}    Verlassen
+f722-0018 ae89d4759c271a23 g-nisan = Ankunft im Geheimdock
+f722-0019 ae364d07495935e9 g-nisan = Treffen1
+f722-0020 9f6d82b68024d1a0 g-nisan = Bild1
+f722-0021 9f88b2b6803beae8 g-nisan = Bild9
+f722-0023 a7c837c3657139e8 g-nisan =Taktik2
+f722-0024 acae20cd4f27142b g-nisan = Ausführung1
+f722-0025 acd6e8cd4f49ba17 g-nisan = Ausführung5
+f722-0026 1676d3bb34d41bf5 g-nisan = Abfahrt aus dem Geheimdock
+f722-0027 0b48147041b47572 {speed 255}Rückeroberung von Nisan{n}    Schwester Agnes spricht{n}    Tor öffnen{n}    Schott öffnen{n}    Kontrollraum betreten{n}    Start erfolgreich{n}    Shakhan erscheint{n}    Kampf Ronis Omnigear1{n}    Zurückgedrängt{n}    Zur Halle gehen{n}    Es wird ruhiger{n}    Verlassen
+f722-0028 06dd2cc12cbb0588 setze g-nisan Rückeroberung von{n}Nisan
+f722-0029 c614b69e2a604567 setze g-nisan Schwester Agnes{n}spricht
+f722-0030 b0c8d5bde4731e9f setze g-nisan Tor öffnen
+f722-0031 0294b87f449e6cf0 setze g-nisan Schott öffnen
+f722-0032 df3bb708e72dac64 setze g-nisan Kontrollraum{n}betreten
+f722-0033 96cbb2a599fe2df9 setze g-nisan Start erfolgreich
+f722-0034 972bd42dfc738615 setze g-nisan Shakhan{n}erscheint
+f722-0035 ddf8a7892d766bc6 setze g-nisan Kampf Ronis Omnigear1
+f722-0036 7b86bd928b6a59aa setze g-nisan{n}Zurückgedrängt
+f722-0037 c5f8bf3932652cba setze g-nisan Zur Halle{n}gehen
+f722-0038 03258ba11f75a6d6 {speed 255}Flags löschen{n}    KAZ-GORG(Szenario){n}    Global{n}    KAZ-GORG(tmp){n}    ICB-Mitglieder setzen{n}    Verlassen
+f722-0039 2c7054c2db7b114d {speed 255}Alle Flags löschen{n}    Nisan{n}    Fort Jasper{n}    Verlassen
+f722-0040 191c2140c5c571c5     {speed 255}Flucht aus Aveh(Andocken){n}    Ankunft in Nisan{n}    Bild angesehen{n}    Taaaktik{n}    Rettung von Nisan{n}    Zerstörung d. Tors von Babel{n}    Verlassen
+f722-0041 64b2f1bae6e031d7     {speed 255}on-ev{n}    on-ev2{n}    ev-tk{n}    Ende
+f722-0042 2e3f394ca112feb7  Gruppe bilden
+f722-0044 250352a5c3f22dac    {speed 255}Fei{n}   Elly{n}   Citan{n}   Bart{n}   Billy{n}   Rico{n}   Emeralda{n}   {name 7}{n}   nächste Seite
+f722-0046 be17256e91635f52 Die Gruppe ist...
+f723-0001 5531b73fb91482ec zeigen
+f723-0002 37d2bbc13a1a49bb öffnen
+f723-0003 d3898cddf17948a0 bleiben
+f723-0004 351344abb1f8318e {speed 255}wohin?{p}    kein Sprung{n}    sho{n}    iwa{n}    zombi{n}    ninboku{n}    mahanon{n}    last
+f723-0005 c59550a998d6c148     {speed 255}blg{n}    yav{n}    radi-chr{n}    raus{n}    radi-2{n}    ret
+f723-0006 6b1304845b28a2e5     {speed 255}yav{n}    Himmel{n}    sef{n}    ret
+f723-0008 4970951ef49f3b98     {speed 255}zombi{n}    Cockpit{n}    Motor{n}    Anhänger1{n}    Anhänger2{n}    Anhänger3{n}    ret
+f723-0011 83400b9ddbb34347 {speed 255}Weltkarten-Sprungtest{n}      ScenarioFlag setzen{n}      JumpNumber setzen{n}      EventNumber setzen{n}      Springen?{n}      Verlassen{n}  S-Flag   = {num1 3}{n}  MapNum   = {num1 2}{n}  JumpNum  = {num1 0}{n}  EventNum = {num1 1}
+f723-0012 b56d2b1934a05f9c {speed 255}Szenario-Flag setzen{n}      plus{n}      minus{n}      10 plus{n}      10 minus{n}      50 plus{n}      50 minus{n}      Ende{n}  sflag   = {num1 3}
+f723-0013 7739f89f1c5cce3c {speed 255}JumpNumber SETZEN{n}      plus{n}      minus{n}      10 plus{n}      10 minus{n}      Ende{n}  JumpNum  = {num1 0}
+f723-0014 66c8920eced963bf {speed 255}EventNumber SETZEN{n}      plus{n}      minus{n}      10 plus{n}      10 minus{n}      Standard{n}      Ende{n}  EventNum = {num1 1}{n}  Standard = {num1 3}
+f723-0015 773cb569b37265d5 {speed 255}      Kartensprung{n}      fliegende KAMERA{n}      FLAGS global löschen{n}      MENÜ{n}      ucon + endcamera{n}      setVsync{n}      ZUFALLSKÄMPFE aus{n}      DRUCKEN{n}      c-and-f.src  aus{n}      DEMOFLAG an{n}      ENDE    [11/01]
+f723-0019 2992bb3397eacabc {speed 255}    0    aufwachen{n}    01   aufwachen{n}    012  aufwachen{n}    0123 aufwachen{n}    0    schlafen{n}    01   schlafen{n}    012  schlafen{n}    0123 schlafen{n}    verlassen
+f723-0031 8436443fa3c8d9fe {speed 255}    eyespeed {signed 2} , atspeed {signed 3}{n}      eye +1{n}          -1{n}          +5{n}          -5{n}          x2{n}          /2{n}      at  +1{n}          -1{n}          +5{n}          -5{n}          x2{n}          /2{n}       abspielen
+f723-0035 81754421e02278cf {speed 255}      aufwachen{n}      schlafen{n}      +16len{n}      -16len{n}      +64len{n}      -64len{n}      +256len{n}      -256len{n}Länge jetzt {signed 0}
+f726-0004 0f10349bbcd915bd {speed 255}wirklich?
+f726-0037 255793dda50b2f87 {speed 255}Gruppenmitglieder
+f728-0063 a1b6c0aaeab614f9 {speed 255}Haus von saito
+f728-0065 5ddbf2630ebb2860 {speed 255}welcher Rang?{n}    Rang A{n}    Rang B{n}    Rang C1{n}    Rang C2{n}    Rang D
+f728-0067 992a94f5431cd4b0 {speed 255}Mitgliederwechsel
+f728-0068 94e402b4ddf42ac2 {speed 255}welches Menü?{n}    demoflag{n}    battring{n}    Musikmodus{n}    Gruppe+{n}    Mitglied+{n}    wechseln{n}    Filmmodus{n}    HPMP heilen{n}    beenden!
+f728-0069 76cc781199e2b04a bitte warten!
+f728-0070 44ba94b52ebf8c73 Tschüss
+f728-0071 66cd72d9c5bb0329 {speed 255}demoflag?{n}    Standard{n}    aus{n}    an
+f728-0072 efd7986d05d47290 weiter?
+f728-0073 b36a569be3c475fe {speed 255}battringmode?{n}    nein{n}    ja
+f728-0082 9c63509d7af2e804 {speed 255}Gruppe?{n}    ellie{n}    shitan{n}    barto{n}    rico{n}    billy{n}    eme{n}    chuchu{n}    maria{n}    shitan2{n}    eme2{n}    beenden
+f728-0083 7b9020669a05bb1a {speed 255}buu!buu!
+f728-0093 720e3c22b2741348 {speed 255}Mitglieder{n}    ellie{n}    shitan{n}    barto{n}    billy{n}    rico{n}    eme{n}    chuchu{n}    maria{n}    shitan2{n}    eme2{n}    beenden
+f728-0094 996cbb542cc73133 {speed 255}Filme{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    8{n}    Seite2{n}    beenden
+f728-0103 fa1e1f69d44550e5 {speed 255}Filme2{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    zurück{n}    Seite3{n}    beenden
+f728-0111 40695f86af195b3d {speed 255}Filme3{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    zurück{n}    Seite4{n}    beenden
+f728-0118 b9cfdf88ef6fa325 {speed 255}Filme4{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    zurück{n}    Seite5{n}    beenden
+f728-0126 38b197d9b6560eab {speed 255}Filme5{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    Anfang{n}    zurück{n}    beenden
+f728-0134 56d80f3b5c94d762 {speed 255}Musikmodus{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    8{n}    9{n}    beenden
+f728-0135 4ad2462712ade8e0 {speed 255}Musik1{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    8{n}    weiter{n}    beenden
+f728-0144 e13f88dc38cb42e0 {speed 255}Musik2{n}    21{n}    22{n}    23{n}    24{n}    25{n}    26{n}    27{n}    zurück{n}    weiter{n}    beenden
+f728-0152 455dcf8a596deac2 {speed 255}Musik3{n}    31{n}    32{n}    33{n}    34{n}    35{n}    36{n}    37{n}    zurück{n}    weiter{n}    beenden
+f728-0160 ff7e86c87f7baea0 {speed 255}Musik4{n}    41{n}    42{n}    43{n}    44{n}    45{n}    46{n}    47{n}    zurück{n}    weiter{n}    beenden
+f728-0168 66c0bedae1f316a6 {speed 255}Musik5{n}    51{n}    52{n}    53{n}    54{n}    55{n}    56{n}    57{n}    zurück{n}    weiter{n}    beenden
+f728-0176 7b7f106a8deef748 {speed 255}Musik6{n}    61{n}    62{n}    63{n}    64{n}    65{n}    66{n}    67{n}    zurück{n}    weiter{n}    beenden
+f728-0184 7c40c1216698e1c2 {speed 255}Musik7{n}    71{n}    72{n}    73{n}    74{n}    75{n}    76{n}    77{n}    zurück{n}    weiter{n}    beenden
+f728-0192 299ddc89afca7c08 {speed 255}Musik8{n}    81{n}    82{n}    83{n}    84{n}    85{n}    86{n}    87{n}    zurück{n}    weiter{n}    beenden
+f728-0200 9ae3bf950b1424eb {speed 255}Musik9{n}    91{n}    92{n}    93{n}    94{n}    95{n}    Anfang{n}    zurück{n}    beenden
+f728-0206 80d6751e4f573444 karel{n}Gegenstand?{wait 30}{n}    {speed 255}1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    Kampf{n}    weiter{n}    beenden
+f728-0207 cb94d51d60a8b1bf karel{n}ach so
+f728-0208 a7bc6ab51ed735e2 karel{n}Gegenstand?{wait 30}{n}    {speed 255}1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    rea{n}    Anfang{n}    beenden
+f728-0210 f4c02a7a45d7e081 {speed 255}Testmodus?{n}    animset{n}    battring{n}    yug4{n}    ellie{n}    beenden
+f728-0211 7dd43a66ceece258 {speed 255}battring-Event?{n}    nein{n}    ja
+f728-0212 d92f0b3fa6457a31 {speed 255}yug4-Test?{n}    nein{n}    ja
+f728-0213 1d85c383902912f9 {speed 255}ellie{n}    nein{n}    ja
+f728-0214 5044ec37d57063dd ach so
+f728-0215 82a3f9e40e1d4585 {speed 255}wer?{n}    fei{n}    shitan{n}    ellie{n}    barto{n}    billy{n}    rico{n}    eme{n}    chuchu{n}    maria{n}    shitan2{n}    eme2
+f728-0216 52926096ab146170 {speed 255}houkou?{n}    Standard{n}    n{n}    no{n}    o{n}    so{n}    s{n}    sw{n}    w{n}    nw
+f728-0217 74646025a3c71f57 {speed 255}Menü wechseln{n}    kyotsu{n}    senyou{n}    houkou{n}    beenden
+f728-0218 9a68aaaf500cf059 {speed 255}wer?{n}    sonomama{n}    henkou
+f728-0219 534805d9c47bb9e4 {speed 255}wer?{n}    fei{n}    shitan{n}    ellie{n}    barto{n}    chuchu{n}    weiter{n}    Hauptmenü
+f728-0225 2e7e3a0dceffdefa {speed 255}wer?{n}    eme{n}    eme2{n}    maria{n}    rico{n}    billy{n}    zurück{n}    Menü
+f728-0232 c3bbe6c7b610e498 {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    8{n}    weiter{n}    Menü
+f728-0233 efd994f19e20f279 {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    formatieren{n}    zurück{n}    Menü
+f728-0235 3f7a8b57cb902a0b {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    zurück{n}    weiter{n}    Menü
+f728-0242 90174e7dab5238d8 {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    Anfang{n}    zurück{n}    Menü
+f728-0248 d1e813911bdba797 {speed 255}Muster?{n}    1{n}    2{n}    Anfang{n}    zurück{n}    Menü
+f728-0252 7b09a6339a58a604 {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    Anfang{n}    zurück{n}    Menü
+f728-0256 0c59afcd7ac11ffb {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    zurück{n}    Menü
+f728-0259 1c70617e4871ea1e {speed 255}Muster?{n}    1{n}    zurück{n}    Menü
+f728-0261 8885806bd1cc52c9 {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    zurück{n}    Menü
+f728-0262 d45d8fecbf33f752 {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    8{n}    9{n}    Menü
+f728-0264 6d8d7e33337abd95 {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    weiter{n}    Menü
+f728-0270 aaab007ee1220896 {speed 255}Muster?{n}    1{n}    2{n}    3{n}    4{n}    zurück{n}    Menü
+f728-0271 f29245237f72bc97 {speed 255}menuhenkou{n}    Standard{n}    houkou{n}    Menü
+f728-0273 ad76e8e8961e747e {speed 255}was?{n}    aflag{n}    sflag{n}    formatieren{n}    beenden
+f728-0276 e15b938c51030c3a {speed 255}was?{n}    yamamichi{n}    jiken{n}    kega{n}    kakoowari{n}    organ{n}    weiter{n}    
+f728-0282 2c0a303200853bbd {speed 255}was?{n}    taoshita{n}    jouhou{n}    dashu{n}    kyuushitsu{n}    hehito{n}    koujou{n}    ubatta{n}    yug3{n}    last{n}    edit2
+f728-0293 6dac62d1fdec5a91 {speed 255}was?{n}    evtflag{n}    Geld{n}    endstart{n}    disk2{n}    formatieren{n}    beenden
+f728-0294 379a6b175c945134 {speed 255}Geld?{n}    Standard{n}    nein{n}    ja
+f728-0297 8c7f1d5c8474ae95 {speed 255}9999999G erhalten
+f728-0298 b3a1fc7346c68cfa {speed 255}formatieren!
+f728-0299 633e5cd0c1a3458e {speed 255}tschüss
+f728-0300 357743e93b8d2c2c {speed 255}allpage7{n}Flag-Seite?{n}    1{n}    2{n}    3{n}    4{n}    5{n}    6{n}    7{n}    beenden
+f728-0301 167f16854db8a65a {speed 255}Flag an?{n}    minka{n}    enntotsu{n}    test{n}    kaigi2{n}    totsunyuu{n}    yuugata{n}    shinngataki{n}    shosennmae{n}    weiter{n}    beenden
+f728-0310 25feedfa4167004d {speed 255}Flag an?{n}    resshabotsu{n}    zennyasai{n}    botsukaiwa{n}    saijoi{n}    joe{n}    joukennka{n}    boukyuusai{n}    zurück{n}    weiter{n}    beenden
+f728-0318 1413037d02744b81 {speed 255}Flag an?{n}    kaigi1{n}    mezame1{n}    taimenn{n}    battle{n}    mezame2{n}    reo{n}    hai{n}    zurück{n}    weiter{n}    beenden
+f728-0326 08df439dcfab8d93 {speed 255}Flag an?{n}    bal{n}    suza{n}    choutatsuya{n}    iinnkai{n}    uwasabanashi{n}    daisennsei{n}    daishippai{n}    zurück{n}    weiter{n}    beenden
+f728-0334 15bfb1fd7737da0e {speed 255}Flag an?{n}    Bketsui{n}    tougijou{n}    ookega{n}    akakikemono{n}    king{n}    miss{n}    doore{n}    zurück{n}    weiter{n}    beenden
+f728-0342 b39ea26e4ac9177f {speed 255}Flag an?{n}    doorw{n}    ressha{n}    shuusenn2{n}    shuusenn3{n}    tennboutou{n}    kitoushi{n}    saishuusenn{n}    zurück{n}    weiter{n}    beenden
+f728-0350 01e6d5ba28929802 {speed 255}Flag an?{n}    shitennshi{n}    rennsatsu1{n}    rennsatsu2{n}    jikannjiku{n}    kaigennrei{n}    yumeshoumetsu{n}    keibihei{n}    zurück{n}    weiter{n}    beenden
+f728-0358 d55deec1e4abbe12 {speed 255}was?{n}    mezame{n}    iinnkai{n}    daisennsei{n}    nightmear{n}    houmonn{n}    akakikemono{n}    kennja{n}    king{n}    hehito{n}    beenden
+f728-0359 9d1c182f3a297037 {speed 255}wohin?{n}    kislevA{n}    kislevD{n}    pastevt{n}    subworld{n}    mapno0{n}    beenden
+f728-0360 e482869344cd86ca {speed 255}wohin?{n}    Standard{n}    minnka2{n}    minnka2toto{n}    heisha1fa{n}    heisha1fb{n}    heisha2f{n}    ber{n}    Waffen{n}    item{n}    minnka1{n}    Turm{n}    beenden
+f728-0361 f2dd0dfa2a92cc7d {speed 255}kannkyou?{n}    Standard{n}    yuugata
+f728-0362 8648d144bd2b9fae {speed 255}Event?{n}    Standard{n}    kaigi1
+f728-0363 36984636272c0db3 {speed 255}Standard
+f728-0366 063c78543c3516b4 {speed 255}Event?{n}    Standard{n}    kaigi1{n}    kaigi2
+f728-0375 1352c7aa286a08da {speed 255}Waffen
+f728-0378 49c89478eced343d {speed 255}Turm
+f728-0381 3e821316ff53a1fa {speed 255}wohin?{n}    Standard{n}    shukushaima{n}    shukushaitem{n}    shukushashinnshitsu{n}    shukushayokushitsu{n}    kyoukai1{n}    kyoukai2{n}    ber{n}    weiter{n}    beenden
+f728-0383 6c5de96d2b70728b {speed 255}wohin?{n}    doore{n}    doorw
+f728-0392 ab01f3eaf699fef4 {speed 255}Event?{n}    shouzounoma{n}    daiseidou{n}    nisannmachi{n}    kennkyuujo{n}    ronitaishou{n}    monolog{n}    gennsho{n}    mahanonn{n}    weiter{n}    beenden
+f728-0401 117a57a34e8f8368 {speed 255}Gruppe?{n}    ellie{n}    shitan{n}    barto{n}    rico{n}    billy{n}    eme{n}    chuchu{n}    maria{n}    shitan2{n}    eme2
+f728-0417 ec7f43efe956fdd0 {speed 255}Haus wählen?{n}    katou{n}    etou{n}    kazuomi{n}    toshiaki{n}    tane{n}    koumoto{n}    kigoshi{n}    uchimichi{n}    matsuhara{n}    mapnodoor
+f728-0428 0a85d75742341737 {speed 255}Event?{n}    rahann{n}    aisurumono{n}    hametsu{n}    setsugenn{n}    gorugodagisei{n}    gorugodakyouki{n}    ekusubrig{n}    zurück{n}    weiter{n}    beenden
+f728-0448 368b67e8741419d4 {speed 255}Event?{n}    shouzounoma2{n}    shouzounoma3{n}    ronitaishou2{n}    nisannmachi2{n}    daiseidou2{n}    kennkyuujo{n}    zurück{n}    beenden
+f728-0467 532d2e4dd6b55524 {speed 255}wohin?{n}    ricoroom{n}    ricoshinnshitsu{n}    minnka1{n}    gild1{n}    gild2{n}    battring1{n}    battring2{n}    zurück{n}    beenden
+f728-0475 647c5b9186ebea6d {speed 255}welcher Monolog?{n}    1{n}    2{n}    3{n}    beenden
+f728-0479 59e70943f974969a {speed 255}Event?{n}    memory{n}    nano{n}    yug4{n}    seibo{n}    anima{n}    nisann{n}    hito{n}    mahanonn{n}    weiter{n}    beenden
+f728-0480 5b2327caf2c746c4 {speed 255}Event-Start?{n}    Vorgeschichte{n}    Standard{n}    beenden
+f728-0487 e0d4221f831f179b {speed 255}Event-Geschichte?{n}    Vorgeschichte{n}    Standard{n}    beenden
+f728-0488 ad8823fa4be201a8 {speed 255}Event-Auswahl{n}    fuyuutairiku{n}    ellieketsui{n}    gorugodanochi{n}    melcover{n}    karbonight{n}    zoharu{n}    powermind{n}    worlddeth{n}    zurück{n}    beenden
+f728-0529 e2291262fe7411e5 {speed 255}Event-Test{n}    feidream{n}    mezameD{n}    taimenn{n}    sennrei{n}    mezameB{n}    iinnkai{n}    shitan{n}    shitanshippai{n}    weiter{n}    beenden
+f728-0543 21a4e968b89c41c4 {speed 255}abbrechen
+f728-0544 4486904036e39777 {speed 255}Event-Test{n}    battring{n}    shinngataki{n}    ookege{n}    jikennshinnsou{n}    kenja{n}    king{n}    shinngataki2{n}    zurück{n}    weiter{n}    beenden
+f728-0553 401baf04a6f7f58e {speed 255}Event?{n}    Turm{n}    minnka2
+f728-0557 aa11ce66aa637c25 {speed 255}Event-Test{n}    plese{n}    sennyuu{n}    rankerattack{n}    shukusei{n}    kislevbroken{n}    zurück{n}    Anfang{n}    beenden
+f728-0559 67bdbbe7fb7a6c32 {speed 255}Event?{n}    Start{n}    miokuri{n}    rakkago
+f728-0563 9d6d831572a9bf0b {speed 255}Event?{n}    saikai{n}    buu!buu!
+f729-0003 24e38cb13cd3499d {speed 255}Menü{n}    verlassen{n}    dajill{n}    wc{FFFF}{n}    schebat{FFFF}{n}    melkaber{n}    Geschichte der Menschheit{n}    houin
+f729-0004 bb85011812ecfb57     {speed 255}verlassen{n}    Überreste des Gears{n}    neuer Eintrag{n}    frei{n}    nach Shakhans Anpassung
+f729-0005 a963240913275b32     {speed 255}verlassen{n}    Fein verletzt{FFFF}{n}    frei{n}    houin , Kirche zerstört{n}    Geheimnis der Kirche{n}    Arbeit

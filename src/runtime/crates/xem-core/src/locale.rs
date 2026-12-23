@@ -23,7 +23,9 @@
 //! from, where the language translates that entry alone), sizes a field
 //! message's window for its translation, and draws the letters a language
 //! adds to the font (`locale/<code>/glyphs.txt`) from the game's own letters
-//! and accents drawn for this project. Every language stays installed whatever is active, so a
+//! and accents drawn for this project. Simplified Chinese is drawn in a font
+//! of its own, installed with the translations (`locale/zh-Hans/font.txt`,
+//! [`font`]). Every language stays installed whatever is active, so a
 //! window keeps revealing a translation begun before a change, and a state
 //! saved under any language restores in a session of the same translations
 //! (their digest is part of the state's identity, `Runtime::new`).
@@ -60,17 +62,20 @@ pub enum Language {
     French,
     Italian,
     Spanish,
+    German,
+    /// In a font of its own ([`font`]), which the game's has no letters for.
+    SimplifiedChinese,
     /// The Japanese release's own text, read from the player's Japanese
     /// discs (`crate::japanese`): installed only beside them.
     Japanese,
 }
 
 impl Language {
-    pub const ALL: [Language; 7] = [Language::English, Language::PerfectWorks, Language::BrazilianPortuguese, Language::French,
-        Language::Italian, Language::Spanish, Language::Japanese];
+    pub const ALL: [Language; 9] = [Language::English, Language::PerfectWorks, Language::BrazilianPortuguese, Language::French,
+        Language::Italian, Language::Spanish, Language::German, Language::SimplifiedChinese, Language::Japanese];
     /// The languages shipped as translations (`locale/<code>/`).
-    const SHIPPED: [Language; 5] =
-        [Language::PerfectWorks, Language::BrazilianPortuguese, Language::French, Language::Italian, Language::Spanish];
+    const SHIPPED: [Language; 7] = [Language::PerfectWorks, Language::BrazilianPortuguese, Language::French, Language::Italian,
+        Language::Spanish, Language::German, Language::SimplifiedChinese];
 
     /// Its BCP 47 tag, as commands and `locale/` name it.
     pub fn code(self) -> &'static str {
@@ -81,6 +86,8 @@ impl Language {
             Language::French => "fr",
             Language::Italian => "it",
             Language::Spanish => "es",
+            Language::German => "de",
+            Language::SimplifiedChinese => "zh-Hans",
             Language::Japanese => "ja",
         }
     }
@@ -98,6 +105,8 @@ impl Language {
             Language::French => "Français",
             Language::Italian => "Italiano",
             Language::Spanish => "Español",
+            Language::German => "Deutsch",
+            Language::SimplifiedChinese => "简体中文",
             Language::Japanese => "日本語",
         }
     }
@@ -111,17 +120,20 @@ impl Language {
             Language::French => &FR,
             Language::Italian => &IT,
             Language::Spanish => &ES,
+            Language::German => &DE,
+            Language::SimplifiedChinese => &ZH_HANS,
         }
     }
 
     fn glyphs(self) -> &'static str {
         match self {
-            Language::English | Language::Japanese => "",
+            Language::English | Language::SimplifiedChinese | Language::Japanese => "",
             Language::PerfectWorks => include_str!("../locale/en-x-pw/glyphs.txt"),
             Language::BrazilianPortuguese => include_str!("../locale/pt-BR/glyphs.txt"),
             Language::French => include_str!("../locale/fr/glyphs.txt"),
             Language::Italian => include_str!("../locale/it/glyphs.txt"),
             Language::Spanish => include_str!("../locale/es/glyphs.txt"),
+            Language::German => include_str!("../locale/de/glyphs.txt"),
         }
     }
 
@@ -149,6 +161,54 @@ static IT: [(&str, &str); 12] = sources!("it": "system.txt", "menus.txt", "battl
     "field-0.txt", "field-1.txt", "field-2.txt", "field-3.txt", "field-4.txt", "field-5.txt", "field-6.txt", "field-7.txt");
 static ES: [(&str, &str); 12] = sources!("es": "system.txt", "menus.txt", "battle.txt", "world.txt",
     "field-0.txt", "field-1.txt", "field-2.txt", "field-3.txt", "field-4.txt", "field-5.txt", "field-6.txt", "field-7.txt");
+static DE: [(&str, &str); 12] = sources!("de": "system.txt", "menus.txt", "battle.txt", "world.txt",
+    "field-0.txt", "field-1.txt", "field-2.txt", "field-3.txt", "field-4.txt", "field-5.txt", "field-6.txt", "field-7.txt");
+static ZH_HANS: [(&str, &str); 12] = sources!("zh-Hans": "system.txt", "menus.txt", "battle.txt", "world.txt",
+    "field-0.txt", "field-1.txt", "field-2.txt", "field-3.txt", "field-4.txt", "field-5.txt", "field-6.txt", "field-7.txt");
+
+/// Simplified Chinese's font, as `tools/hanzi_font.py` writes it: a line a
+/// character, then its 11 rows of 12 columns, three hex digits a row.
+const FONT: &str = include_str!("../locale/zh-Hans/font.txt");
+/// Its characters' codes (src/port/locale.c xem_font_glyph): two-byte glyphs
+/// of the pages 0xE0-0xEF, 238 a page, each second byte past the controls'
+/// and short of the game's own two-byte glyphs' first bytes (0xFE on).
+/// The first page is the font's two-byte threshold while the language is
+/// active ([`activate`]).
+pub(crate) const FONT_PAGES: std::ops::RangeInclusive<u8> = 0xE0..=0xEF;
+const FONT_SECOND: u8 = 0x10;
+const FONT_PAGE_GLYPHS: usize = 238;
+/// A glyph's bytes: 11 halfwords, a row's first eight columns its low
+/// byte's bits 7-0, the next four its high byte's bits 7-4.
+const FONT_GLYPH_BYTES: usize = 22;
+
+/// A character of [`FONT`] from its line, with its rows.
+fn font_glyph(line: &str) -> Option<(char, [u16; 11])> {
+    let mut chars = line.chars();
+    let character = chars.next()?;
+    let digits = chars.as_str().strip_prefix(' ').filter(|digits| digits.len() == 33)?;
+    let mut rows = [0; 11];
+    for (row, value) in rows.iter_mut().enumerate() {
+        let bits = u16::from_str_radix(digits.get(3 * row..3 * row + 3)?, 16).ok()?;
+        *value = bits >> 4 | bits << 12;
+    }
+    Some((character, rows))
+}
+
+/// The font's characters in its order, each with its rows.
+fn font() -> Result<Vec<(char, [u16; 11])>, String> {
+    let glyphs = FONT.lines().enumerate().filter(|(_, line)| !line.is_empty() && !line.starts_with('#'))
+        .map(|(number, line)| font_glyph(line).ok_or_else(|| format!("font.txt:{}: not `<character> <33 hex digits>`", number + 1)))
+        .collect::<Result<Vec<_>, _>>()?;
+    if glyphs.len() > FONT_PAGES.count() * FONT_PAGE_GLYPHS {
+        return Err(format!("font.txt has {} characters, at most {}", glyphs.len(), FONT_PAGES.count() * FONT_PAGE_GLYPHS));
+    }
+    Ok(glyphs)
+}
+
+/// The code of the font's character `index`.
+fn font_code(index: usize) -> u16 {
+    u16::from_be_bytes([FONT_PAGES.start() + (index / FONT_PAGE_GLYPHS) as u8, FONT_SECOND + (index % FONT_PAGE_GLYPHS) as u8])
+}
 
 // The font's one-byte glyphs (directory (0, 1) file 6, read by
 // text_install_font): the narrow ones 0x10-0x60 are ASCII, the wide ones
@@ -207,15 +267,31 @@ static ONE_BYTE: LazyLock<BTreeMap<char, u8>> = LazyLock::new(|| {
     map
 });
 
+/// The font's one-byte glyph for a character; most of the text is ASCII.
+fn one_byte(c: char) -> Option<u8> {
+    static ASCII: LazyLock<[Option<u8>; 128]> = LazyLock::new(|| std::array::from_fn(|i| ONE_BYTE.get(&char::from(i as u8)).copied()));
+    match ASCII.get(c as usize) {
+        Some(code) => *code,
+        None => ONE_BYTE.get(&c).copied(),
+    }
+}
+
 /// The letters the languages add to the font: each character's code, and
 /// the codes the game draws 3 columns wide.
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
 pub struct Added {
     pub codes: BTreeMap<char, u16>,
     pub wide: BTreeSet<u16>,
+    /// Simplified Chinese's characters' codes ([`font`]), by character from
+    /// 0 (0: none); empty for text in another language.
+    font: Vec<u16>,
 }
 
 impl Added {
+    fn code(&self, c: char) -> Option<u16> {
+        self.font.get(c as usize).copied().filter(|code| *code != 0).or_else(|| self.codes.get(&c).copied())
+    }
+
     /// text_get_glyph_width: a glyph's columns.
     pub(crate) fn columns(&self, code: u16) -> u32 {
         if code < 0x100 {
@@ -291,8 +367,8 @@ pub fn parse_glyphs(source: &str) -> Result<Vec<Glyph>, String> {
         let base = fields.get(1).and_then(|b| {
             let mut chars = b.chars();
             match (chars.next(), chars.next()) {
-                _ if *b == "blank" => ONE_BYTE.get(&' ').copied(),
-                (Some(c), None) => ONE_BYTE.get(&c).copied(),
+                _ if *b == "blank" => one_byte(' '),
+                (Some(c), None) => one_byte(c),
                 _ => None,
             }
         });
@@ -325,7 +401,8 @@ pub struct Encoded {
 
 /// Encode markup; `added` gives the languages' added letters their codes.
 pub fn encode(markup: &str, added: &Added) -> Result<Encoded, String> {
-    let mut bytes = Vec::new();
+    // No character or control encodes to more bytes than its markup has.
+    let mut bytes = Vec::with_capacity(markup.len() + 1);
     let (mut line, mut columns, mut lines, mut rows) = (0u32, 0u32, 1u32, 0u32);
     let glyph = |code: u16, bytes: &mut Vec<u8>, line: &mut u32| {
         if code < 0x100 {
@@ -335,33 +412,31 @@ pub fn encode(markup: &str, added: &Added) -> Result<Encoded, String> {
         }
         *line += added.columns(code);
     };
-    let mut chars = markup.chars();
-    while let Some(c) = chars.next() {
+    let mut rest = markup;
+    while let Some(c) = rest.chars().next() {
+        rest = &rest[c.len_utf8()..];
         if c == '}' {
             return Err("a } without its {".into());
         }
         if c != '{' {
-            let code = match (ONE_BYTE.get(&c), added.codes.get(&c)) {
-                (Some(code), _) => u16::from(*code),
-                (None, Some(code)) => *code,
-                (None, None) => return Err(format!("no glyph for {c:?}")),
-            };
+            let code = one_byte(c).map(u16::from).or_else(|| added.code(c)).ok_or_else(|| format!("no glyph for {c:?}"))?;
             glyph(code, &mut bytes, &mut line);
             continue;
         }
-        let tag: String = chars.by_ref().take_while(|c| *c != '}').collect();
-        let parts: Vec<&str> = tag.split_whitespace().collect();
-        let name = *parts.first().ok_or("empty braces")?;
-        if parts.len() == 1 && matches!(name.len(), 2 | 4) && name.chars().all(|c| c.is_ascii_hexdigit() && !c.is_ascii_lowercase()) {
+        let (tag, after) = rest.split_once('}').unwrap_or((rest, ""));
+        rest = after;
+        let mut given = tag.split_whitespace();
+        let name = given.next().ok_or("empty braces")?;
+        if given.clone().next().is_none() && matches!(name.len(), 2 | 4) && name.chars().all(|c| c.is_ascii_hexdigit() && !c.is_ascii_lowercase()) {
             glyph(u16::from_str_radix(name, 16).expect("hex"), &mut bytes, &mut line);
             continue;
         }
         let (_, code, operands) = CONTROLS.iter().find(|(control, _, _)| *control == name).ok_or_else(|| format!("unknown control {{{tag}}}"))?;
-        if parts.len() != 1 + operands {
+        if given.clone().count() != *operands {
             return Err(format!("{{{tag}}} takes {operands} operand(s)"));
         }
         bytes.extend_from_slice(code);
-        for operand in &parts[1..] {
+        for operand in given {
             bytes.push(operand.parse::<u8>().map_err(|_| format!("{{{tag}}}: {operand:?} is not 0-255"))?);
         }
         line += insert_columns(name);
@@ -474,32 +549,55 @@ pub fn added_codes(glyphs: &[Glyph]) -> Added {
     Added {
         codes: glyphs.iter().enumerate().map(|(i, g)| (g.character, code(i))).collect(),
         wide: glyphs.iter().enumerate().filter(|(_, g)| g.wide).map(|(i, _)| code(i)).collect(),
+        font: Vec::new(),
     }
+}
+
+/// [`added_codes`] with the font's characters, which only a language written
+/// in it uses.
+fn font_codes(glyphs: &[Glyph], font: &[(char, [u16; 11])]) -> Added {
+    let mut codes = vec![0; font.iter().map(|(c, _)| *c as usize + 1).max().unwrap_or(0)];
+    for (index, (c, _)) in font.iter().enumerate() {
+        codes[*c as usize] = font_code(index);
+    }
+    Added { font: codes, ..added_codes(glyphs) }
+}
+
+/// The codes `language`'s markup is encoded with.
+pub(crate) fn language_codes(language: Language, glyphs: &[Glyph]) -> Result<Added, String> {
+    Ok(if language == Language::SimplifiedChinese { font_codes(glyphs, &font()?) } else { added_codes(glyphs) })
 }
 
 /// Build the image the port reads (src/port/locale.c): a header (magic, the
 /// active language, the number of languages, the glyphs' address and
-/// count), each language's texts' and single entries' addresses and counts,
-/// the glyphs' recipes, each language's text records ascending by hash and
-/// its entry records ascending by name, then the texts.
+/// count, the font's address and its characters' count), each language's
+/// texts' and single entries' addresses and counts, the glyphs' recipes, the
+/// font's rows, each language's text records ascending by hash and its entry
+/// records ascending by name, then the texts.
 pub fn build() -> Result<Image, String> {
     let glyphs = glyphs()?;
-    let added = added_codes(&glyphs);
-    let languages: Vec<(Language, Translations)> = Language::SHIPPED
-        .iter()
-        .map(|language| parse(language.sources(), &added).map(|t| (*language, t)).map_err(|e| format!("{}: {e}", language.code())))
-        .collect::<Result<_, _>>()?;
+    let font = font()?;
+    let (added, with_font) = (added_codes(&glyphs), font_codes(&glyphs, &font));
+    let sources = || Language::SHIPPED.iter().flat_map(|language| language.sources()).map(|(_, source)| *source);
 
     let address = |offset: usize| BASE + offset as u32;
-    let glyphs_at = HEADER_BYTES + LANGUAGE_BYTES * languages.len();
-    let mut records = glyphs_at + GLYPH_BYTES * glyphs.len();
-    let mut text = records + TEXT_BYTES * languages.iter().map(|(_, t)| t.texts.len() + t.entries.len()).sum::<usize>();
-    let mut bytes = vec![0u8; text];
+    let glyphs_at = HEADER_BYTES + LANGUAGE_BYTES * Language::SHIPPED.len();
+    let font_at = glyphs_at + GLYPH_BYTES * glyphs.len();
+    let mut records = (font_at + FONT_GLYPH_BYTES * font.len()).next_multiple_of(4);
+    // A record a line, and no text longer than its line.
+    let mut text = records + TEXT_BYTES * sources().flat_map(str::lines).filter(|line| !line.trim().is_empty()).count();
+    let mut bytes = Vec::with_capacity(text + sources().map(str::len).sum::<usize>());
+    bytes.resize(text, 0u8);
     let put = |bytes: &mut Vec<u8>, at: usize, value: u32| bytes[at..at + 4].copy_from_slice(&value.to_le_bytes());
     put(&mut bytes, 0, MAGIC);
-    put(&mut bytes, 8, languages.len() as u32);
+    put(&mut bytes, 8, Language::SHIPPED.len() as u32);
     put(&mut bytes, 12, address(glyphs_at));
     put(&mut bytes, 16, glyphs.len() as u32);
+    put(&mut bytes, 24, address(font_at));
+    put(&mut bytes, 28, font.len() as u32);
+    for (at, row) in font.iter().flat_map(|(_, rows)| rows).enumerate() {
+        bytes[font_at + 2 * at..font_at + 2 * at + 2].copy_from_slice(&row.to_le_bytes());
+    }
     for (i, glyph) in glyphs.iter().enumerate() {
         let at = glyphs_at + GLYPH_BYTES * i;
         bytes[at] = glyph.base;
@@ -510,7 +608,12 @@ pub fn build() -> Result<Image, String> {
             bytes[at + 6 + 2 * row..at + 8 + 2 * row].copy_from_slice(&value.to_le_bytes());
         }
     }
-    for (n, (_, translations)) in languages.iter().enumerate() {
+    // A language at a time, so that one language's texts alone are held apart.
+    let mut languages = Vec::new();
+    for (n, language) in Language::SHIPPED.into_iter().enumerate() {
+        let added = if language == Language::SimplifiedChinese { &with_font } else { &added };
+        let translations = parse(language.sources(), added).map_err(|e| format!("{}: {e}", language.code()))?;
+        languages.push((language, translations.texts.len(), translations.entries.len()));
         for (field, named) in [(0, &translations.texts), (8, &translations.entries)] {
             put(&mut bytes, HEADER_BYTES + LANGUAGE_BYTES * n + field, address(records));
             put(&mut bytes, HEADER_BYTES + LANGUAGE_BYTES * n + field + 4, named.len() as u32);
@@ -526,20 +629,22 @@ pub fn build() -> Result<Image, String> {
             }
         }
     }
+    bytes.shrink_to_fit();
     let digest = crate::snapshot::digest(&bytes).iter().map(|b| format!("{b:02x}")).collect();
-    let languages = languages.iter().map(|(language, t)| (*language, t.texts.len(), t.entries.len())).collect();
     Ok(Image { bytes, digest, languages })
 }
 
-/// The image every runtime installs, built once.
-pub static IMAGE: LazyLock<Result<Image, String>> = LazyLock::new(build);
-
-/// Place every language's translations at [`BASE`], none active; the digest
-/// names them in states' identities. A memory too small for them (a test's
-/// module) gets none, and the game keeps its original text.
-pub fn install(memory: &mut dyn GameMemory) -> Result<Option<String>, String> {
-    let image = IMAGE.as_ref().map_err(Clone::clone)?;
-    install_image(memory, image)
+/// Place every language's translations at [`BASE`], none active, and return
+/// the image placed, whose digest names them in states' identities. A memory
+/// too small for them (a test's module) gets none, and the game keeps its
+/// original text. Only the game's memory keeps the image: a host makes one
+/// runtime, and another builds its own.
+pub fn install(memory: &mut dyn GameMemory) -> Result<Option<Image>, String> {
+    if memory.read_u32(BASE).is_err() {
+        return Ok(None);
+    }
+    let image = build()?;
+    Ok(memory.write(BASE, &image.bytes).is_ok().then_some(image))
 }
 
 /// The state identity's name for the installed Japanese text: a state
@@ -547,16 +652,15 @@ pub fn install(memory: &mut dyn GameMemory) -> Result<Option<String>, String> {
 pub const JAPANESE_PACKAGE: &str = "japanese ";
 
 /// The Japanese text and font (`crate::japanese::read`) after the shipped
-/// languages' image ([`install`]), which stays as it is: at its end a
-/// record of the Japanese font's address and length, then the language's
+/// languages' image ([`install`]) of `length` bytes, which stays as it is:
+/// at its end a record of the Japanese font's address and length, then the language's
 /// records as a shipped language's (its texts ascending by hash, its single
 /// entries ascending by name), the font and the texts; the header's word at
 /// +20 gives the record's address, and the language's number is the shipped
 /// languages' count + 1 ([`Language::Japanese`]). Its digest names it in
 /// states' identities ([`JAPANESE_PACKAGE`]).
-pub fn install_japanese(memory: &mut dyn GameMemory, japanese: &crate::japanese::Japanese) -> Result<Option<String>, String> {
-    let image = IMAGE.as_ref().map_err(Clone::clone)?;
-    let start = image.bytes.len().next_multiple_of(16);
+pub fn install_japanese(memory: &mut dyn GameMemory, length: usize, japanese: &crate::japanese::Japanese) -> Result<String, OutOfBounds> {
+    let start = length.next_multiple_of(16);
     let address = |offset: usize| BASE + (start + offset) as u32;
     let named = [&japanese.translations.texts, &japanese.translations.entries];
     let mut records = JAPANESE_BYTES;
@@ -581,11 +685,10 @@ pub fn install_japanese(memory: &mut dyn GameMemory, japanese: &crate::japanese:
             text += encoded.bytes.len();
         }
     }
-    let Some(_) = install_image(memory, image)? else { return Ok(None) };
-    memory.write(BASE + start as u32, &bytes).map_err(|e| e.to_string())?;
-    memory.write_u32(JAPANESE_RECORD, address(0)).map_err(|e| e.to_string())?;
+    memory.write(BASE + start as u32, &bytes)?;
+    memory.write_u32(JAPANESE_RECORD, address(0))?;
     let digest: String = crate::snapshot::digest(&bytes).iter().map(|b| format!("{b:02x}")).collect();
-    Ok(Some(format!("{JAPANESE_PACKAGE}{digest}")))
+    Ok(format!("{JAPANESE_PACKAGE}{digest}"))
 }
 
 /// The Japanese text's record: the font's address and length, then a
@@ -594,20 +697,14 @@ const JAPANESE_BYTES: usize = 24;
 /// The header's word giving the Japanese text's record (0 without one).
 pub(crate) const JAPANESE_RECORD: u32 = BASE + 20;
 
-fn install_image(memory: &mut dyn GameMemory, image: &Image) -> Result<Option<String>, String> {
-    match memory.write(BASE, &image.bytes) {
-        Ok(()) => Ok(Some(image.digest.clone())),
-        Err(OutOfBounds { .. }) => Ok(None),
-    }
-}
-
 /// Make `language` the one the port uses from the next text a window takes.
 ///
 /// While Japanese is active the font's two-byte threshold
 /// (`text_font_two_byte_threshold`) is the port's first lead byte for the
-/// Japanese glyphs (`crate::japanese::THRESHOLD`), else the installed
-/// font's own: set here, between frames, once the game has installed its
-/// font (`text_font`).
+/// Japanese glyphs (`crate::japanese::THRESHOLD`), while Simplified Chinese
+/// is its font's first page ([`FONT_PAGES`]), else the installed font's own:
+/// set here, between frames, once the game has installed its font
+/// (`text_font`).
 pub fn activate(memory: &mut dyn GameMemory, language: Language) -> Result<(), OutOfBounds> {
     memory.write_u32(BASE + 4, language.number())?;
     let font = memory.read_u32(TEXT_FONT)?;
@@ -615,7 +712,13 @@ pub fn activate(memory: &mut dyn GameMemory, language: Language) -> Result<(), O
         return Ok(());
     }
     let japanese = language == Language::Japanese && memory.read_u32(JAPANESE_RECORD)? != 0;
-    let threshold = if japanese { u32::from(crate::japanese::THRESHOLD) } else { memory.read_u32(font + 4)? & 0xFFFF };
+    let threshold = if japanese {
+        u32::from(crate::japanese::THRESHOLD)
+    } else if language == Language::SimplifiedChinese {
+        u32::from(*FONT_PAGES.start())
+    } else {
+        memory.read_u32(font + 4)? & 0xFFFF
+    };
     if memory.read_u32(TEXT_FONT_TWO_BYTE_THRESHOLD)? != threshold {
         memory.write_u32(TEXT_FONT_TWO_BYTE_THRESHOLD, threshold)?;
     }
@@ -633,6 +736,18 @@ pub fn japanese_installed(memory: &mut dyn GameMemory) -> bool {
 pub(crate) const TEXT_FONT: u32 = 0x8005_936C;
 const TEXT_FONT_TWO_BYTE_THRESHOLD: u32 = 0x8005_934C;
 
+/// The rows of the shipped font's glyph (`first`, `second`), as the installed
+/// image holds them (src/port/locale.c xem_font_glyph).
+pub(crate) fn font_rows(memory: &dyn GameMemory, first: u8, second: u8) -> Option<[u16; 11]> {
+    let index = usize::from(first.checked_sub(*FONT_PAGES.start())?) * FONT_PAGE_GLYPHS + usize::from(second.checked_sub(FONT_SECOND)?);
+    if !FONT_PAGES.contains(&first) || usize::from(second - FONT_SECOND) >= FONT_PAGE_GLYPHS || index >= memory.read_u32(BASE + 28).ok()? as usize {
+        return None;
+    }
+    let mut raw = [0; FONT_GLYPH_BYTES];
+    memory.read(memory.read_u32(BASE + 24).ok()? + (index * FONT_GLYPH_BYTES) as u32, &mut raw).ok()?;
+    Some(std::array::from_fn(|i| u16::from_le_bytes([raw[2 * i], raw[2 * i + 1]])))
+}
+
 /// The state identity's name for the installed translations.
 pub fn package(digest: &str) -> String {
     format!("translations {digest}")
@@ -641,6 +756,8 @@ pub fn package(digest: &str) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    static IMAGE: LazyLock<Result<Image, String>> = LazyLock::new(build);
 
     fn added() -> Added {
         added_codes(&glyphs().unwrap())
@@ -682,8 +799,8 @@ mod tests {
     fn the_added_letters_are_drawn_from_the_fonts_letters_and_the_accents() {
         let glyphs = glyphs().unwrap();
         // Perfect Works' 6 marks, Brazilian Portuguese's 24 letters, the 14 French adds (è ë î ï ù û ü and
-        // capitals), the 4 Italian adds (ì ò Ì Ò), then the 4 Spanish adds (ñ Ñ ¡ ¿).
-        assert_eq!(glyphs.len(), 52);
+        // capitals), the 4 Italian adds (ì ò Ì Ò), the 4 Spanish adds (ñ Ñ ¡ ¿), then the 4 German adds (ä ß Ä Ö).
+        assert_eq!(glyphs.len(), 56);
         let codes = added_codes(&glyphs).codes;
         let a_acute = &glyphs[6];
         assert_eq!((a_acute.character, a_acute.base, a_acute.drop, a_acute.clear, a_acute.wide), ('á', 0x3D, 0, 0, false));
@@ -714,6 +831,12 @@ mod tests {
         assert_eq!((n_tilde.base, n_tilde.drop, &n_tilde.accent[..2], n_tilde.turn), (0x2D, 1 << 3 | 1 << 7, &[0x68, 0x90][..], false));
         let opening = glyphs.iter().filter(|g| g.turn).map(|g| (g.character, g.base, g.accent, g.wide)).collect::<Vec<_>>();
         assert_eq!(opening, [('¡', 0x57, [0; 11], false), ('¿', 0x60, [0; 11], false)]);
+        // German's: ö keeps Perfect Works' code, ü and Ü French's; ß is drawn
+        // whole, on the font's space, a capital's nine rows tall.
+        assert_eq!((codes[&'ö'], codes[&'ü'], codes[&'ä'], codes[&'ß'], codes[&'Ä'], codes[&'Ö'], codes[&'Ü']),
+            (FIRST_GLYPH, FIRST_GLYPH + 36, FIRST_GLYPH + 52, FIRST_GLYPH + 53, FIRST_GLYPH + 54, FIRST_GLYPH + 55, FIRST_GLYPH + 43));
+        let eszett = glyphs.iter().find(|g| g.character == 'ß').unwrap();
+        assert_eq!((eszett.base, eszett.accent[0], eszett.accent[1], eszett.accent[9], eszett.accent[10], eszett.wide), (0x10, 0, 0x70, 0xB0, 0, false));
         // Perfect Works' marks: the semicolon is the colon with a tail, the
         // dash the hyphen's row drawn on across a wide glyph, and the blank
         // and El are drawn on the font's space.
@@ -757,12 +880,18 @@ mod tests {
         assert_eq!(place_key(&text, 3, 0x1234, 9), fnv1a64(&named));
         let image = IMAGE.as_ref().unwrap();
         let word = |at: usize| u32::from_le_bytes(image.bytes[at..at + 4].try_into().unwrap());
-        assert_eq!((word(0), word(4), word(8), word(16)), (MAGIC, 0, 5, glyphs.len() as u32));
-        assert_eq!(word(12), BASE + (HEADER_BYTES + 5 * LANGUAGE_BYTES) as u32);
+        assert_eq!((word(0), word(4), word(8), word(16)), (MAGIC, 0, 7, glyphs.len() as u32));
+        assert_eq!(word(12), BASE + (HEADER_BYTES + 7 * LANGUAGE_BYTES) as u32);
         let flags = |mask: u8| (0..glyphs.len()).filter(|i| image.bytes[(word(12) - BASE) as usize + GLYPH_BYTES * i + 1] & mask != 0).collect::<Vec<_>>();
         assert_eq!(flags(1), [3, 4, 5], "the glyphs drawn wide");
         assert_eq!(flags(2), [50, 51], "the glyphs turned");
-        let mut next = (word(12) - BASE) as usize + GLYPH_BYTES * glyphs.len();
+        // The font follows the glyphs, a character's rows as font.txt draws them.
+        let font = font().unwrap();
+        let font_at = (word(12) - BASE) as usize + GLYPH_BYTES * glyphs.len();
+        assert_eq!((word(24), word(28)), (BASE + font_at as u32, font.len() as u32));
+        let last = font_at + FONT_GLYPH_BYTES * (font.len() - 1);
+        assert_eq!(image.bytes[last..last + 2], font.last().unwrap().1[0].to_le_bytes());
+        let mut next = (font_at + FONT_GLYPH_BYTES * font.len()).next_multiple_of(4);
         for (n, (_, texts, entries)) in image.languages.iter().enumerate() {
             for (field, expected) in [(0, texts), (8, entries)] {
                 let (records, count) = (word(HEADER_BYTES + LANGUAGE_BYTES * n + field) - BASE, word(HEADER_BYTES + LANGUAGE_BYTES * n + field + 4));
@@ -786,17 +915,69 @@ mod tests {
         // A line that did not would leave every translation uninstalled.
         let image = IMAGE.as_ref().expect("the shipped translations build");
         let lines = |files: &[(&str, &str)]| files.iter().map(|(_, source)| source.lines().filter(|l| !l.trim().is_empty()).count()).sum::<usize>();
-        let (perfect_works, portuguese, french, italian, spanish) = (lines(&EN_X_PW), lines(&PT_BR), lines(&FR), lines(&IT), lines(&ES));
+        let (perfect_works, portuguese, french, italian, spanish, german, chinese) =
+            (lines(&EN_X_PW), lines(&PT_BR), lines(&FR), lines(&IT), lines(&ES), lines(&DE), lines(&ZH_HANS));
         assert_eq!(image.languages.iter().map(|(language, texts, entries)| (*language, texts + entries)).collect::<Vec<_>>(),
             [(Language::PerfectWorks, perfect_works), (Language::BrazilianPortuguese, portuguese), (Language::French, french),
-             (Language::Italian, italian), (Language::Spanish, spanish)]);
+             (Language::Italian, italian), (Language::Spanish, spanish), (Language::German, german),
+             (Language::SimplifiedChinese, chinese)]);
         assert!(portuguese > 16_000, "Brazilian Portuguese ships its translations ({portuguese})");
         assert!(french > 16_000, "French ships its translations ({french})");
         assert!(italian > 15_900, "Italian ships its translations ({italian})");
         assert!(spanish > 15_900, "Spanish ships its translations ({spanish})");
+        assert!(german > 15_900, "German ships its translations ({german})");
+        assert!(chinese > 16_000, "Simplified Chinese ships its translations ({chinese})");
         // Perfect Works reads anew the texts it changes, some of them in one entry alone.
         assert!(perfect_works > 10_000, "Perfect Works ships its translations ({perfect_works})");
-        assert!(image.languages[0].2 > 100 && image.languages[1..].iter().all(|l| l.2 == 0), "only Perfect Works translates single entries");
+        assert!(image.languages[0].2 > 100, "Perfect Works translates single entries");
+        // Simplified Chinese writes the names only the game data holds in its own font.
+        let single = |language| image.languages.iter().find(|l| l.0 == language).unwrap().2;
+        assert_eq!(single(Language::SimplifiedChinese), 17, "the party's and the Gears' names");
+        assert!(image.languages[1..].iter().all(|l| l.2 == 0 || l.0 == Language::SimplifiedChinese), "no other translates single entries");
+    }
+
+    #[test]
+    fn simplified_chinese_is_written_in_its_own_font_whose_first_page_is_the_threshold_while_it_is_active() {
+        let font = font().unwrap();
+        let glyphs = glyphs().unwrap();
+        let codes = language_codes(Language::SimplifiedChinese, &glyphs).unwrap();
+        // Characters in the font's order, two bytes each, 3 columns wide; the
+        // game's own letters and marks as ever, an added letter still known.
+        let (first, second) = (font[0].0, font[1].0);
+        let encoded = encode(&format!("{first}{second}{{n}}LV8。"), &codes).unwrap();
+        assert_eq!(encoded.bytes[..5], [0xE0, 0x10, 0xE0, 0x11, 0x01]);
+        assert_eq!(encoded.bytes[5..], encode("LV8。", &added()).unwrap().bytes);
+        assert_eq!((encoded.columns, encoded.rows), (9, 2));
+        assert_eq!([font_code(0), font_code(237), font_code(238), font_code(3807)], [0xE010, 0xE0FD, 0xE110, 0xEFFD]);
+        assert_eq!(font.iter().map(|(c, _)| *c).collect::<BTreeSet<_>>().len(), font.len(), "each character once");
+        assert!(encode(&first.to_string(), &added()).is_err(), "no other language has them");
+        assert!(language_codes(Language::French, &glyphs).unwrap().font.is_empty());
+
+        struct Ram(BTreeMap<u32, u8>);
+        impl GameMemory for Ram {
+            fn read(&self, address: u32, out: &mut [u8]) -> Result<(), OutOfBounds> {
+                for (at, byte) in (address..).zip(out) {
+                    *byte = self.0.get(&at).copied().unwrap_or(0);
+                }
+                Ok(())
+            }
+            fn write(&mut self, address: u32, data: &[u8]) -> Result<(), OutOfBounds> {
+                self.0.extend((address..).zip(data.iter().copied()));
+                Ok(())
+            }
+        }
+        let mut memory = Ram(BTreeMap::new());
+        memory.write_u32(TEXT_FONT, 0x8010_0000).unwrap();
+        memory.write_u32(0x8010_0004, 0xFE).unwrap();
+        memory.write(BASE, &IMAGE.as_ref().unwrap().bytes[..HEADER_BYTES]).unwrap();
+        let at = (memory.read_u32(BASE + 24).unwrap() - BASE) as usize;
+        memory.write(BASE + at as u32, &IMAGE.as_ref().unwrap().bytes[at..at + 2 * FONT_GLYPH_BYTES]).unwrap();
+        for (language, threshold) in [(Language::SimplifiedChinese, 0xE0), (Language::French, 0xFE), (Language::Japanese, 0xFE)] {
+            activate(&mut memory, language).unwrap();
+            assert_eq!(memory.read_u32(TEXT_FONT_TWO_BYTE_THRESHOLD).unwrap(), threshold, "{}", language.code());
+        }
+        assert_eq!(font_rows(&memory, 0xE0, 0x11), Some(font[1].1));
+        assert_eq!([font_rows(&memory, 0xE0, 0x0F), font_rows(&memory, 0xF0, 0x10), font_rows(&memory, 0xEF, 0xFD)], [None; 3]);
     }
 
     #[test]
@@ -812,6 +993,10 @@ mod tests {
         assert_eq!((Language::Italian.name(), Language::Italian.number()), ("Italiano", 4));
         assert_eq!(Language::from_code("es"), Some(Language::Spanish));
         assert_eq!((Language::Spanish.name(), Language::Spanish.number()), ("Español", 5));
+        assert_eq!(Language::from_code("de"), Some(Language::German));
+        assert_eq!((Language::German.name(), Language::German.number()), ("Deutsch", 6));
+        assert_eq!(Language::from_code("zh-Hans"), Some(Language::SimplifiedChinese));
+        assert_eq!((Language::SimplifiedChinese.name(), Language::SimplifiedChinese.number()), ("简体中文", 7));
         // Perfect Works' English stands beside the original's.
         assert_eq!(Language::from_code("en-x-pw"), Some(Language::PerfectWorks));
         assert_eq!((Language::PerfectWorks.name(), Language::PerfectWorks.number()), ("English (Perfect Works)", 1));

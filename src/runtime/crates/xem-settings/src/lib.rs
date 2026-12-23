@@ -1102,6 +1102,12 @@ mod tests {
         let ack = service.command(&serde_json::json!({"cmd": "settings_apply", "change": {"Language": "Spanish"}})).unwrap();
         assert_eq!(ack["settings"]["language"], "Spanish");
         assert_eq!(SettingsService::open(store.clone()).unwrap().settings().language, Language::Spanish, "reopened");
+        let ack = service.command(&serde_json::json!({"cmd": "settings_apply", "change": {"Language": "German"}})).unwrap();
+        assert_eq!(ack["settings"]["language"], "German");
+        assert_eq!(SettingsService::open(store.clone()).unwrap().settings().language, Language::German, "reopened");
+        let ack = service.command(&serde_json::json!({"cmd": "settings_apply", "change": {"Language": "SimplifiedChinese"}})).unwrap();
+        assert_eq!(ack["settings"]["language"], "SimplifiedChinese");
+        assert_eq!(SettingsService::open(store.clone()).unwrap().settings().language, Language::SimplifiedChinese, "reopened");
         let ack = service.command(&serde_json::json!({"cmd": "settings_apply", "change": {"Language": "PerfectWorks"}})).unwrap();
         assert_eq!(ack["settings"]["language"], "PerfectWorks");
         assert_eq!(SettingsService::open(store.clone()).unwrap().settings().language, Language::PerfectWorks, "reopened");

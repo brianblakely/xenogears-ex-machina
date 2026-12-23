@@ -467,6 +467,9 @@ enum Fiber {
 /// The game module with its services.
 pub struct Runtime<M: GameModule> {
     pub identity: crate::snapshot::StateIdentity,
+    /// The installed translations' length (`locale::install`), which the
+    /// Japanese text follows; none in a memory too small for them.
+    translations: Option<usize>,
     module: M,
     services: *mut Services,
     entry: (u32, u32),
@@ -503,14 +506,19 @@ impl<M: GameModule> Runtime<M> {
         let mut identity = crate::snapshot::StateIdentity { module: module.content_id(), ..Default::default() };
         // Every language's translations, none active: a state names them,
         // as a translated text a window shows lies among them.
+        let mut translations = None;
         match crate::locale::install(module.memory()) {
-            Ok(Some(digest)) => identity.packages.push(crate::locale::package(&digest)),
+            Ok(Some(image)) => {
+                identity.packages.push(crate::locale::package(&image.digest));
+                translations = Some(image.bytes.len());
+            }
             Ok(None) => {}
             // SAFETY: the box lives until Drop and no export runs yet.
             Err(error) => unsafe { (*services).locale_notice = Some(format!("translations not installed: {error}")) },
         }
         Runtime {
             identity,
+            translations,
             module,
             services,
             entry: (RESTART_BOOT, 0),
@@ -534,9 +542,11 @@ impl<M: GameModule> Runtime<M> {
     /// do before the game boots. The translations' digest in the state's
     /// identity gains the Japanese text's (`locale::JAPANESE_PACKAGE`).
     pub fn install_japanese(&mut self, japanese: &crate::japanese::Japanese, discs: Vec<(u8, Box<dyn xem_disc::SectorSource>)>) -> Result<(), String> {
-        let package = crate::locale::install_japanese(self.module.memory(), japanese)?;
-        self.identity.packages.retain(|package| !package.starts_with(crate::locale::JAPANESE_PACKAGE));
-        self.identity.packages.extend(package);
+        if let Some(length) = self.translations {
+            let package = crate::locale::install_japanese(self.module.memory(), length, japanese).map_err(|e| e.to_string())?;
+            self.identity.packages.retain(|package| !package.starts_with(crate::locale::JAPANESE_PACKAGE));
+            self.identity.packages.push(package);
+        }
         self.services().cd.set_japanese(crate::devices::cd::JapaneseMedia::new(discs, japanese.media.clone()));
         Ok(())
     }

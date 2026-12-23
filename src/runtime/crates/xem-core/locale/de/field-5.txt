@@ -1,0 +1,892 @@
+f504-0000 39463ae51d92f373 Nichts.
+f504-0001 677c38dad2796d5b Die Schatztruhe war leer.
+f504-0002 be528720cda831c8 Irgendwo war ein Geräusch{n}zu hören.
+f505-0000 3bab186101318299 Fei{n}"Ist das {wait 20}{n}das 3. Tor{wait 10}...{wait 10}...{wait 10}{n}...{wait 10}...{wait 10}?"
+f505-0002 725880715d87d4ca Ich werde{wait 10}...{wait 20}{n}dich {wait 10}töten.
+f505-0003 c19862809480d626 Mysteriöser Gear{n}"Guten Tag. Ich bin{n}Rattan, einer der Anhänger{n}Krelians.{p}Bitte verzeihen Sie, ich{n}würde Ihnen gern mein{n}Gesicht zeigen,{p}aber wegen der{n}Verschmelzung von Mensch{n}und Maschine..."
+f505-0004 b551c2ee9a2aaafc Elly{n}"Ein Anhänger Krelians!?{wait 10}{n}Nicht Ramsus oder die{n}Elements!?"
+f505-0005 76a2392f679101af Citan{n}"Sie haben also Kahr{n}zurückgelassen und sind{p}auf die Erdoberfläche{n}gekommen...{wait 20}{p}Dafür haben Sie sicher{n}einen guten Grund."
+f505-0006 7cde7204b4eb5b96 Bart{n}"Ein Anhänger Krelians?{wait 10}{p}Ich dachte, du arbeitest{n}für diesen glänzenden{n}Goldtypen."
+f505-0007 5af2080c6141b639 Billy{n}"Es ist nicht Ramsus?{wait 10}{p}Aber...{wait 20} von diesem Gear{n}geht etwas noch{n}Unheilvolleres aus..."
+f505-0008 985885aa6c023c53 Rico{n}"Wer zum Teufel bist du!?{p}Wie einer von Ramsus'{n}Lakaien siehst du nicht{n}aus."
+f505-0009 8a86a62b95dec47e {name 7}{n}"Du bist von Gebler, nicht{n}chu?{wait 10} Wo ist denn der Süße,{n}der sonst immer kommt?"
+f505-0010 dab29b124c020330 Maria{n}"Ich wusste, dass es nicht{n}Ramsus ist.{p}Ja...{wait 20} dieser Gear ist eine{n}Weiterentwicklung von{n}Seibzehn und Achtzehn!"
+f505-0011 3c501ba3c1a07be0 Rattan{n}"Unsere derzeitige Aufgabe{n}besteht einzig und allein{n}darin,{p}die Beweise zu prüfen.{p}Wenn hier jemand{n}auftauchte, der so{n}weltvergessen ist wie er,{n}wäre alles ruiniert.{p}Ein ruhiger und besonnener{n}Mensch wie ich ist genau{n}der Richtige dafür.{p}Oh, {wait 10}aber keine Sorge. Ich{n}sehe mich hier nur prüfend{n}um. Emeralda hier wird{n}sich um Sie kümmern."
+f505-0012 011c1ff2acb93893 Emeralda{n}"...{wait 10}...{wait 20}Dich...{wait 10} töten."
+f505-0013 b9c988bb9d9b8d3d Emeralda{n}"Ki...{wait 10}...{wait 10}m{wait 10}...{wait 10}?{wait 30}{n}Ah, ah-a-a, ich..."
+f505-0014 31d016921466fc6e Rattan{n}"...Verstehe...{wait 10}{n}Leichtsinnig...{wait 20} jetzt,{n}da...{p}Betrachten Sie es als eine{n}Freisetzung von...{wait 10}{p}Erinnerungen{wait 10} oder{n}vielleicht als eine{n}Aufzeichnung.{p}Es ist genau so gekommen,{n}wie Krelian gesagt hat...{p}Es ist eine Manifestation{n}der Prägung. Jedenfalls{n}ist es damit erwiesen.{p}Wenn Sie mich nun{n}entschuldigen.{p}Ich muss die Ergebnisse{n}melden. Ach ja, {wait 10}nehmen Sie{n}das Mädchen ruhig mit.{p}Machen Sie mit ihr, was{n}Sie wollen. Schließlich{n}ist sie Ihre 'Tochter'..."
+f507-0000 85e989e850c48e0d Elly{n}"Wo bin ich...?"
+f507-0001 8419bfc63912a84f Elly{n}"K-Krelian... Kommandant?"
+f507-0002 48f0e4e9b79e1311 Elly{n}"Bitte, hören Sie auf!"
+f507-0004 597de3b908d19290 Elly{n}"Mein anderes Ich...?"
+f507-0005 f8ebfd334178d371 Elly{n}"Wo ist Fei? Wo sind die{n}anderen...?"
+f507-0006 e743801019aa3317 Elly{n}"Sie wollen ihnen also{n}dasselbe antun wie...{p}...den Menschen in dieser{n}Forschungseinrichtung!{p}Und das alles nur für Ihre{n}eigennützigen Ziele...{wait 30}{n}Wissen Sie überhaupt, was{n}Sie da tun!?{p}Menschen, die mit dem Leben{n}anderer Menschen spielen.{n}Das ist{n}verabscheuungswürdig!"
+f507-0007 0e9b6a7d6b7edfa1 Elly{n}"Was wollen Sie mit dieser{n}molekularen Maschine{n}erreichen?{p}Was habe ich denn damit zu{n}tun?"
+f507-0008 06d487d520110325 Elly{n}"Mutter...?"
+f507-0010 be06fbbb68e563c7 Elly{n}"Kommandant!?"
+f507-0011 0de230673c0eb749 Elly{n}"Was haben Sie vor!?"
+f507-0013 bf1129cba8db5cfe Elly{n}"D-das tut weh! B-bitte!{n}Bitte hören Sie auf!"
+f507-0014 e8868b905936dea5 Elly{n}"Wen meinen Sie, wenn Sie{n}von 'diesem Mann'{n}sprechen...{wait 30}{p}Reden Sie von Fei?"
+f507-0015 12e9763d7d9189b3 Elly{n}"R-Ramsus...{wait 20} diese Droge...{wait 30}{n}Ein Mittel zur geistigen{n}Stabilisierung...?{p}Warum sind Sie so{n}aufgewühlt? Was zwingt Sie,{n}all das auf sich zu nehmen?{p}Was ist zwischen Ihnen und{n}Fei geschehen..."
+f507-0017 579d5dbdd031d108 Krelian{n}"Ich habe mir Ihre Akte{n}angesehen."
+f507-0018 2d2305941c38658f Krelian{n}"Elhaym Van Houten. Der{n}Vorfall an der Jugend vor{n}einem Jahr...{p}Fall 102. Die Freisetzung{n}Ihrer verborgenen Kräfte{n}durch jene systematische...{p}...Verabreichung von Drogen{n}zur Steigerung der{n}Geisteskraft.{p}In jenem Augenblick war Ihr{n}Ätherwert auf über 400{n}gestiegen.{p}Und im selben Augenblick{n}wurden 2 Personen{n}lebensgefährlich verletzt,{n}3 mussten recycelt werden.{p}Habe ich recht?"
+f507-0019 84124428128bbf86 Krelian{n}"Doch diese Akte irrt.{p}Das waren nicht die{n}üblichen unkontrollierbaren{n}geistigen Nebenwirkungen."
+f507-0020 72c9d0b445ae76fb Krelian{n}"Die Ursache war das{n}'Erwachen Ihres anderen{n}inneren Ichs'."
+f507-0021 e15d87b286a8c5ea Krelian{n}"Ihre Freunde werden als{n}Opfergabe dienen, für{n}die...{p}...Auferstehung des{n}Gazel-Ministeriums.{p}Dasselbe Schicksal{n}erwartet dieses Mädchen,{n}den künstlichen{n}Organismus.{p}Ich habe ihr bereits{n}genügend Proben entnommen.{p}Die vierte Phase meines{n}Plans ist schon weit{n}fortgeschritten.{p}Mir fehlt nur noch der{n}letzte Faktor.{p}Folglich sind Ihre Freunde{n}für mich nicht mehr von{n}Nutzen.{wait 30} Wertlos.{p}Mit Ihnen jedoch verhält{n}es sich anders."
+f507-0022 0e5a07394df93248 Krelian{n}"Verstehe...{wait 30}{p}Sie haben also die{n}Forschungseinrichtung{n}gesehen.{p}Zurzeit arbeiten die{n}Forscher von Solaris dort{n}unten an der Gentechnik.{p}Es ist nur ein Nest von{n}Narren, die Gefallen an{n}dem schändlichen Vergnügen{n}finden...{p}...mit ihren eigenen{n}organischen Schöpfungen zu{n}spielen.{p}Sie suchen nur den{n}glücklichen Zufall und das{n}Unmenschliche.{p}Das ist nicht mein Platz.{n}Mein Fachgebiet ist die{n}Molekulartechnik... die{n}Nanotechnologie."
+f507-0023 9e85a66d1aca166c Krelian{n}"Wissen Sie, was das ist?{n}Eine Nanomaschine... eine{n}molekulare Maschine.{p}Dies ist der Assembler,{n}eine dieser Nanomaschinen.{p}Er kann Moleküle und Atome{n}zerlegen und zu allem{n}Beliebigen neu{n}zusammensetzen.{p}Jede dieser Kugeln{n}entspricht einem Atom.{p}Bis vor Kurzem konnten wir{n}nur Materialien{n}herstellen...{p}...die um ein Mehrfaches{n}größer waren als das hier.{p}Dank dieses Mädchens, das{n}wir in den Ruinen der{n}Zeboim-Kultur geborgen{n}haben,{p}können wir ihn nun so{n}kompakt und ausgefeilt{n}bauen.{p}Wenn man bedenkt, dass{n}solch ein Mechanismus vor{n}4000 Jahren geschaffen{n}wurde.{p}Wahrlich erstaunlich.{p}Bis zu dieser Entdeckung{n}war unsere Arbeit recht{n}primitiv.{p}Wir konnten bestenfalls{n}Aminosäurelösungen auf{n}verletzte Stellen{n}auftragen, um...{p}...Heilung zu bewirken oder{n}besondere Fähigkeiten zu{n}versiegeln.{p}Mit Genetik sind Sie an der{n}Jugend sicher in Berührung{n}gekommen.{p}Auch jedes dieser Enzyme in{n}der DNA... ist eine{n}molekulare Maschine,{n}erschaffen von der Natur.{p}Das heißt, falls wir{n}tatsächlich Nachkommen des{n}allerersten Organismus{n}sind."
+f507-0024 1de370418847bc3c Krelian{n}"Die bisherigen{n}Nanomaschinen konnten zwar{n}DNA rekombinieren...{p}...aber keinerlei{n}Informationen aus den{n}Introns gewinnen, die in{n}den Austauschstellen...{p}...der Doppelhelix liegen.{n}Die neueren Nanomaschinen{n}haben diese Daten jedoch{n}mühelos entdeckt.{p}Daten, die es eigentlich{n}'nicht hätte geben dürfen'.{p}Und wir werden gleich{n}sehen, was dabei{n}herauskommt."
+f507-0025 49ae445000657cab Krelian{n}"Hmm, laut der{n}übertragenen Aufzeichnung{n}zeigt sich...{p}...wie erwartet eine{n}ähnliche Wellenfrequenz."
+f507-0026 135cf347ec5a5e95 Krelian{n}"Und... ja, der{n}Urobolus-Ring...!{p}Das ist es also, nicht{n}wahr...?{p}Miang und Lacans Taten...{wait 40}{n}Das erklärt alles."
+f507-0027 b48ab59d0d328a22 Krelian{n}"Elhaym... Sie waren die{n}'Mutter'..."
+f507-0028 01e24933c2322d23 Krelian{n}"Ja.{p}So sah Ihr genetisches Exon{n}vor dem Austausch aus...{p}Dies ist die konzeptuelle{n}Form des Introns, das{n}Informationen trägt, die es{n}nicht geben dürfte.{p}Sehen Sie. Dies ist der{n}Urobolus-Ring mit{n}'Intron-Informationen', die{n}nur...{p}...bei 'gewissen Menschen'{n}existieren. Urobolus...{n}wenn wir so etwas sezieren{n}würden...{p}Würde es Sie nicht{n}interessieren, was für{n}Informationen er uns zu{n}bieten hätte?"
+f507-0029 7c649b0d7ad6e40c Krelian{n}"Elhaym, Sie sind schön.{p}Wenn ich Sie ansehe,{n}erkenne ich das Kunstvolle{n}an der menschlichen{n}Gestalt, ihre Vollendung...{p}Ich kann nicht umhin, die{n}Bedeutung dessen zu spüren.{p}Als wäre meine molekulare{n}Maschine Ihrer nicht{n}würdig.{p}Sie haben sich 'seit{n}damals' nicht verändert.{p}Genau wie jener 'andere',{n}Lacan..."
+f507-0030 554c048d288a45b9 Ramsus{n}"W...o...?"
+f507-0031 8af2b206338aa6a4 Ramsus{n}"Wo...? Ich frage dich,{n}wo!!"
+f507-0032 5dbc336a69d5ffe5 Ramsus{n}"Wo ist er!? Wo!?{p}Ich weiß, dass du es{n}weißt! Bring mich zu ihm!"
+f507-0033 a96bd1a7b0d83ece Ramsus{n}"Fei, Fei, Fei...{p}Fei hier... Fei da..."
+f507-0034 a56b486cb4e0d4df Ramsus{n}"Fei...!{wait 20} Worin soll er mir{n}überlegen sein!?{p}Das akzeptiere ich nicht.{n}Niemals!!"
+f507-0036 8430734a3de3bdee Ramsus{n}"Verdammter Fei...{wait 30} Ich{n}werd's dir zeigen...{wait 30}{n}Ich..."
+f509-0001 f9afaadfb290620b Da vorne ist der{n}Arbot-Platz.{wait 10} Ohne guten{n}Grund kommt hier niemand{n}durch!
+f509-0002 10b8de48c76fba3b Sie haben ein Ticket.{wait 10} Gut,{n}Sie können durch.{wait 10} Beeilen{n}Sie sich lieber, sonst{n}kommen Sie zu spät.
+f509-0003 5d5be41d354958be Hier geht es zu den{n}Ehrenplätzen für die{n}Weihe.{wait 10} Wie?{wait 10} Kein Ticket?{wait 10}{p}Dann dürfen Sie nicht{n}rein...
+f509-0004 1bbe8d21a5425280 Hm?{wait 10} Was für ein Mensch?{wait 10}{n}Na, eine Solaris-Schönheit{n}natürlich.
+f509-0005 06d09a0b6e97eec0 Als Service für unsere{n}Bürger nehmen wir jetzt{n}Daten für die Eheanbahnung{n}entgegen.{p}Das Zentrale Kontrollamt{n}sucht Ihnen den{n}allerbesten Partner aus.{p}Unser Motto lautet: 'Gute{n}Paare, gute Nachkommen'.{p}Wir selbst sind aus dieser{n}Saat hervorgegangen, also{n}sind wir natürlich die{n}Besten.
+f509-0006 af12ddf5af9959cc Die Weihezeremonie war der{n}Wahnsinn!!
+f509-0007 8465aee379319c1f Na, was halten Sie von{n}diesen Pogoschuhen?{wait 10}{n}Hergestellt mit der{n}allerneuesten Technik.{p}Sie schonen die{n}Wirbelsäule, es gibt{n}einfach nichts Besseres.{p}Das Imperial-Modell ist{n}ein supercooles,{n}ultraseltenes Stück.
+f509-0008 4bcbe0417f8337aa 'Die Weihe endet mit{n}großem Pomp'...{wait 10} Es war{n}toll.
+f509-0009 f9903a47b492e990 Bald beginnt die Weihe.
+f509-0010 4d9e4e7fbd9d78df 'Erfolg für den{n}kaiserlichen Plan zur{n}Beseitigung des Tores'...{wait 10}{p}Es war der Wille des{n}Kaisers.
+f509-0011 a0d4a12a858a4c3c 'Solaris' Schutzfeld{n}zerstört'...{wait 10} Jetzt sitzen{n}diese Wilden wirklich in{n}der Klemme.
+f509-0012 7274f98d54d9b7ae Hmm, das neueste{n}Antigrav-Auto, der{n}'Roach'.{wait 10} Am Design müsste{n}man noch etwas feilen.
+f509-0013 3e144810b6aa1aad Haben Sie die Übertragung{n}des Kaisers und Krelians{n}gehört?{wait 10} Sie war{n}großartig...{wait 10}{p}Aber dieser Ramsus ist{n}unmöglich.{wait 10} Ständig liegt{n}er dem Kaiser zu Füßen!
+f509-0014 c935d57ab23efa4e Auf der Erdoberfläche tobt{n}wohl ein großer Kampf.{p}Aber mit uns hat das rein{n}gar nichts zu tun.{p}Solange der Kaiser bei uns{n}ist, können wir in Frieden{n}leben.{p}Wer vor dem Regen flieht,{n}kommt womöglich in die{n}Traufe...{p}Dieser dumme Ramsus hat{n}das immer noch nicht{n}begriffen.
+f509-0015 1082e66f7a6e934c Lang lebe der Kaiser!!
+f509-0016 c4fe8f5a91ca1434 Hier bekommen Sie alles, was{n}Sie wollen.{p}Sehen Sie, diesen Arm hätte{n}ich eigentlich bei einem{n}Unfall verloren, aber dank{n}Solaris' Biosampling...{p}Sehen Sie, keine Narbe.{p}Hier gibt es keine{n}Verbrechen, Katastrophen oder{n}Kriege wie auf der Erde.{p}Die Wissenschaft macht für{n}uns alles möglich.
+f509-0017 e1e0348bd738bc3b Immer wenn ich hochschaue,{n}sehe ich die{n}Schlachtschiffe von{n}Solaris...{wait 10}{p}Schon ihr Anblick gibt mir{n}ein Gefühl der Sicherheit.
+f509-0018 19ff1114b7b60423 Wenn ich so auf die Erde{n}hinunterschaue, denke{n}ich...{wait 10}{p}Die armen Seelen können{n}nicht in dieser schönen{n}Stadt leben.{p}Auch wenn sie das Tor{n}zerstören, ist doch alle{n}Mühe umsonst...{p}Vergeblicher Widerstand von{n}Leuten, die unser Paradies{n}niemals erreichen werden.
+f509-0019 e645ad264de3adf5 Haben Sie die großartige{n}Rede des Kaisers gehört?{p}Mir kommen schon die{n}Tränen, wenn ich nur seinen{n}tiefen Bariton höre.{wait 10} Ihnen{n}auch?
+f509-0020 d92ac97894b25779 Der Kaiser wird die Rede{n}selbst halten.{p}Er kann unsere{n}Verunsicherung nicht{n}länger mit ansehen und{p}bemüht sich deshalb eigens{n}hierher.{p}Dafür sollten wir dankbar{n}sein.
+f509-0021 ccb34b037993f9bf Der Kaiser ist toll, aber{n}das hier ist der DK1200!
+f509-0022 8afe750b7dd23367 Juhu! Der Kaiser!
+f509-0023 9c24171e36a49a60 Der DK1200 ist so cool!{n}Die haben ihn verbessert,{n}jetzt tanzt und singt er{n}perfekt.{wait 10}{p}Ich kann's kaum erwarten,{n}die neuesten Songs{n}runterzuladen.
+f509-0024 2670895e3f9e3c29 Gerade wurden zwei{n}seltsame Leute von{n}Sicherheitswürfeln{n}verfolgt...{p}Ob das wohl die waren, von{n}denen Krelian gesprochen{n}hat?{p}Sie sind zwar Bürger{n}dritter Klasse, aber so{n}was würden Sie nicht tun,{n}oder?
+f509-0025 cc7da32038f98ffa Sie haben ein Ticket?{wait 10}{n}Beeilen Sie sich lieber,{n}damit Sie nicht zu spät{n}kommen!
+f509-0026 cdbde4523bc832e3 Da vorne ist der{n}Arbot-Platz.{wait 10}{p}Die Weihezeremonie fängt{n}gleich an, aber Sie haben{n}kein Ticket, also...
+f509-0027 cc574bc68e801081 ...{wait 10}{n}Sie sehen ja ziemlich{n}seltsam aus.{p}Bürger dritter Klasse{n}sollten sich angemessener{n}kleiden.
+f509-0028 c7d92bb825aaac72 Die Weihe beginnt.{wait 10} Die{n}ganze Stadt wird auf den{n}Beinen sein.
+f509-0030 a768a3e79953e3ac Vorsicht, Gefahr.
+f509-0031 fcf6631cea6a1ade Während der Weihe wird es{n}Verkehrsstaus geben.
+f509-0033 11c69570aa64d47c Machen Sie einen{n}Etrenbummel?{wait 10} Wie?{wait 10}{n}Etrenbummeln heißt, durch{n}Etrenank zu bummeln.{p}Dazu müssen Sie den{n}Etren-Guide herunterladen.{p}Beim Zentralen Kontrollamt{n}gibt es immer etwas{n}Lustiges.{wait 10}{p}Es ist ja auch dafür da,{n}die Bürger bei Laune zu{n}halten.
+f509-0034 da3014b3c056d382 ＞{wait 5}＞{wait 5}＞{wait 5}ID-Prüfung.  {n}!%#?&+!{wait 10}{n} ...Prüfung OK.
+f509-0035 8a7ca96b9866f23e ＞{wait 5}＞{wait 5}＞{wait 5}ID-Prüfung.   {n}!%#?&+!{wait 10}{n}...Prüfung OK.
+f509-0037 2deaf71907273f4c Etren-Eilmeldung.   {n}＞{wait 5}＞{wait 5}＞{wait 5}Die Weihe beginnt in{n}Kürze.
+f509-0038 1e582c86950879a7 Solaris-Musikservice:{n}Die neuesten Hits...{p}・DK1200/Antigrav-Liebe{n}・Skyhook/Aufzug-Song{n}・Remi/Solaris-Abendrot{p}Laden Sie die neuen Songs{n}am nächsten Terminal{n}herunter.{p}Nutzern des DK 950{n}empfehlen wir den Umstieg{n}auf den DK 1200.
+f509-0039 b9ae46513f8feaf7 ...Sie beide...{wait 10}{n}Stellen Sie bitte jede{n}Aktivität ein...
+f509-0040 01729194313c0dbc ...Verdächtige...{n}auf dem Arbot-Platz{n}gesichtet...{n}Untersuchung läuft...
+f509-0041 be087bd0999671ab Fei{n}"Elly, sie sind hier!"
+f509-0042 bc6a4e06c4294f13 Elly{n}"Wenn uns diese{n}Sicherheitswürfel{n}erwischen,{p}sind wir geliefert!{wait 10} Fei,{n}hier lang!"
+f509-0044 ef69b18ce373fdc7 ...Halt! Keine Bewegung!
+f509-0046 6ce7c4f4f8f5a562 Fei{n}"Ich muss springen!!"
+f509-0048 bba6fa65b9f2b7ca ...sie...{wait 20} entkommen!?
+f509-0049 326002b3dffc4ef5 ...positiv...
+f509-0050 1fa26038b450fea9 Angriff!!{done 30}
+f509-0051 0e646fe2a2d05e9c ...hier lang!?{done 30}
+f509-0052 26ab44e570ab4590 ...Verdächtige entkommen!!{n}...Notfallmaßnahmen!
+f509-0053 4f2d67c8b7a5c46c Elly{n}"Eine Weihezeremonie...{wait 10}{n}Solaris geht es im Moment{n}wohl nicht so gut."
+f509-0054 97c7d54c92ebb831 Fei{n}"Hä?{wait 10} Warum müssen wir uns{n}das ansehen?{p}Wir sind doch mit den{n}anderen verabredet. Für{n}dieses Fest haben wir{n}keine Zeit."
+f509-0055 ab447ad027977e17 Elly{n}"Das ist kein gewöhnliches{n}Fest.{p}Das Volk ist beunruhigt,{n}weil das Tor verschwunden{n}ist.{p}Mit der Weihe will man{n}wahrscheinlich die Massen{n}beschwichtigen.{p}Wir müssen herausfinden,{n}wie Solaris zu den{n}Erdbewohnern steht.{p}Fei,{wait 10} wir müssen uns{n}Tickets besorgen."
+f509-0056 645fe37f34095068 Fei{n}"Ach ja?{wait 10} Na ja, was über{n}den Feind zu wissen, kann{n}nicht schaden..."
+f509-0057 3e2ddb3a61a00300 Elly{n}"Beeil dich.{wait 10} Bis zur Weihe{n}ist nicht mehr viel Zeit."
+f510-0000 5e904251577703be Elly{n}"Fei, alles in Ordnung?"
+f510-0001 ac068374d0939129 Fei{n}"Ja.{wait 10} Es kam nur so{n}plötzlich."
+f510-0002 a9eab84e82c75a25 Fei{n}"Wir müssen weiter!{p}Diese komischen Roboter{n}sind hinter uns her!"
+f510-0003 e4c498f820ccfb89 Fei{n}"...?{wait 10}{n}Was ist, Elly?"
+f510-0004 0195f9932441cbbb Elly{n}"...{wait 10}Hier ist das also...{wait 20}{n}Vielleicht kann ich ja{n}etwas tun.{p}Jedenfalls, versuchen wir,{n}hier durchzukommen!!"
+f511-0000 17c6bd39bb2374d5 Maria{n}"Das ist die... Barriere!!{n}Bitte, {wait 5}{name 19}!!"
+f511-0001 29aedd1cbd6905c5 Maria{n}"Ein Gravitationsfeld{n}{wait 5}öffnet sich!{wait 10}{p}Die Korrektur der{n}Raumverzerrung beginnt!"
+f512-0000 d329c76e51a0329c Samson{n}"Ab hier trennen wir uns{n}lieber.{p}Das ist ein Labyrinth, also{n}passt auf euch auf."
+f512-0001 248692c7ffe104d8 Fei{n}"Ja, du auch..."
+f512-0002 f256b65d225fd1d8 Elly{n}"Ob das wirklich gut{n}geht?"
+f513-0001 627f1ea34ad145d3 Samson{n}"Nicht schlecht.{wait 10} Ich{n}glaub, ich geh schon mal{n}vor!"
+f513-0002 add57138a63bb913 Elly{n}"Warten Sie!{wait 10} Sie sind doch{n}kein Gazel!{wait 10} Was haben Sie{n}vor?"
+f513-0003 7e598b73d45526b5 Samson{n}"Kein Problem.{p}Ich hab meine ID mit{n}Untergrundtechnik{n}umgeschrieben."
+f513-0005 ae4d85d2d12ed8c5 ＞{wait 10}＞{wait 10}＞{wait 10}ID-Fehler.{n}Eliminieren.{done 30}
+f513-0006 e1cabbb9e2c1d639 H-halt!!{wait 10}{n}Uuaaaaaahhh!{done 10}
+f513-0009 86939e44dd70662c Fei{n}"Verdammtes Ding!!{wait 10} Das{n}mach ich zu Schrott!!"
+f513-0010 f885ba182a9a7171 Nein!{done 30}
+f513-0011 01f8da2bc91a50ec Uaah!!{done 30}
+f513-0012 28b30ba236793c1d Elly{n}"Das bringt doch nichts.{p}Ohne die ID eines Bürgers{n}erster Klasse oder eine{n}Militär-ID kommst du nicht{n}durch..."
+f513-0013 baa3ea89894174a5 Fei{n}"Und was machen wir{n}jetzt...?"
+f513-0014 84c01cefda8016d1 Elly{n}"Na ja, wir können nicht{n}einfach hier rumstehen...{p}Dann heißt es jetzt wohl{n}alles oder nichts."
+f513-0015 c0e1a3d6d39ccac8 Fei{n}"Und wenn's schiefgeht,{p}machen wir uns später{n}Gedanken... willst du das{n}damit sagen?{wait 10}{p}Klingt das nicht irgendwie{n}nach{wait 10} Bart?"
+f513-0016 7dadfd6c4fc6f5eb Fei{n}"Wie unhöflich. Es ist ja{n}nicht so, dass ich immer{n}ohne Plan losstürme."
+f513-0017 408dcca5dd8cbc0d ＞{wait 10}＞{wait 10}＞{wait 10}Bürger erster Klasse,{n}Gazel, bestätigt.{wait 10} Bitte{n}geordnet passieren.
+f513-0018 060d9e8de9229096 Fei{n}"Wir kommen durch!"
+f513-0020 1c18387b791dda70 Fei{n}"?{wait 10}{n}Was ist los?"
+f513-0021 3c83595ec0440fc3 Elly{n}"Hm?{wait 10} Äh, na ja...{wait 10} {p}Nach allem, was ich getan{n}habe, wundert es mich,{n}dass man mich noch nicht{n}als Verräterin führt..."
+f513-0022 56457e2cb3b5484e Fei{n}"Ob sie es vielleicht gar{n}nicht gemeldet haben?{p}Für Gebler wäre das ja so,{n}als müssten sie ihr{n}Versagen zugeben und so."
+f513-0023 10325a632b3188bb Elly{n}"Das hoffe ich..."
+f513-0024 30367a336cd40ca5 Fei{n}"Jedenfalls, gehen wir!!"
+f513-0025 0b083a8c7129a885 Elly{n}"Okay.{wait 20} Ach, und bleib ganz{n}dicht bei mir.{p}Dann dürfte es dich nicht{n}erfassen."
+f513-0026 3f29876b28d31cd1 Elly{n}"Fei, wo willst du hin?"
+f514-0000 afcc2544f2f20b23 {slow 1}   Zeigen wir den dummen{n}   Bestien, den Lämmern,{n}   unsere wahre Macht.
+f515-0000 e9ef682a45a223b7 ...{wait 24}Eine Säuberung!{done 50}
+f515-0001 d3674ed233d89668 Ramsus{n}"Sie{wait 5}...{wait 32} Wenn es Sie nicht{n}gäbe{wait 5}...{wait 5} dann{wait 5}...{p}Deshalb...{wait 32} muss ich{wait 5}...{wait 5}{n}Sie{wait 5}...{wait 5} beseitigen{wait 5}...{p}Erst dann werde ich ihn{n}besiegen können{wait 5}..."
+f515-0003 21cd0b36494faca6 Krelian{n}"Natürlich kann er das.{wait 32} Er{n}wurde dafür geschaffen."
+f515-0004 34ed013c4facb821 Krelian{n}"Ach, wirklich...{p}Was kümmert mich ein Haufen{n}alter Tattergreise,{p}die sich so verbissen an{n}ihr liebes kleines Leben{n}klammern...{p}...dass sie sich in Daten{n}auf dem SOL-9000 verwandeln{n}mussten, um zu überleben.{p}Das ist nicht der Grund{wait 5}...{wait 5}{p}Ihre Existenz hindert mich{n}daran, mein Ziel zu{n}erreichen. Das ist{n}alles{wait 5}..."
+f515-0005 2a414d8d6c1da4fd Krelian{n}"Ja, ganz recht.{p}Ich versuche, die Menschen{n}auf 'meine Weise' zu{n}führen.{p}Daran hat sich nicht das{n}Geringste geändert."
+f515-0006 aee6eb58291cdfca Krelian{n}"Töte ihn,{n}'Ramses'!"
+f515-0007 85e2ea5a77d66012 Citan{n}"Unser letztes Gebet?"
+f515-0008 f57fb43eb2e172bd Citan{n}"Ja.{wait 10} Zweimal{wait 5}...{wait 5} nein{wait 5}...{wait 12}{n}dreimal, um genau zu{n}sein."
+f515-0009 1fa0bc6a43c7a6f2 Citan{n}"Sein Aufenthaltsort ist{n}noch nicht bestätigt."
+f515-0010 73953f39cb62344a Citan{n}"Darf ich Sie etwas{n}fragen...?{p}Warum sollte man ihn an{n}einen solchen Ort{n}bringen...?{wait 45} Waren es die{n}Ältesten?"
+f515-0012 2359dcb17fb84e1c Citan{n}"Es wäre voreilig, ihn{n}jetzt zu beseitigen.{p}Ich denke, es ist nicht zu{n}spät, wenn wir warten, bis{n}wir seine Absicht{n}kennen..."
+f515-0013 e0e1addfff32f435 Citan{n}"Ihr Wille ist mein Wille,{n}Eure Majestät.{p}Nun denn, wenn Sie{n}gestatten..."
+f515-0014 6dc8d04eba6e52be Citan{n}"Ja...?"
+f515-0015 b360cdd0f7ceb60c Citan{n}"...{wait 32}Worum geht es{n}denn...?"
+f515-0016 a418b105d4ce85c6 Citan{n}"Ja, Eure Majestät. Das{n}ist die Antwort, die ich{n}selbst gewählt habe."
+f515-0017 59c2f4f5bdab5374 Citan{n}"Ja.{p}Die Menschen haben das{n}Potenzial dazu. Verwalter{n}werden nicht mehr{n}gebraucht."
+f515-0018 ce07bf60996885ce Citan{n}"Ja, wie Sie sagen, Eure{n}Majestät, wenn Fei..."
+f515-0019 a990294ffe36a741 Kaiser{n}"Ja, das -Evangelium-.{p}{wait 64}Wir sind das Volk, das aus{n}dem Paradies vertrieben{n}wurde und auf der grausamen{n}Erdoberfläche leben muss.{p}Wir, die wir dieses Land{n}bevölkern,{p}werden dereinst vor Gottes{n}Angesicht ins Paradies{n}zurückkehren und dort ewig{n}leben.{p}Das ist die -Zeit- des{n}-Evangeliums-. Diese -Zeit-{n}ist nahe."
+f515-0020 1e26b3ead181f2e7 Kaiser{n}"Bis dahin müssen wir, die{n}Gazel,{p}die Ruhestätte Gottes{n}finden und ihn{n}auferwecken.{p}Das ist unser letztes{n}Gebet{n}..."
+f515-0021 8824991d2363e50f Kaiser{n}"Unser letztes Gebet, um{n}dem -Schicksal- zu{n}entrinnen,{p}das bei unserer Genesis{n}bestimmt wurde."
+f515-0022 839a15587d6cdbf6 Kaiser{n}"Ist er erwacht...?"
+f515-0023 a69ce0d163da0724 Kaiser{n}"Verstehe."
+f515-0024 1835ef85b46af830 Kaiser{n}"Hierher..."
+f515-0025 b5fd8923fe9df97e Kaiser{n}"Nein. Sie hoffen auf eine{n}raschere Beseitigung.{p}Ich mache ihnen keinen{n}Vorwurf.{wait 32} Die Furcht vor{n}ihm sitzt tief in ihnen."
+f515-0026 648a293d2a0982c9 Kaiser{n}"Ja. {wait 12}{n}Wahrscheinlich..."
+f515-0027 482308c4173bf0de Kaiser{n}"Wenn das Ihr Urteil ist,{n}dann soll es so sein."
+f515-0028 4d0c194d45d420ae Kaiser{n}"Einen Augenblick..."
+f515-0029 eb821601aa2c915e Kaiser{n}"...Verstehe..."
+f515-0030 0763b40d17255536 Kaiser{n}"Ihr Urteil...{wait 23}{n}ist gefällt..."
+f515-0031 198f84f839a16aa5 Kaiser{n}"Das ist Ihre{n}Schlussfolgerung...?"
+f515-0032 d461d3c795a27130 Kaiser{n}"Anonelbe...{n}Glauben Sie, dass Sie es{n}schaffen?"
+f515-0033 7352824dacdec797 Kaiser{n}"Der 'Kontakt' ist nicht{n}unser Feind?"
+f515-0034 46818f91ee7a326e Kaiser{n}"Dann überlasse ich es{n}Ihnen...{p}Damit büße ich für mein{n}Verbrechen..."
+f515-0035 26986621d17e11fd Kaiser Cain{n}"Was willst du...{n}Ramsus...?"
+f515-0036 21df1dae66d276e2 Kaiser Cain{n}"Was glaubst du, was du da{n}tust?{n}Ramsus...!?"
+f515-0037 d4112316d855b23d Kaiser Cain{n}"Das ist absurd! Glaubst{n}du, du könntest meine{n}Kraft aufheben!?"
+f515-0038 20417fecf698b200 Kaiser Cain{n}"Krelian...!? Du stehst{n}doch nicht etwa auf ihrer{n}Seite!?"
+f515-0039 f999b6185d4d9463 Kaiser Cain{n}"Hast du nicht für die{n}Zukunft der Menschheit{n}gearbeitet...{p}dafür, dass die Menschen{n}länger leben?{p}Deshalb habe ich dir doch{n}geholfen..."
+f515-0040 9ae4691a362f5c14 Kaiser Cain{n}"Krelian, was ist in dich{n}gefahren...!?"
+f516-0000 acd5561598a2ff76 Elly{n}"Ich bin so froh... alle{n}sind heil und gesund...{p}Was ist mit meinem{n}Vater...?"
+f516-0001 e67e540d1839965e Citan{n}"Der Hangar ist gleich da{n}drüben."
+f516-0002 148e7319ccb989d7 Bart{n}"Wir sind wohl fast da."
+f516-0003 2ca228cac7a2123e Billy{n}"Selbst wenn wir es nach{n}Hause schaffen...{p}ob Prim und ihre Freunde{n}in Sicherheit sind?"
+f516-0004 5a0995be8ccd95cd Rico{n}"Na also!{n}Gleich geschafft, Hammer!"
+f516-0005 c4561658c929b858 Emeralda{n}"Ausgang! Ausgang!{n}Ausgang!"
+f516-0006 f00814c349959d56 {name 7}{n}"Puh,{n}der Himmel ist blau..."
+f516-0007 49038e4b43008e45 Medena{n}"Der Abschied von{n}Solaris... fällt schwer...{p}Trotz allem ist das hier{n}meine Heimat..."
+f516-0008 cf5a58f6a00bdc18 Hammer{n}"Da bin ich. Den ganzen{n}weiten Weg hab ich{n}geschafft..."
+f516-0009 35b69ea10eed5736 Jessie{n}"Jetzt kommt das{n}Allerletzte.{p}Lasst bloß noch nicht die{n}Deckung runter!"
+f517-0001 697c2178f98285df Ramsus{n}"Warum lässt du dieses{n}Land im Stich!?{p}Du solltest uns doch{n}helfen, einen idealen{n}Staat zu erschaffen!"
+f517-0002 be5655f36651b9c3 Ramsus{n}"...Du Verräter!!!"{done 64}
+f517-0003 12dff1d073d309d2 Sigurd{n}"Ich lasse es nicht im{n}Stich.{p}Ich habe von Anfang an nur{n}hier gelebt, um die{n}Technologie dieses Landes{n}zu stehlen.{p}Außerdem wartet jemand auf{n}mich.{wait 16} Sei mir nicht böse."
+f517-0004 dbc12ea76879d69c Sigurd{n}"Es war gar nicht so übel,{p}für diese kurze Zeit mit{n}dir denselben Idealen{n}nachzujagen."
+f518-0000 728085b9ebec28cd Krelian{n}"Kinder des Kaisers,{wait 10} bitte{n}öffnet eure Herzen."
+f518-0003 bbf888707d286c61 Elly{n}"Das ist Krelian.{wait 10} Er ist{n}der wahre Herrscher über{n}Solaris.{p}In der Öffentlichkeit{n}zeigt er sich nicht oft.{wait 10}{n}Mehr weiß ich auch nicht."
+f518-0004 a7379268b4a45f81 Fei{n}"Er{wait 5}...{wait 5} ist der Herrscher{n}über Solaris?{p}Was{wait 5}...{wait 10} Wieso habe ich das{n}Gefühl{wait 5}...{wait 5} Irgendwas kommt{n}mir bekannt vor."
+f518-0005 ff6d1ab2d9bfd328 Krelian{n}"...Das Tor, das wir{n}kontrollieren,{p}wurde durch den Willen des{n}Kaisers entfernt.{p}Es gibt jedoch törichte{n}Bestien, die hier unser{n}heiliges Land mit ihren{n}Füßen entweihen.{p}Diese Bestien haben das Tor{n}zerstört und wollen den{n}Kaiser in den Wirren vom{n}Thron stoßen.{p}Die Lage ist ernst, der{n}Thron des Kaisers wurde{n}besudelt. Noch dürfen wir{n}nicht ruhen.{p}Diese Schwachköpfe wurden{n}gefasst und in Ketten{n}gelegt wie die Hunde, die{n}sie sind!"
+f518-0006 22338e6db95d46a8 {slow 1}     Meine geliebten Kinder,{n}     seid ohne Sorge. Das{n}     Gazel-Ministerium und ich{n}     haben die Zerstörung des{n}     Tores seit Langem geplant.{n}     Gottes auserwähltes Volk...{wait 10}{n}     wir, die Gazel, kehren ins{n}     Paradies Gottes zurück. Zur{n}     schlafenden Muttergöttin...{wait 10}{n}     Die Zeit unserer{n}     Unsterblichkeit ist da.{p}     Wir haben die Tür nach{n}     'Mahanon' geöffnet... den{n}     Ort, an dem Gott ruht, den{n}     Quell von Weisheit und{n}     Macht. Die Erdbewohner{n}     werden diese Gelegenheit{n}     gewiss nutzen, um die Macht{n}     an sich zu reißen. Doch das{n}     muss uns nicht bekümmern...{n}     Solange Solaris diese Macht{n}     besitzt...
+f519-0001 a9469932b69e7c29 N-neiiin!!{wait 10}{n}Ich halt's nicht mehr{n}aus!!
+f519-0002 02318b6d3ffab92c Mit euch allen stimmt doch was{n}nicht!{wait 10} Tag für Tag schuftet{n}ihr wie Maschinen...{p}Ihr habt keinen eigenen{n}Willen!{wait 10} Das ist doch kein{n}Leben!!{wait 10} Das ist...{wait 10} ist...
+f519-0003 0324e45a02b4afb1 Aufhören!{wait 10}{n}Lasst mich los!
+f519-0004 a8bdb7c10b21f25c {speed 255} Zurück nach 14-1-6?{n}    Ja{n}    Nein
+f519-0005 4a0acba18f40916e Block wird gewartet...
+f519-0006 4139de5772af9367 {speed 255} Zurück nach 13-6-1?{n}    Ja{n}    Nein
+f519-0007 ceb53ee7741516dc {speed 255} Zurück nach 12-3-6?{n}    Ja{n}    Nein
+f519-0008 988022a984a8a54a {speed 255} Zurück nach 11-1-1?{n}    Ja{n}    Nein
+f519-0009 30ba34194ccf50b6 {speed 255} Zurück nach 10-4-1?{n}    Ja{n}    Nein
+f519-0010 5e1040fea00d6e58 So ein Dummkopf...{wait 10} Hätte{n}er sich nicht gegen das{n}System aufgelehnt, hätte{n}er friedlich leben können.
+f519-0011 5959ed7e65a9f0f5 Wie kann man denn hiermit{n}nicht glücklich sein?{wait 10} Du{n}tust, was man dir sagt,{n}und wirst befördert.{p}Womit soll man da{n}unzufrieden sein?
+f519-0012 854bf5f34866398d Unsere Schicksale sind{n}miteinander verknüpft...{wait 10}{n}Wegen Querulanten wie ihm{n}werden wir alle bestraft.{p}Es macht mich fertig, dass{n}die ganze Arbeit, um den{n}Rang unseres Blocks zu{n}heben, jetzt umsonst war.
+f519-0013 84815d9efbf1fe7a Ich will einen Rang{n}aufsteigen und Bürger{n}zweiter Klasse werden.{wait 10}{p}Dann kann ich endlich bei{n}der zweiten Klasse leben.
+f519-0014 721d2767414454c9 Block K...{wait 10} Die werden da{n}alle 'neu justiert'.{p}Die armen Kerle... Dabei{n}haben sie so hart{n}geschuftet.
+f519-0015 beb87b3afc93f4c7 Selbst wenn wir so denken,{n}heißt das noch lange{n}nicht, dass die Verwaltung{n}es auch so sieht...
+f519-0016 1f117229b95496e1 Am besten tust du, was die{n}Verwaltung sagt. Das kann{n}sich auf deinen Rang{n}auswirken, weißt du.
+f519-0017 8b00b8bd33f4defe In letzter Zeit haben{n}viele versucht, ihre ID zu{n}ändern und zu fliehen...{p}Meistens werden sie{n}geschnappt und 'neu{n}justiert' oder umerzogen.{p}Denk nicht mal dran, hier{n}abzuhauen.
+f519-0018 3277dbcc79eae315 Das hier ist der{n}Müllschacht.{wait 10} Bürger dritter{n}Klasse haben hier nichts{n}verloren.{wait 10}{p}Gehen Sie dahin zurück, wo{n}Sie hergekommen sind.
+f519-0019 6da4fcf327e93742 (...hey...{wait 10} Ich bin's...{n}ich.{wait 10} Bist du so weit?)
+f519-0020 9d215ab88c014d19 Sie haben am Wachturm{n}nichts zu suchen.{n}{wait 10}Verschwinden Sie.
+f519-0021 dfd9f2637846aa5a Was machen Sie da!?{wait 10} Sie{n}haben Befehl zurückzugehen!!
+f519-0022 8deb19bf5bcce5e2 Gehen Sie sofort zurück in{n}Ihre 'Wabe'!
+f520-0000 d56f646b1ce73dec Citan{n}"Fei, zum Müllschacht!"
+f520-0002 1f8c3a337d4658ed Fei{n}"Wo bin ich denn{n}jetzt...?"
+f520-0003 e1701c80811155be {speed 255}Weiter
+f521-0000 9355026df2d083b2 Argh!!{wait 10} Seinetwegen werde{n}ich wahrscheinlich 'neu{n}justiert'!!{p}Gott,{wait 10} wenn es dich gibt...{n}Bitte rette mich!
+f522-0000 b910491ff3a8e49e Samson{n}"Dann war sie also doch{n}auf unserer Seite.{wait 10} Hier,{n}nimm das."
+f522-0001 0961a8abae68e3d9 ...Was ist das?
+f522-0002 efc4410bde79b190 Samson{n}"Ein Arbeitspass für{n}Bürger zweiter Klasse,{n}genau wie meiner.{p}Damit kannst du dich{n}freier bewegen, ohne{n}Verdacht zu erregen.{p}Na ja, wenn sie bei dir{n}ist, dürfte es keine{n}Probleme geben.{p}Gut, ich bin dann am{n}Eingang vom Turm."
+f522-0003 78ba800c1fcd413e {speed 255}Arbeitspass erhalten.{done 60}
+f522-0004 3488c8cc7a3f8a06 Samson{n}"Dein Freund müsste hier{n}irgendwo in der Nähe sein.{wait 10}{p}Such ihn und komm dann{n}wieder."
+f522-0005 1ae260238dbf4a3f Samson{n}"Hey,{wait 10} komm doch einfach mit!{wait 10}{n}Mit deiner Kraft klappt das."{n}    Klar, meinetwegen{n}    Nein, lieber nicht
+f522-0006 190ef35185393637 Samson{n}"Genau, so gefällt mir{n}das!{wait 10} Nimm das hier mit."
+f522-0007 658fbd0c472ae871 Was ist das?
+f522-0010 24e951142fadcdb5 Samson{n}"Genau, so gefällt mir{n}das!{p}Aber sei vorsichtig!{wait 10}{n}Gerade ist aus irgendeinem{n}Grund eine Frau von Gebler{n}hier vorbeigekommen..."
+f522-0011 0224a2db6b934b3d Fei{n}"!?{wait 10}{n}Hatte sie{wait 10} rotbraunes{n}Haar?"
+f522-0012 2ba2e42ce4a7bda8 Samson{n}"Jaaa, genau die!!{wait 10} Was, seid{n}ihr befreundet?{p}Wenn ich's mir recht{n}überlege, hat sie jemanden{n}gesucht...{p}Sie müsste noch irgendwo{n}hier in der Nähe sein. Such{n}sie lieber mal."
+f522-0013 afa85fe523cf787c Samson{n}"Echt?{wait 10} Na, ich zwing dich{n}nicht, es ist schon{n}ziemlich riskant.{p}Aber wenn du's dir anders{n}überlegst, sprich mich{n}an."
+f522-0014 e1477f61ccc9ff72 Fei{n}"Ti-{wait 10}Timothy!?"
+f522-0015 0fea1f52a7fceda5 Tut mir leid, ich bin{n}nicht Timothy.{wait 10} Mein Name{n}ist Samson.{p}Aber hey, dich kenn ich{n}doch!
+f522-0016 032ae9a68b002273 Fei{n}"W-{wait 5}woher kennst du mich?{wait 10}{n}Wer bist du...?"
+f522-0017 5e59673ff83f03d3 Samson{n}"Vom Turnier...{wait 10} Leider bin{n}ich schon in der 1. Runde{n}rausgeflogen.{p}Auf dem Heimweg bin ich{n}dann ohnmächtig{n}geworden..."
+f522-0018 cdc7a325cb30bcd3 Und...?
+f522-0019 91fc9f44d2dad5bc Samson{n}"Als ich wieder zu mir kam,{n}war ich hier.{p}Alle anderen wurden 'neu{n}justiert', wie die das{n}nennen.{p}Eine Mischung aus{n}Gehirnwäsche und{n}Gedächtnisverlust.{p}Aber bei mir haben sie{n}gepfuscht, und ich kann{n}mich noch an alles{n}erinnern."
+f522-0020 c9a60d6a89db07a3 Fei{n}"Und was ist mit dem Mann{n}von vorhin...?"
+f522-0021 d2f31125fe98f115 Samson{n}"Ja, der auch.{wait 10} Umsonst{n}gestorben...{wait 5}...{wait 10}{p}Und dabei war er einer{n}meiner wenigen Freunde.{p}So will ich nicht{n}draufgehen.{wait 10} Kennst du den{n}Wachturm hier in der Nähe?{p}Da geh ich durch, dann durch{n}den Block der zweiten{n}Klasse,{p}schleich mich in den{n}Marinehafen und sag Solaris{n}auf Nimmerwiedersehen."
+f522-0022 415033e7a3f2d8b7 Fei{n}"Kannst du das denn?"
+f522-0023 ff44db50cfdd2d01 Samson{n}"Klar, ich hab ja 'nen{n}Pass.{wait 10} Die lassen mich am{n}Marinehafen arbeiten.{p}Raus darf ich eigentlich{n}nur zu meiner Schicht, aber{n}den kleinen Haken hab ich{n}'gelöst'.{p}Hey,{wait 10} warum kommst du nicht{n}mit?{p}Bei deiner Kraft{n}kann nichts schiefgehen!"{n}    Ja, klar{n}    Nee, lieber nicht
+f522-0024 d8283b0e9361951e So gefällt mir das!{wait 10} Nimm{n}das hier mit.
+f522-0025 75fba4ea00bb7a5f ...Was ist das?
+f522-0031 e453422baf3f4d2a Samson{n}"Echt?{wait 10}{p}Na, ich zwing dich nicht,{n}es ist schon ziemlich{n}riskant.{p}Aber wenn du's dir anders{n}überlegst, sprich mich{n}an."
+f523-0000 16a1ae301f86b7f3 Hier wird nicht{n}aufgewiegelt...{wait 10} Einfach{n}nur arbeiten,{wait 10} essen{wait 10} und{n}schlafen.{wait 10}{p}Wenn du immer schön so{n}weitermachst, bleibst du{n}am Leben...{p}Beschwert sich einer, wird{n}unsere ganze Einheit{n}gleich mitbestraft.{wait 10}{p}Das heißt, wir werden alle{n}'neu justiert'.{wait 10} Und dann{n}kommst du nie mehr zurück.
+f524-0002 af079a5450ade1ca Elly{n}"Fei, du bist so{n}leichtsinnig.{p}Wenn du in die Basis{n}eindringen willst, musst{n}du unauffällig sein."
+f524-0003 c5a6b4fcfde5e481 Fei{n}"Tut mir leid...{wait 10} Und wo{n}sind wir jetzt?"
+f524-0004 29c296b1038b1cda Elly{n}"Wir sind hier im 'Block F{n}der dritten Klasse von{n}Solaris'.{p}Es gibt etwa 20 Blöcke, in{n}denen Erdbewohner leben.{p}Wir Solarier haben Einblick{n}in alle persönlichen{n}Daten...{p}Von jedem ist die{n}DNA-Struktur auf{n}molekularer Ebene{n}verzeichnet.{p}Und sogar die Klasse...{wait 10}{n}Weißt du, wie man diese{n}Bürger nennt?"
+f524-0006 88ebd44ca1c9f180 Elly{n}"'Arbeitsbienen'.{wait 10} Das{n}kommt von der Form ihrer{n}Wohnblöcke.{p}Diese Menschen leisten die{n}Handarbeit, ohne die der{n}Kern von Solaris nicht{n}bestehen könnte.{p}Vor langer Zeit war ich{n}mal auf einer Exkursion{n}hier.{p}Ich weiß noch, wie ich{n}dachte, dass ihr Leben{n}nichts mit mir zu tun hat.{p}Ich hätte nie gedacht,{n}dass ich einmal so hier{n}landen würde..."
+f524-0007 33a0648c8a2bde7e Fei{n}"Das heißt, du müsstest{n}dich hier auskennen,{n}Elly."
+f524-0008 2c527a0c338f2184 Elly{n}"So ungefähr.{wait 10} Erst mal{n}müssen wir hier raus..."
+f524-0009 7b320296f75fedc2 Fei{n}"Ach ja, wo ist Doc?"
+f524-0010 6930cb6780787994 Elly{n}"Er hat eine andere Kapsel{n}genommen, um dich zu{n}suchen...{p}Vielleicht ist er in einem{n}anderen Block gelandet."
+f524-0011 eeb5d65bd4af8d4a Fei{n}"Verdammt...{wait 10} Jetzt sind{n}wir alle verstreut."
+f524-0012 e8e8da5b1d7866c2 Elly{n}"Um Citan mache ich mir{n}keine Sorgen.{wait 10}{p}Er kennt diese Stadt{n}besser als ich."
+f524-0013 e4e66a258486fc9f Fei{n}"Ob Bart und die anderen{n}es geschafft haben?"
+f524-0014 c750e7a7527d5d33 Elly{n}"Jessie ist bei ihnen, da{n}dürfte nichts passieren."
+f524-0015 269b07f5ae3a6433 Fei{n}"Das hoffe ich..."
+f524-0016 25a3743d2bcc2d97 Elly{n}"Jedenfalls, gehen wir{n}weiter."
+f525-0000 2d6a4f9d6fef5776 Citan{n}"Mit diesem Schalter{n}kommen wir wahrscheinlich{n}hinein..."
+f525-0001 f289356e12cc7a15 Zum Aktivieren des Vac-Sys{n}ist eine Karte nötig...{wait 10}{n}Bitte Karte einführen.
+f525-0002 caf8472369ee3a08 Citan{n}"...{wait 5}...Nichts zu machen.{wait 10}{n}Was tun wir jetzt...?"
+f525-0003 99085f4329ee337d Fei{n}"Was wir jetzt tun??{n}Hattest du denn keinen{n}Plan?"
+f525-0004 2a3aa16c673c8fbc Citan{n}"Nein, leider nicht...{wait 10} Ich{n}dachte, uns würde schon{n}etwas einfallen."
+f525-0007 35b58fb55974bbf5 Citan{n}"Ach, Elly, du bist es!"
+f525-0008 ff9b8740abe79f00 Fei{n}"Elly!? Was machst du denn{n}hier?"
+f525-0009 d1f31c9e67abf293 Elly{n}"Na ja...{wait 10} danach, als ich{n}weinte, kam meine Mutter{n}zu mir und sagte...{p}'Geh mit ihnen'..."
+f525-0010 84b2b5b11d8ddd83 Elly{n}"Vater,{wait 10}{n}Mutter..."
+f525-0012 37e7d01ee6c83ad3 Citan{n}"...Das 'Ministerium'...{wait 5}{n}...{wait 5}"
+f525-0013 8d0bb609e08568db Elly{n}"'Ministerium'!?{wait 10} Vater hat{n}das auch gesagt!!{wait 10} Was ist{n}dieses 'Ministerium'?"
+f525-0014 516061eb572b5134 Citan{n}"...{wait 5}Du wirst es noch{n}erfahren."
+f525-0015 22bb55f0306f4df0 Fei{n}"Gehen wir zurück!{wait 10} Wir{n}müssen ihn retten!"
+f525-0016 4462e341b0a7a1d9 Elly{n}"Das geht nicht!{wait 10} Wenn du{n}jetzt gehst, schnappen sie{n}dich auch noch.{p}Meinen Eltern passiert{n}nichts. Ihre militärische{n}Laufbahn müsste sie{n}schützen.{p}...Notfalls stelle ich{n}mich, wenn alle gerettet{n}sind, und damit ist die{n}Sache erledigt."
+f525-0018 76e781c4609ee0cd Elly{n}"Gehen wir.{p}Während wir hier reden,{n}könnte ihnen etwas{n}zustoßen."
+f525-0019 976d05a72912e6e6 Citan{n}"Ich mache mir Sorgen um{n}Ellys Familie, aber...{p}ihr Vater hat sein Leben{n}riskiert, um uns diese{n}Karte zu beschaffen. Wir{n}müssen weiter!"
+f525-0020 8d738273d108b56c Ja!
+f525-0021 eb0681abc52d992c Citan{n}"Aber durch so einen{n}Dreck? Verschont mich.{p}Was gäbe ich jetzt nicht{n}für meine alte Badewanne!{n}Geht es dir nicht auch so,{n}Fei?"
+f525-0023 c4f449bbfbc4ff08 Fei{n}"Okay, los geht's!"
+f526-0000 0ee109825d877c72 Fei{n}"Bringen wir das hier{n}hinter uns und gehen{n}weiter!"
+f526-0001 6d098cc2e401e274 Was machen Sie da!?{wait 10} Sie{n}haben Befehl, sich{n}zurückzuziehen!!
+f527-0000 7b9eed08fc08c23a Fei{n}"Was habt ihr mit mir{n}vor...?"
+f527-0001 906de625c39eb454 Wie ich es mir dachte.{n}Du weißt gar nichts...!
+f527-0002 d770696f824c0b60 Fei{n}"Doc!! {wait 10}Citan, wieso bist{n}du hier!?"
+f527-0003 33ff1678466009e3 Citan{n}"Ich habe Bart bei der{n}Weihe auf der Birdvision{n}gesehen."
+f527-0004 58aa560bcfde19ff Fei{n}"Das hast du auch gesehen,{n}Doc?"
+f527-0005 9976de7f110c2c62 Citan{n}"Ja.{wait 10} Aber euch beide habe{n}ich nicht gesehen.{p}Kurz darauf hörte ich, auf{n}der 2. Ebene am{n}Arbot-Platz sei ein{n}Eindringling.{p}Ich vermutete, dass du das{n}warst, also habe ich hier{n}gewartet.{p}Danach habe ich nichts{n}mehr davon gehört, dass{n}Eindringlinge gefasst{n}worden wären."
+f527-0006 596ecc0c60f97a85 Fei{n}"Woher wusstest du, dass{n}ich hierherkommen würde?"
+f527-0007 0980a6267c5a23c8 Citan{n}"In den Palast schleicht{n}man sich am besten durch{n}den Müllschacht.{p}Und um wieder auf die 3.{n}Ebene zu gelangen, muss{n}man durch diesen Wachturm.{p}Ich frage mich schon die{n}ganze Zeit{wait 5}...{wait 5}{p}Könntest du nicht{n}vielleicht ein klein wenig{n}unauffälliger sein?{p}Wenn man in feindliches{n}Gebiet eindringt, ist{n}Heimlichkeit das oberste{n}Gebot.{p}Bei dem Wirbel, den du{n}veranstaltet hast, wären{n}ja selbst Tote{n}aufgewacht."
+f527-0008 d15964daec43620b Fei{n}"Na ja, eigentlich wollte{n}ich ja unauffällig{n}sein..."
+f527-0009 aed863b91f04e274 Citan{n}"Übrigens, was ist mit{n}Elly?{wait 10} War sie nicht bei{n}dir?"
+f527-0010 cb936b8aa0a5f95d Fei{n}"Elly...{wait 10} Sie ist wieder{n}nach Hause gegangen.{p}Eigentlich sollte sie mit{n}uns Erdbewohnern gar{n}nichts zu tun haben.{p}Sie hat doch so wunderbare{n}Eltern..."
+f527-0011 34388a43339f7708 Citan{n}"Verstehe...{wait 10}{p}Ja. Vielleicht ist es so{n}besser für sie. Dann gehen{n}wir jetzt zum{n}Müllschacht."
+f527-0013 fef07315e176bcde Citan{n}"So, Fei,{wait 10} bleib ganz dicht{n}bei mir.{p}Dann erfasst es dich{n}nicht."
+f527-0015 69195138b3537182 Fei{n}"Doc, warte mal. Wie{n}kommst du hier durch?{p}Elly hat gesagt, dass nur{n}Bürger erster Klasse und{n}Militärangehörige{n}durchgelassen werden...?"
+f527-0016 de53849b3bf83ad8 Citan{n}"Äh!?{wait 20} Nun{wait 10}...{wait 10} das ist...{p}V-{wait 10}vermutlich hat man meine{n}ID aus meiner Militärzeit{n}nie gelöscht,{p}und sie ist noch immer in{n}der Datenbank gespeichert."
+f527-0017 dcdf8838d88d582c Tja, bei Solaris{n}kontrolliert man aber auch{n}schlampig...{wait 10}{n}Hahaha...
+f528-0000 b72d2c4288df3d68 Hey, du!!{wait 10} Bist du nicht{n}der von der Weihe...?
+f528-0002 eeec6698b83a35d3 Du bist verhaftet!{wait 10} Los, da{n}durch die Tür!!
+f528-0003 e2661de4b2e8d572 Hey!{wait 10} Wieso kommst du da{n}raus!?{wait 10} Komm hierher!
+f528-0004 403658def2ab310a Elly{n}"Ich bin Leutnant der{n}kaiserlichen{n}Spezialeinheit,{wait 10}{p}Elhaym Van Houten.{p}Ich habe soeben die{n}Sonderaushebung auf der{n}Ebene der dritten Klasse{n}abgeschlossen.{p}Nun bringe ich diesen{n}Erdbewohner zurück zum{n}Hauptquartier.{wait 10} Haben Sie{n}damit ein Problem?"
+f528-0005 e87ff9c5c61cecd5 (G-Gebler!?)
+f528-0006 53ad1fc6440fc36e N-{wait 5}nein,{wait 5} kein Problem...{wait 10}{n}Bitte, gehen Sie weiter.
+f528-0007 a12ba02640998abd Bitte, gehen Sie weiter.
+f528-0008 3b9a038ba03e057c FRAU
+f528-0009 849e5241494c386c FRAU2
+f528-0010 84a1b841494f1b95 FRAU3
+f528-0011 84a51e414951febe FRAU4
+f528-0012 84a884414954e1e7 FRAU5
+f528-0014 6fd82b636a5056c2 Geht's zurück auf die{n}Ebene der dritten Klasse?{wait 10}{p}Gute Arbeit.{wait 10} Das ist{n}sicher anstrengend.
+f528-0015 8d3d385497b0036c Viel zu tun?
+f528-0016 a34191d0b14f7cbf Sie haben wirklich Mumm,{n}in ein Gebiet voller{n}Barbaren zu gehen...{wait 10}{p}Das kann nur jemand von{n}Gebler.
+f528-0017 48758fdf4646a3a8 Ja, ja...{wait 10} Oh, hier ist ein{n}Fehler.{wait 10} Bitte versuchen{n}Sie es noch einmal.{done 60}
+f528-0018 ebe001fce91270a2 Schon wieder.{wait 10} Genau{n}deshalb hasse ich{n}Behörden...{done 60}
+f528-0020 74882b4de2ac0548 Das ist das Problem mit{n}den Behörden{n}...grummel... grummel...
+f528-0022 0f3f2fecb5089223 Die Zerstörung des Tores{n}war also der Wille des{n}Kaisers.{wait 10} Da bin ich aber{n}erleichtert.
+f528-0024 72d2f486c7df3521 Die hinter Ihnen ist von{n}Gebler?{wait 10} Die Lämmer sollen{n}das Tor zerstört haben...{p}Ist alles in Ordnung?{n}    Alles in Ordnung{n}    Schwer zu sagen
+f528-0025 4566c89648ca2929 Puh, da bin ich{n}erleichtert.
+f528-0026 422e09d44246964a Wie?{wait 10} Na, na, machen Sie{n}keine Witze.{wait 10} Das ist{n}unmöglich!
+f529-0001 0c31ea34c67856ec Elly{n}"Entschuldige... Hast du{n}was gesagt?"
+f529-0002 1e315d78b4e4d5fe Fei{n}"'Hast du was gesagt?'?{wait 10}{n}Geht's dir gut?{wait 10} Du träumst{n}ja.{p}Du bist mit den Gedanken{n}ganz woanders."
+f529-0003 95da72d1d8699f5f Elly{n}"T-{wait 5}tut mir leid.{wait 5} Ich hab{n}nur nachgedacht.{wait 5} Und die{n}Menge ist so laut."
+f529-0005 482f28b35cb08bb4 Elly{n}"...Fei,{wait 20} Fei?{wait 10} Was ist denn{n}mit dir los?"
+f529-0006 0e65e3caa036699c Fei{n}"Äh, es ist...{wait 10} nichts...{wait 10}{n}Aber dieser Krelian...{wait 10}{p}Ich hab das Gefühl...{wait 10} dass{n}ich ihm schon mal begegnet{n}bin..."
+f529-0007 f3616533f5d9fe2b Elly{n}"Verstehst du das?{wait 10} Soll{n}ich übersetzen?"
+f529-0008 b43f3540fb0fe60b Fei{n}"Ja, bitte."
+f529-0010 0f72ee4877c195ce {speed 255}                              {n} {n}           B-Bart!            {n} {done 20}
+f529-0011 d41320edb95768c7 Argh!
+f529-0012 1a5c84a81a5c7cba Elly{n}(Schrei nicht so!{p}Was, wenn sie merken, dass{n}du ein Erdbewohner bist?)
+f529-0013 6d0f2b26717ce8f5 Fei{n}(Tut mir leid, das musste{n}raus.{wait 10} Man hat sie{n}geschnappt!{p}Verdammt...{wait 10} Gehen wir!{wait 10} Wir{n}müssen ihnen helfen...{wait 5}...{wait 5})
+f529-0014 c5740785164d0080 Elly{n}(Warte!{wait 10} Er redet noch...)
+f529-0015 aa44e51616c36270 Elly{n}('{slow 1}Um unsere Vorfahren{n}wiederzubeleben, die Gazel{n}von einst...{p}werden übermorgen{wait 10} diese{n}Erdbewohner{wait 10} im{n}Soylent-System{n}beseitigt'.)
+f529-0016 2b00b47fe5f4edca Fei{n}(Die Gazel wiederbeleben?{wait 10}{n}Soylent-System?{wait 10} Was soll{n}das sein?)
+f529-0017 18354811bbf5a033 Elly ('Gazel' sind die{n}reinblütigen Solarier...{wait 10}{n}Das Wort bezeichnet die{n}Bürger erster Klasse.{p}...Aber in diesem Fall ist{n}wohl 'das{n}Gazel-Ministerium' gemeint.{p}Vor langer Zeit haben die{n}Mitglieder des{n}Gazel-Ministeriums ihre{p}fleischlichen Körper{n}verloren, um das Volk von{n}Solaris zu schützen.{p}Das Soylent-System soll ein{n}wichtiges Versorgungssystem{n}für Solaris sein, aber viel{n}mehr weiß ich auch nicht.{p}Jedenfalls ist das{n}wahrscheinlich ein Vorwand{n}für irgendein{n}Experiment...)
+f529-0018 7875954c9e0b4ff1 Fei{n}"Schreib mir nicht vor,{n}was ich tun soll!{wait 10}{p}Ich gehe!{wait 10} Die Typen halten{n}mich nicht auf."
+f529-0019 9dd8afab71f77d88 Elly{n}"Deshalb hab ich ja{n}gesagt, warte!{p}Wir wissen nicht, was da{n}drüben los ist.{p}Wenn wir einfach{n}drauflosstürmen, tappen{n}wir vielleicht in dieselbe{n}Falle!{p}Der Palast ist in{n}Alarmbereitschaft, also{n}müssen wir erst{n}nachforschen...{wait 10}{p}Wir wissen ja nicht mal,{n}wo sie gefangen gehalten{n}werden.{p}Wir haben noch 2 Tage. Es{n}gibt bestimmt einen Weg,{n}ihnen zu helfen.{wait 10} Wir{n}müssen ihn nur finden."
+f529-0020 2b77e7427e3c787c Fei{n}"Woher weißt du, dass wir{n}ganze zwei Tage haben?{p}Und wenn sie es sich{n}anders überlegen und schon{n}morgen...{p}Ich meine, das könnte doch{n}sein, oder?"
+f529-0021 07df895199a3fc31 Elly{n}"Vielleicht...{wait 10} Aber daran{n}können wir nichts ändern,{n}oder?{p}Citan war nicht dabei,{wait 10}{n}also sieht er sich die{n}Übertragung bestimmt{n}gerade irgendwo an.{p}Zuerst müssen wir ihn{n}finden. Er kennt den{n}Aufbau des Stadtkerns{n}besser als ich.{p}Also lass uns nichts{n}Unüberlegtes tun, {wait 10}okay?"
+f529-0022 75a31687470c5706 Fei{n}"Wo steckt er nur?{wait 10} Wir{n}brauchen ihn!"
+f529-0023 6881891102854f10 Elly{n}"Woher soll ich das{n}wissen?"
+f529-0024 e2c83e0a72e0b148 Fei{n}"Sei nicht so schnippisch.{wait 10}{n}Du hast dir ja überhaupt{n}nichts überlegt!"
+f529-0025 05c86a0d22091613 Elly{n}"Ich sage nur, dass wir{n}vorsichtig sein müssen!"
+f529-0026 1dbbcca71c097597 Aber!{done 20}
+f529-0027 729c327131f2dd8a Was denn!{done 20}
+f529-0028 4bca839c621e5d4c Hey, was ist da los?
+f529-0029 adfc8e0710e41b5d Fei{n}"Da!{wait 10} Man hat uns{n}entdeckt!"
+f529-0030 945662b45d100b6e Elly{n}"Das kommt davon, dass du{n}ständig so laut wirst!"
+f529-0031 e032f568f7b1fa0c Elly{n}"Hier lang!!"{done 10}
+f529-0033 44e686d2010dd25d ...Stadtalarm!!{wait 10}{n}...2 Verdächtige geortet!{wait 10}{n}...Sicherheitswürfel{n}sofort entsenden!!{done 30}
+f530-0002 6541a54470236b07 Ich kann mich nie{n}entscheiden, ich weiß{n}nicht, was ich kaufen{n}soll.{wait 10}{p}Stören Sie mich nicht.
+f530-0003 2744b52ecf6bce29 Was? Es gibt keine{n}Pogoschuhe vom{n}Imperial-Modell mehr?{p}Dabei will ich sie doch so{n}sehr!
+f530-0004 dbb98ae2dbce9e4c Tut mir leid, mein Herr.{n}Wir haben gerade das{n}letzte Paar verkauft.{wait 10}
+f530-0005 e881d18188bfab15 Uaaaaah!!
+f530-0006 98d6c54d48419a9c Wow, das{n}Imperial-Modell...{done 30}
+f530-0007 f954ed2fe8f7ae54 Ich will auch das{n}Imperial-Modell!!
+f530-0008 bcad9322243c1179 Der Service in Solaris ist{n}toll.{p}Egal, wie groß etwas ist,{n}es ist immer schon da,{n}wenn man nach Hause kommt.
+f530-0009 8ecd69156a85a7cc Dieses 'Imperial-Modell'{n}ist echt schick!
+f530-0010 93d3a849327bb442 Fei{n}"Steht da nicht{n}'Imperfekt-Modell'?"
+f530-0011 b5511a37db25890c Hm?{wait 10} Oh, tatsächlich! Das{n}muss eine Fälschung sein!
+f530-0012 96e01e3f52cfbbd1 Es gibt jetzt so viele{n}Imperial-Modelle.{wait 10} Die sind{n}limitiert, da muss ich{n}einfach zuschlagen!
+f530-0013 d8d806427b9cd5e9 Wow, du hast mir den{n}Battling-Metall-Gear{n}gekauft!!{wait 10}{p}Wenn ich groß bin, geh ich{n}auch zu Gebler!
+f530-0014 49a6f526a3634114 Juhu, damit mach ich die{n}Lämmer platt!!
+f530-0015 271a6f118b9bd7b5 Mein Sohn hat mir so lange{n}in den Ohren gelegen,{p}bis ich ihm einen{n}Hybrid-Metall-Gear gekauft{n}habe.{p}Ich wäre ja so stolz, wenn{n}er später mal zu Gebler{n}geht.
+f530-0017 321d7fc24421a634 Hmm, was nehm ich bloß...{wait 10}{n}Was meinst du?{n}    Wie wär's hiermit?{n}    Wie wär's damit?
+f530-0018 a13241e164ccc989 Findest du?{wait 10} Na ja, du{n}stehst ja auch auf{n}komische Klamotten,{n}also...{p}Dann nehm ich das da!
+f530-0019 5ecb1ed6cbfc3351 Hmmm, wirklich?{wait 10} Jetzt weiß{n}ich noch weniger, was ich{n}will...
+f530-0020 58a241d934c79c89 Welches?
+f530-0022 bb4814a1a7977b3e Hier ist Ticketmeister.{p}Was suchen Sie?{n}    {speed 255}Tickets{n}    An- und Verkauf{n}    Nichts
+f530-0023 da2a45ac7ca36416 Zusatzkonzert von DK1200!{wait 10}{n}In der Kaiserhalle.
+f530-0024 fa3bea36a5de32c4 Die VIP-Plätze für die{n}Weihe sind alle{n}ausverkauft.{wait 10}{p}Bitte genießen Sie sie im{n}Homevision.
+f530-0025 2278c8f437929df0 Suche Pogoschuhe,{n}Imperial-Modell, und zahle{n}bis zum Fünffachen des{n}normalen Preises!
+f530-0026 780a0cc8b2388536 Wir verschenken Tickets{n}für die Weihe.{wait 10} Kommen Sie{n}bitte in Raum 21 im Etren{n}Court.
+f530-0027 44d873160a856495 ...{wait 10}{n}Das hab ich doch schon mal{n}irgendwo gesehen...
+f531-0001 0663b539a11d1ca1 Ich hätte gern echte{n}Pflanzen...
+f531-0002 e7a8cd05ee36beac Echte Pflanzen kann man{n}nur als Bürger erster{n}Klasse kaufen.{wait 10} ...seufz...{n}Ich bin so neidisch.
+f531-0004 fee072c6ea589553 (Ich wollte doch eine{n}DK1200-Puppe...)
+f531-0006 4a809d53257deb4d Dieser kaiserliche{n}Metall-Gear, den Papa mir{n}gekauft hat, ist so cool!{p}Der fliegt in echt!!{wait 10} 'Weg{n}mit den Lämmern!!'{wait 10} Wow!
+f532-0001 454c1d2545cf6735 Nicht mal die moderne{n}Wissenschaft von Solaris{n}kann das Altern aufhalten.{wait 10}{p}Aber die Mächtigen sollen{n}es ja überwunden haben...{p}Die haben doch schon{n}großartige Nachkommen, was{n}wollen sie denn noch?{wait 10}{n}Findet ihr nicht?
+f532-0003 0432b91d7eec81dc Na, wie war die Weihe?{wait 10} Von{n}den VIP-Plätzen aus war{n}sie bestimmt noch viel{n}schöner.
+f532-0004 effa28d2727cc732 Nanu?{wait 10} Ihr seid doch die{n}jungen Leute, denen ich{n}die Tickets gegeben habe!{wait 10}{p}Ihr seid noch hier? Ihr{n}verpasst ja die Weihe!
+f532-0005 23a825c79b7be552 Ich wollte den Kaiser{n}sehen und hab mir den{n}Rücken verrenkt...{wait 10}{p}Die können fast alles{n}heilen, nur keinen{n}kaputten Rücken.{p}Und das nach allem, was{n}ich für die Tickets{n}durchgemacht habe...
+f532-0006 c7884bfd92fba32f Hey, ihr jungen Leute.{wait 10} Braucht{n}ihr Tickets für die Weihe?{p}Junge Leute wie ihr sollten{n}sie sich unbedingt ansehen!{n}    Ja, bitte{n}    Nein, danke
+f532-0007 a4640d701ff81313 {speed 255}Tickets für die Weihe{n}erhalten.{done 60}
+f532-0008 865c45687f21bea5 Vergesst das Geld. Beeilt{n}euch nur, sonst verpasst{n}ihr sie.{wait 10} Ich sehe sie mir{n}im Homevision an.
+f532-0009 8ac5f8b5795c55fb Komische Kinder...{wait 10} Nehmt{n}sie lieber, bevor ich's{n}mir anders überlege.{wait 10}
+f533-0001 84243834bd25d1d8  Eins,{wait 5} zwei,{wait 5} eins,{wait 5} zwei!!{wait 15}{n}...Ich übe gerade Tanzen,{n}stör mich nicht!!
+f533-0003 2d7b6cfe19bae143  Eins,{wait 5} zwei,{wait 5} eins,{wait 5} zwei!!{done 30}
+f533-0006 358a3479dc8af9fd  Eins,{wait 5} zwei,{wait 5} drei,{wait 5} vier!!{done 30}
+f534-0001 7b0840b3a5aef8d1 Speichern Sie doch an dem{n}Speicherwürfel da.{p}Wenn Sie Ihre Daten{n}regelmäßig ans Zentrale{n}Kontrollamt schicken,{p}können Sie ganz beruhigt{n}sein.{p}Die sollen mancherorts{n}einfach auf dem Boden{n}herumliegen, um Daten zu{n}sammeln.
+f537-0002 ae19d7513a7c192e Bart{n}"In einer großen Gruppe ist{n}es zu gefährlich.{wait 10} Wir nehmen{n}getrennte Wege."
+f537-0003 0426fa163a189adb Citan{n}"Gut."
+f537-0004 8e5b689e6fc20196 Hammer{n}"Keine Sorge, im{n}Infosammeln bin ich gut!"
+f537-0005 d36083b5aa3960ed Rico{n}"Du guckst doch nur gern zu,{n}wenn's anderen dreckig{n}geht!!{wait 10} Du bist bloß im Weg."
+f537-0006 4b741f9f168021c6 Hammer{n}"Verzeih mir...!!{wait 10}{n}Tut mir leid!!"
+f537-0008 c9d9d450d28f3220 Maria{n}"Ja,{wait 10}{n}was ist denn?"
+f537-0009 d2024df708ff073a Citan{n}"Das Chaos, das {name 19}{n}beim Durchbrechen des Tores{n}angerichtet hat,{p}hat sich fast gelegt.{p}Du und alle anderen müsst{n}weg sein, bevor das{n}Ortungssystem des Feindes{n}wieder anspringt.{p}Um den Rest kümmern wir{n}uns."
+f537-0010 73e09fa01ff7dc09 Maria{n}"Okay, {wait 10}{n}passt auf euch auf."
+f537-0011 a11e00ae6f7b6b5f Fei{n}"Als stünde die Welt auf{n}dem Kopf, richtig{n}unheimlich."
+f537-0012 ff9f2bf76cd26437 Elly{n}"Die Schwerkraft von{n}Solaris ist genau{p}umgekehrt wie auf der{n}Erde.{p}Für Erklärungen ist keine{n}Zeit, du gewöhnst dich{n}schon dran.{p}Für uns ist es auf der{n}Erdoberfläche anfangs auch{n}unangenehm."
+f537-0013 c7e2bad80ff05cc7 Fei{n}"Hey, was ist das?"
+f537-0014 d4a97c21443f57ee Elly{n}"Das sieht nach einem Lager{n}oder einer Art{n}Verteilzentrum aus.{p}Ich bin mir nicht sicher,{n}aber...{p}...wahrscheinlich{n}verschickt man von hier aus{n}überschüssige Vorräte,{p}Materialien und Treibstoff,{n}die auf der Erdoberfläche{n}gesammelt wurden.{p}Das sind die Technologien{n}und Waren, die ihr{n}Erdbewohner vom 'Ethos'{n}bekommt..."
+f537-0015 a4c5dd2aa35ed8ce Citan{n}"Sammeln wir doch erst{n}einmal ein paar{n}Informationen..."
+f537-0016 9d2a1577c926850a Fei{n}"Ist das ein Container von{n}dem Transportsystem, von{n}dem Elly gesprochen hat?"
+f537-0017 6df85a730ddce1ff Elly{n}"Na ja... ich weiß nicht{n}genau.{wait 10}{p}Aber ich glaube, das hab{n}ich schon mal gesehen..."
+f537-0018 d753d736b73d9fe7 Fei{n}"Sollen wir...{wait 5} ...{wait 10}mal{n}nachsehen?"
+f537-0019 dc6d10ed7d02f1a7 Elly{n}"Was redest du da? Dafür{n}haben wir keine Zeit.{p}Wir müssen hier schnell{n}weg."
+f537-0020 3a2205213cbab24a Fei{n}"Habt ihr nicht gesagt,{n}wir müssen Informationen{n}sammeln?{p}Mit diesem Ding könnten{n}wir uns bestimmt{n}reinschleichen."
+f537-0021 c9c88b4f9686f63f Uaah!!{done 30}
+f538-0001 8c8baa5af1db7e34 Elly!?{wait 10}{n}Elly, bist du das?
+f538-0002 f3d6399591df90fc Mutter!
+f538-0003 c46a6e87e9a951e3 Ellys Mutter Medena{n}"Du...{wait 10} Bin ich froh...{wait 10}{n}dass dir nichts passiert{n}ist..."
+f538-0004 5fae22dcc52e7451 Medena{n}"Das Militär hat mir{n}gesagt, du wärst im{n}Einsatz verschollen..."
+f538-0005 0baaa9e866a1c191 Elly{n}"Nein, Mutter, das stimmt{n}nicht.{wait 10} Sieh doch, ich{n}lebe!"
+f538-0006 694735079d18db7c Elly{n}"Mutter,{wait 10}{n}wo ist Vater?"
+f538-0007 f1747e6cd1980988 Medena{n}"Er ist noch im Palast.{n}Ich denke, er kommt bald{n}nach Hause..."
+f538-0009 4b39e490404fc965 Medena{n}"Elly, wer ist das?"
+f538-0010 64238842f35ae324 Elly{n}"Was?{wait 10} Ah{wait 5}...{wait 10} Ähm, {wait 10}er ist{n}von der Spezialeinheit,{p}genau wie ich. Er war{n}Bürger dritter Klasse und{n}wurde erst vor Kurzem{n}befördert.{p}Nur dank ihm konnte ich{n}zurückkehren."
+f538-0012 5f67e4d56ee64af0 Fei{n}"Was?{wait 10} Äh...{wait 10} nein...{wait 10} ich{n}meine..."
+f538-0013 84995750167a4569 Medena{n}"Verstehe. Deshalb ist er{n}wohl wie ein Erdbewohner{n}angezogen.{p}Aber {wait 10}warum trägt er keine{n}Uniform der Spezialeinheit{n}so wie du, Elly?"
+f538-0014 4de613ad839830c6 Elly{n}"T-tut mir leid, Mutter.{wait 5}{n}Ich muss sofort einen{n}Bericht abgeben, {wait 10}also..."
+f538-0015 519bb4b66f1d7704 Elly{n}"Fei, komm mit."
+f538-0016 713b5ef65f82f8c7 Erich{n}"Elly...{wait 10}{n}Nimm das..."
+f538-0017 2e3b4b50eda11e3d {speed 255}Militärkarte erhalten.{done 60}
+f538-0018 d5b87aa43e257118 Elly{n}"...Vater?"
+f538-0019 6c911b5d34b0a591 Erich{n}"Mensch zu sein bedeutet,{n}seinen eigenen Lebensweg{n}wählen zu können..."
+f538-0020 c1e116a676ba3ee4 Elly{n}"...Vater."
+f538-0021 b5ca6301c4cef037 Erich{n}"Sieht aus, als wäre die{n}Militärpolizei da..."
+f538-0022 c999052fd8f8797c Erich{n}"Die Kaiserliche Garde?{wait 10}{p}Warum sind Sie hier und{n}nicht die{n}Militärpolizei...?"
+f538-0024 9bbdd03c01737b85 Erich{n}"Was tun Sie da?{wait 10} Der{n}Eindringling ist geflohen.{p}Meine Tochter hat damit{n}nichts zu tun!"
+f538-0025 7cb17c30af268f1b Bedaure, Lord Erich.{wait 10}{n}Übergeben Sie uns Ihre{n}Tochter.{wait 10} Befehl von Lord{n}Krelian.
+f538-0026 46857eccccecfe0f Erich{n}"Lord Krelian?{wait 10} Was will er{n}von meiner Tochter...{wait 30} Was?{p}Soll das heißen...{wait 10} für die{n}Gazel...!"
+f538-0027 56a03d28705535f3 Das brauchen Sie nicht zu{n}wissen.
+f538-0028 79080d46e369140d Nehmt sie mit!
+f538-0029 ccff9ce8e03da314 Erich{n}"Lassen Sie meine Tochter{n}in Ruhe!{wait 10} Sonst!"
+f538-0030 71a7b3a1b43c7f22 Elly{n}"Vater!?"{wait 10}
+f538-0031 9ea94bc6fc263ac9 W-{wait 10}was!?{wait 10}{n}Lord Erich!{wait 10} Haben Sie den{n}Verstand verloren?
+f538-0032 001899e0a072a269 Erich{n}"Ich bin völlig klar im{n}Kopf!{wait 10} Lassen Sie sie in{n}Ruhe!"
+f538-0033 59ea1379993ef060 Lord Krelians Befehle sind{n}Befehle des Kaisers.{p}Ist Ihnen klar, was mit{n}Ihrem Rang geschieht, wenn{n}Sie diesen Befehl{n}verweigern?{p}Man wird Sie zum Bürger{n}dritter Klasse{n}degradieren!
+f538-0034 917feb1828f645d2 Erich{n}"Das weiß ich.{p}Aber selbst auf Lord{n}Krelians Befehl lasse ich{n}nicht zu,{p}dass meine Tochter zum{n}Versuchsobjekt der Gazel{n}wird.{p}Elly,{wait 10} geh! Ich kümmere{n}mich hier drum!"
+f538-0036 91ff2dfd3de798a9 Erich{n}"Mach dir um mich keine{n}Sorgen.{wait 10} Geh und hilf Fei."
+f538-0037 7a0c9faccd0207a2 Elly{n}"Vater..."
+f538-0038 61d46cae8278c089 Medena{n}"Ach, Elly...{wait 10} Was machst{n}du denn im Zimmer deines{n}Vaters?{p}Weißt du nicht mehr, wie{n}wütend er letztes Mal war?{n}Was soll ich nur mit dir{n}machen..."
+f539-0000 636377903f291427 Es ist lange her, dass die{n}ganze Familie beisammen{n}war.
+f539-0001 a35df6c4b0e785d9 Oh! {wait 10}{n}Fräulein Elly!!{wait 10}{p}Sie leben ja noch!! Ich{n}freue mich so, Sie zu{n}sehen.{p}Ich dachte, Sie wären von{n}uns gegangen... Der Herr{n}wird sich so freuen!{p}Ach ja, der Herr hat ein{n}Geschenk für Sie!
+f539-0002 1a256cc2062074a6  {n} {speed 255}Psychostab erhalten!!{done 60}{n} 
+f539-0003 16d2adcda6b4761c Bitte geben Sie gut darauf{n}acht!
+f540-0000 2daeb806fd610ff7 Medena{n}"Elly...{wait 10} Ich bin so{n}glücklich...{wait 10} Lass dich{n}ansehen...{p}Dein Vater hat gesagt, du{n}würdest zurückkommen. Ich{n}hatte die Hoffnung fast{n}schon aufgegeben."
+f540-0001 07b0d10d55fc5d15 Elly{n}"...Mutter."
+f540-0002 48f8eb9cb688e6f1 Medena{n}"Bleibst du eine Weile?{n}Diesmal solltest du dich{n}ausruhen.{p}Dein Vater wird sich so{n}freuen."
+f540-0003 026d025eed8cc7d8 Elly{n}"Ja...{wait 5} ich denke schon."
+f540-0004 4eb1f3b78e550ce8 Medena{n}"Lasst uns etwas Schönes{n}essen.{wait 10} Fei, möchtest du{n}mitessen?{p}Elly lädt nie Freunde zu{n}uns ein.{wait 10} Schön, dass du da{n}bist."
+f540-0005 0e514b744f815fa9 Medena{n}"So,{wait 10} ich gehe einkaufen.{n}Macht es euch inzwischen{n}gemütlich."
+f541-0000 e5be7ea4cdbacc68 Elly{n}"Hier ist es.{p}Wenn wir hiermit durch die{n}Netzwerksicherung des{n}Palasts kommen..."
+f541-0001 e98d3ffdbafbc0a2 Elly{n}"ID...{p}Das Passwort hat{n}wahrscheinlich etwas mit{n}mir zu tun."
+f541-0003 46c4c4800f3e3d3f ＞{wait 10}＞{wait 10}＞{wait 10}{n}Zugriff verweigert. {wait 10}{n}Korrektes Passwort{n}eingeben.
+f541-0004 6675760a5ad48d18 Elly{n}"Das war nichts. Versuchen{n}wir's mal rückwärts...{wait 20}{n}'M {wait 5}Y {wait 5}A {wait 5}H {wait 5}L {wait 5}E'"
+f541-0005 90c8681b4efbb8ab ＞{wait 10}＞{wait 10}＞{wait 10} Willkommen im{n}Solaris-Net...{wait 10}{n}Sie haben 19 ungelesene{n}Nachrichten.
+f541-0006 b7a22d61d5b92567 Elly{n}"Ja!{wait 10} Geschafft!{wait 10} Mal sehen,{n}hier waren wir vorhin,{n}also...{p}Wow, {wait 10}das führt ja bis{n}hierher!"
+f541-0007 5ffdc5b2477b8774 Elly{n}"Fei, wir müssten zu den{n}anderen kommen können,{p}und zwar durch einen{n}Müllschacht auf der Ebene{n}der dritten Klasse!"
+f541-0008 1f2a4dbee337650c Fei{n}"Das heißt, wir gehen{n}wieder dahin zurück, wo{n}wir am Anfang waren."
+f541-0009 f171b0bca5332c35 Elly{n}"Jetzt wissen wir, wo sie{n}sind!{wait 10} Beeilen wir uns!"
+f541-0010 6e9f834e21bdd149 Elly,{n}wo willst du hin?{done 30}
+f541-0011 3f538f2862abe2c7 Elly{n}"Vater!"
+f541-0012 7cdac7bbf79b0561 Ellys Vater Erich{n}"Was machst du da, Elly...?{p}Ich hab dir doch schon mal{n}gesagt, dass du hier nicht{n}reinkommen und dieses Gerät{n}nicht anfassen sollst."
+f541-0014 7d311a0dc3178f06 Erich{n}"Ist da die Wache?{wait 10} Ich{n}bin's, Erich.{p}Hier ist ein Einbrecher{n}eingedrungen,{wait 20} ja, kommen{n}Sie schnell."
+f541-0015 f394a4c4b63ac5dc Elly{n}"Vater...!!{wait 10} Fei ist kein{n}Einbrecher!!"
+f541-0016 613db3dd6142108d Erich{n}"Und was ist er dann?{wait 10} Ein{n}fremder Mann in meinem{n}Zimmer...{wait 10}{p}Ist das etwa kein{n}Einbrecher?"
+f541-0017 1041fd1e21260234 Elly{n}"Das hat seinen Grund...{wait 10}{n}!!"
+f541-0018 ad07cb7bb0f52ea9 Elly{n}"Bitte! Erschieß ihn{n}nicht! Fei will nur seine{n}gefangenen Freunde retten!{p}Es sind auch meine{n}Freunde!"
+f541-0019 cc26a6c428f70d9a Erich{n}"Nein! Auch wenn er dein{n}Freund ist,{p}ich kann nicht über einen{n}Erdbewohner hinwegsehen,{n}der sich in den Palast{n}schleichen will!"
+f541-0020 ba738a736223c9c8 Elly{n}"Na schön.{wait 10} Dann bin ich{n}auch eine Verräterin. Los,{n}erschieß mich doch!"
+f541-0021 b92a9fe428d673b7 Erich{n}"Nein!{wait 10} Du bleibst hier!{p}Und jetzt {wait 10}geh mir aus dem{n}Weg,{wait 10} Elly!!"
+f541-0022 9d1b48f4a86dc68c Elly{n}"Nein!"
+f541-0024 456ff30723058e44 Erich{n}"Du weißt, wie Verräter{n}bestraft werden,{p}selbst wenn sie Bürger{n}erster Klasse sind!{p}Du bist in Sicherheit,{n}wenn wir die Eindringlinge{n}töten, die von uns wissen.{n}{wait 10}Ich habe Angst um dich..."
+f541-0025 6b0d6bc6e2809d4f Elly{n}"Du lügst!{wait 10} Du willst nur{n}nicht in eine Lage kommen,{n}die dir gefährlich wird.{p}Warst du nicht deshalb{n}dagegen, dass ich an die{n}Jugend gehe?{p}Du {wait 10}wolltest nur nicht, dass{n}alle deine eigene Tochter{n}sehen!"
+f541-0026 d32dda062bad860d "Weil ich zur Hälfte eine{n}Erdbewohnerin bin...!"
+f541-0028 62efbe958ea0226b Erich{n}"Glaubst du das etwa immer{n}noch...?{p}Wie kannst du es wagen, so{n}etwas vor deiner Mutter zu{n}sagen...!"
+f541-0029 43bcd1057bdc5a3d Elly{n}"Weil...!"
+f541-0030 03f5a8bc5b6b111d Fei{n}"Hört auf!!{p}Ich will nicht, dass Vater{n}und Tochter sich{n}meinetwegen streiten.{p}Ich mache keinen Ärger{n}mehr. Ich bin aus freien{n}Stücken gekommen.{p}Ich bin ein Eindringling.{n}Wenn ich einfach von hier{n}verschwinde, ist alles{n}gut."
+f541-0032 f132e414a9c07aa4 Fei{n}"Elly, {wait 10}so was solltest du{n}nicht vor deiner Mutter{n}sagen.{p}Ich weiß nicht, was wahr{n}ist, aber sie ist deine{n}Mutter und keine Fremde.{n}Hab ich recht?"
+f541-0034 fe9ddd162177fc00 Fei{n}"Und jetzt lassen Sie mich{n}durch.{p}Ich muss schnell meine{n}Freunde retten.{p}Aber wenn Sie auf mich{n}schießen wollen, werde ich{n}mich mit aller Kraft{n}wehren."
+f541-0035 bfb4fe14160b098a Elly{n}"?{wait 10}{n}Vater...?"
+f541-0036 d0b8435a08c3eb4b Erich{n}"Der Eindringling ist{n}entkommen.{wait 10} Und jetzt{n}verschwinde von hier.{p}Es dauert noch eine Weile,{n}bis die Wachen kommen."
+f541-0038 321bef5b2107437c Erich{n}"Du magst ein Eindringling{n}sein,{p}aber es ist eine Tatsache,{n}dass du meine Tochter{n}beschützt hast.{p}Wenn ich dich erschieße,{n}verliere ich sie."
+f541-0040 cd90cb0ccbd9a1b7 Elly{n}"Lass mich mit Fei{n}gehen...!"
+f541-0041 51c58065806dbba8 Erich{n}"Nein.{wait 10} Ich kann dich nicht{n}gehen lassen."
+f541-0042 81ecda661b45e172 Elly{n}"Aber...!"
+f541-0043 e1dba8e8dd365da3 Fei{n}"Schon gut. Das ist jetzt{n}Sache der Erdbewohner.{p}Wir werden Ihnen keine{n}Umstände mehr machen.{wait 10} Ich{n}gehe allein."
+f541-0045 29c7b02aeba65f77 Fei{n}"Elly, verlass diesmal das{n}Militär.{wait 10} Danke für alles."
+f542-0000 88552ae1a7b7ecbf Elly{n}"Das ist mein Zimmer..."
+f542-0001 e1fd62185ac17522 Elly{n}"Ahh, endlich kann ich mich{n}entspannen."
+f542-0002 4e919ead8b87b112 Fei{n}"Ist das riesig hier!{p}Das ist ja bestimmt größer{n}als das Haus vom{n}Dorfältesten!"
+f542-0003 bc2198be5d4b7b55 Elly{n}"Hihi.{p}Ich bin ganz verschwitzt{n}vom Rennen, ich geh mal{n}duschen."
+f542-0004 9bcf8924abe7f1fe Fei{n}"Du hast ein Badezimmer in{n}deinem Zimmer?"
+f542-0005 03f58aae0dafa5a7 Elly{n}"Das ist doch ganz{n}normal."
+f542-0006 9f77dbbe8a69eb77 ...{wait 10}{n}(Normal ist das nicht...)
+f542-0007 64453294e587d5df Elly{n}"Wie lange willst du mich{n}noch anstarren?"
+f542-0008 88fe5dc8255f0862 Fei{n}"Sag mal, {wait 10}Elly, war das{n}deine Mutter?"
+f542-0009 e038b8cb84bc8913 Elly{n}"Ja."
+f542-0010 1675a093cfcaabda Fei{n}"Oh.{wait 10} Sie ist wirklich eine{n}hübsche Frau."
+f542-0011 015bb8126a73264b Elly{n}"...{wait 10}{n}Ja, das ist sie."
+f542-0012 2b431e4d01ccefa4 Fei{n}"Aber du siehst ihr nicht{n}besonders ähnlich.{p}Kommst du nach deinem{n}Vater?"
+f542-0013 8209c010564477ff Elly{n}"Ist es dir noch nicht{n}aufgefallen?"
+f542-0014 d9f9678fde3ec8e1 Fei{n}"Was meinst du damit?"
+f542-0015 d1e8975329eca88c Elly{n}"Meine Hautfarbe, meine{n}Haare und meine Augen{n}sind...{p}anders als bei normalen{n}Solariern..."
+f542-0016 97f069c8520581fd Fei{n}"Darauf hab ich nie{n}geachtet, also...{wait 10} Echt?"
+f542-0017 8470361ef91d499d Elly{n}"Vor langer Zeit, {wait 10}als ich{n}klein war, hatte ich ein{n}Kindermädchen.{wait 10}{p}Sie war so lieb zu mir.{p}Aber sie war eine{n}Erdbewohnerin. Und Bürger{n}erster Klasse geben sich{n}nur selten mit ihnen ab.{p}Trotzdem wohnte sie bei uns{n}im Haus und kümmerte sich{n}um mich.{wait 10}{p}Sie hatte ihr Kind{n}verloren, als sie noch im{n}Bereich der dritten Klasse{n}lebte...{p}Mein Vater hatte Mitleid{n}und nahm sie unter seinen{n}Schutz.{p}{wait 10}Aber er hat nie jemandem{n}von ihr erzählt..."
+f542-0018 ca97982b08ae8cac Fei{n}"Warum?"
+f542-0019 4fd93f63804b06b8 Elly{n}"Mein Vater machte sich{n}Sorgen wegen meines{n}Aussehens...{p}Er hatte einen Grund{n}dafür.{p}Wahrscheinlich war sie{n}meine richtige{wait 5}...{wait 5}"
+f542-0021 c0ecb80f961b77a4 Elly{n}"Ich lass es lieber...{wait 10} Das{n}willst du bestimmt gar{n}nicht hören...{wait 10}{p}Tut mir leid."
+f542-0022 f9c914c139d83657 Fei{n}"Schon gut..."
+f542-0023 796e6435023104b5 Elly{n}"So, jetzt bist du dran!"
+f542-0024 f13aacd40c6e8c85 Fei{n}"Nein, danke.{wait 10} Für so was{n}hab ich keine Zeit."
+f542-0025 1dbbb6b425496f9c Elly{n}"Du musst dich entspannen.{wait 10}{n}So eine Gelegenheit{n}kriegst du nicht oft.{wait 10}{p}Bitte!"
+f542-0026 d79696742820d2c1 Fei{n}"Na gut, {wait 10}wenn du darauf{n}bestehst!"
+f542-0027 f919b90b8035fed0 Elly{n}"Hättest du nur gleich auf{n}mich gehört."
+f542-0030 795958a8d7d66729 Elly{n}"Alles gut.{wait 10} Entspann dich{n}einfach."
+f542-0031 80bd663c0d6e87b4 Fei{n}"Oh Mann... tut das gut.{p}Kein Vergleich mit der{n}alten Badewanne von Doc!"
+f542-0033 2db8f8ee6b8eed32 Fei{n}"L-{wait 5}lass das!{wait 10} Hör auf, mich{n}anzustarren!"
+f542-0034 7065e96c471d9e38 Elly{n}"Keine Sorge, ich gucke{n}nicht.{p}Ich stelle nur das Wasser{n}ein.{wait 10} Wie ist die{n}Temperatur?"
+f542-0035 b92ad00e0fa5ccee Fei{n}"Hey,{wait 10} alles bestens.{n}Verschwinde, SOFORT!!"
+f542-0036 65beeb3fd1176773 Elly{n}"Haha... Fei hat ja auch{n}eine süße Seite."
+f542-0038 aa9e62b7fde884a2 Fei{n}"Ich fühl mich wie{n}neugeboren...{p}Und was mach ich jetzt...{wait 10}{n}Zum Ausruhen ist keine{n}Zeit."
+f542-0039 bc6f642626d55874 Elly{n}"Ja, {wait 10}ich will das wirklich{n}nicht...{wait 10}{p}aber es bleibt uns nichts{n}anderes übrig..."
+f542-0040 0c2d173e160397e7 Fei{n}"Hast du eine gute Idee?"
+f542-0041 1337be10896cccbb Elly{n}"Das Netzwerkterminal im{n}Zimmer meines Vaters.{wait 10}{p}Er war mal wütend auf mich,{n}weil ich es angefasst habe.{p}Darin stecken viele{n}Informationen, zu denen nur{n}eine Handvoll Leute Zugang{n}hat."
+f542-0042 9e71eb1e05a64c76 Fei{n}"Damit finden wir also{n}raus, wo Bart und die{n}anderen sind?"
+f542-0043 c656bd9800d86c37 Elly{n}"Das{wait 5}...{wait 5} hoffe ich."
+f542-0046 e6968a2689b1475d Medena{n}"Elly, {wait 10}ich finde, du{n}solltest dein Leben so{n}leben, wie du es möchtest.{p}Wenn deine Lieben in Not{n}sind, darfst du sie nicht{n}im Stich lassen..."
+f542-0047 1dfd09e30d4d2734 Elly{n}"Mutter...{wait 10} es tut mir leid,{wait 10}{n}was ich vorhin gesagt{n}habe..."
+f542-0048 92da9f3b8db52cf7 Medena{n}"...Ich weiß.{wait 10} Aber es gibt{n}keinen Zweifel, dass du{n}mein Kind bist...{p}Was auch geschieht, du{n}bist mein Schatz..."
+f542-0049 eb1e6489b0d68257 Elly{n}"Mama..."
+f542-0050 25e1db94b9b3e737 Medena{n}"Und jetzt...{n}beeil dich lieber..."
+f542-0051 d582f0ed630ab617 Elly{n}"Ja...{wait 10} Pass auf dich auf,{n}Mama..."
+f542-0052 ed30731d510d4134 Medena{n}"Beeil dich..."
+f543-0001 1e44b77e569076eb Elly{n}"Die Ebene der Bürger{n}erster Klasse.{p}Hier leben die Solarier,{n}die man Gazel nennt. Komm{n}mit."
+f543-0002 b534d9379fa0810e Fei{n}"W-warte.{p}Vielleicht schnappt dich{n}der Wachroboter wieder,{n}wenn du da reingehst..."
+f543-0003 c94fe89561af86d5 Elly{n}"Keine Sorge.{wait 10} Das ist mein{n}Haus."
+f543-0004 03c5ecbf89a0b698 Fei{n}"D-dein Haus?{wait 10} Dieses große{n}Haus gehört dir?"
+f543-0005 562635be973c7205 Elly{n}"Ja.{wait 10}{n}Komm rein."
+f544-0000 f8c50de67fdb17ad Fei{n}"Puh,{wait 40} fast wären wir im{n}Müll gelandet."
+f544-0001 6685c9b9c23ca991 Fei{n}"Das tut weh, verdammt."
+f547-0000 5804235ce925896f Fei{n}"Puh... Ich krieg nichts{n}mehr runter..."
+f547-0001 83f8ac45841b2e2c Fei{n}"Da fällt mir ein... ich{n}hab Hunger..."
+f547-0002 c9ec63dbd0adb2cf Fei{n}"Essen wir doch hier was."
+f547-0003 69ddcf240e274c5e Fei{n}"Was ist mit dir, Doc?"
+f547-0004 e37478827ab06fc4 Fei{n}"Bist du sicher? Na, dann{n}greifen wir mal zu..."
+f547-0005 134c2d11ba1b2841 Fei{n}"Guten Appetit."{done 30}
+f547-0006 83565ea0495d8b78 Fei{n}"Puh,{n}bin ich satt."
+f547-0007 9205a48924d4f853 Fei{n}"Na dann,{n}los geht's!"
+f547-0008 368298030952105c Elly{n}"Du hast recht...{p}Wer weiß, was noch kommt,{n}da dürfen wir nicht{n}wählerisch sein."
+f547-0009 4487c2f7b6001a89 Elly{n}"Guten Appetit."{done 30}
+f547-0010 61c35c17ae9fe1ef Citan{n}"Nein, danke, ich möchte{n}nichts."
+f547-0011 84ce330585b7b428 Fei{n}"Wow!{n}Hier gibt's was zu essen."{done 60}
+f549-0000 594e52ca6a2fc385 Fei{n}"Da steht was an der{n}Wand..."
+f549-0001 15c2fe7d49baaf90 {speed 255}Welche Daten ansehen?{n}    Entsperrcodes{n}    Eingabe{n}    Code-Regeln{n}    Nichts
+f549-0002 e0831f312421b8b4 Fremdkörperdetektor{n}Entsperrcode{n}'0101'{p}Objekt 1, Entsperrcode{n}'1001'{p}Objekt 2, Entsperrcode{n}'1111'
+f549-0003 168c6d5836e9024f Nur den Code der oberen{n}Reihe eingeben.{n}Wähle von 1 bis 4.
+f549-0004 4bc66b73d7196005 Wähle 'Eingabe beenden',{n}um das Ergebnis in der{n}unteren Reihe zu sehen.
+f549-0005 cd3238b3aa2871e0 Bei der Eingabe der oberen{n}Reihe richtet sich der neue{n}Wert der unteren Reihe nach{n}ihrem bisherigen Wert.
+f549-0006 23b4d6e9b381ca25 Licht an: 1.{n}Licht aus: 0.
+f550-0000 dd7648db5b83946e     Code eingeben{n}    Beenden
+f550-0001 67c07a05329652e0     {speed 255}1{n}    2{n}    3{n}    4{n}    Eingabe beenden
+f550-0002 6457cc816e86c947 Fremdkörperscanner: AN
+f550-0003 c309b0eea81603a0 Fremdkörperscanner: AUS
+f550-0008 d8f4aedbcb61d40f Fremdkörperscanner:{n}Entsperrcode [0101]
+f550-0009 91a34a853ef946e4 Die Entsperrcodes sind im{n}Datenraum auf der anderen{n}Seite.
+f551-0000 d4d2a4514bc4a431 Fei{n}"Ist das...{n}was wir vorhin gegessen{n}haben...?"
+f551-0001 2a61d9618790115f Fei{n}"Bäh...{wait 30} Ich will gar nicht{n}sehen, wo die das{n}herstellen."
+f551-0002 94c54c269a44c56b Fei{n}"Was ist das...?{wait 30} Was{n}genau... soll da{n}eigentlich sein?"
+f551-0003 1fbf2e5511e40a86 Fei{n}"Verdammt, wir kommen{n}nicht weiter."
+f551-0006 aa19530edb8c455b Elly{n}"Verstehe...{wait 30}{p}Hier wird die Medizin{n}hergestellt, die wir{n}normalerweise nehmen..."
+f551-0007 1ae567168145f727 Elly{n}"Ich frage mich...{wait 30} was für{n}Fleisch das wohl ist...?"
+f551-0008 96bb9b688b534a7c Elly{n}"Und was ist mit diesen{n}Konserven?"
+f551-0009 c97a40f6eb2141a3 Citan{n}"Warte, Fei."
+f551-0010 59e4337aac51e3b1 Citan{n}"Ihr habt davon gegessen.{wait 30}{n}Bedenkt das, wenn ihr{n}diese Tür öffnet."
+f551-0011 81d67a6e0cafdd32 Citan{n}"Seht selbst."
+f551-0012 ad4679684d0a23bc Citan{n}"Dort müsste der{n}Kontrollraum für die{n}Sensoren sein."
+f551-0013 37da3b27938515a6 Citan{n}"Wenn ihr den{n}Fremdkörperdetektor{n}ausschaltet,{p}könnt ihr weitergehen."
+f551-0014 c48fb7f37ec771b2 Fremdkörper erkannt,{n}Objekt wird ausgestoßen.
+f552-0000 fd8d36eb58100935 Fei{n}"D-das... das kann nicht{n}sein..."{done 20}
+f552-0001 a08a7d18aca70ff3 Fei{n}"Was... ist das...{wait 40}{n}Was...{wait 20} zum Teufel ist{n}das...!!{done 40}
+f552-0002 ebab0c9068fab50d Fei{n}"Uo-o-o-o-o-!"{done 50}
+f552-0003 f32530015a3cabb4 Fei{n}"Ist das... wirklich...{n}wahr...?{n}Doc..."
+f552-0004 bd98a54f7f49a5b3 Elly{n}"Nein... Das ist doch ein{n}Scherz..."{done 20}
+f552-0006 43a07ffc90ae90e8 Elly{n}"Red keinen Unsinn!{p}Bei so etwas würde mein{n}Vater niemals mitmachen!"
+f552-0007 39da970af4129226 Elly{n}"Mein Vater...{wait 40} hat so{n}etwas...{wait 30} Nein, das kann{n}nicht wahr sein..."
+f552-0008 3a28a8c8b094ac9b Citan{n}"Das Soylent-System.{p}Das Labor für Experimente{n}an Organismen und die{n}Entsorgungsanlage von{n}Solaris."
+f552-0009 db9a27f318ff8c8d Citan{n}"Und die Fabrik für Nahrung{n}und Arzneien,{p}die das Siegel des Limiters{n}aufrechterhalten.{p}Auch die Wels, die Schnitter{n}von Aquvy, wurden hier{n}erschaffen."
+f552-0010 b83e76be56ab82c8 Citan{n}"Elly, erinnerst du dich{n}an Dominias Worte,{p}als wir in Shevat{n}eingedrungen sind?{p}Hier ist die Antwort.{p}Die Menschen ihrer Heimat{n}dienten als ein Ursprung{n}der Wels... des M-Plans.{p}Man benutzte sie dafür{n}wegen ihrer besonderen{n}Fähigkeiten.{p}Sie ist die letzte{n}Überlebende.{p}Elly, dein Vater Erich war{n}früher der Leiter dieser{n}Anlage.{p}Er hat zusammen mit Marias{n}Vater an dieser Forschung{n}gearbeitet."
+f552-0011 7779a1bb772b1841 Citan{n}"Natürlich plagten Erich{n}immer Gewissensbisse.{p}Deshalb nahm er so viele{n}Erdbewohner wie möglich{n}als Bürger dritter Klasse{n}unter seinen Schutz.{p}Dann legte er sein Amt{n}nieder. Darum gehört er{n}heute zum Verwaltungsstab{n}der Spezialeinheit."
+f552-0012 c33128d05fb5fe60 Citan{n}"Und jetzt steh auf, Fei.{wait 30}{n}Steh auf und sieh es dir{n}genau an..."
+f552-0013 af284035301eb249 Citan{n}"...Das ist die{n}Wirklichkeit."
+f552-0014 54b362af321e66b9 Citan{n}"Gehen wir."
+f552-0015 8f0413066894694d Citan{n}"Einem Menschen das Leben{n}zu nehmen{wait 30} und dann sein{n}Fleisch zu verzehren.{p}Ist das {wait 20}etwa erlaubt...?"
+f553-0000 15c867a474464c66     Hoch?{n}    Nein
+f554-0000 bf5023487eadb14f     Runter?{n}    Nein
+f560-0001 fbd2b3e8d798d310 Bitte diese Tür vom{n}südwestlichen{n}Besprechungsraum aus{n}entriegeln.
+f561-0000 4c38265f818f2624 Das wird wohl von der{n}Schalttafel daneben{n}gesteuert.
+f565-0000 72f7276f13516368 Fei{n}"Was ist das?"
+f565-0001 af638b4ec9e51399 Fei{n}"Keine Ahnung."
+f565-0003 49682ad1adadd20d Citan{n}"Der Ton, den wir im anderen{n}Raum gehört haben, ist das{n}Passwort."
+f565-0004 4ab80f4a2db267b9 Citan{n}"In einem der Räume muss{n}es ein Passwort geben."
+f565-0005 d2fbc8ea5743d377 {speed 255}Hier ist eine Konsole zur{n}Eingabe des Passworts.{wait 10}{n}    Eingeben{n}    Nicht eingeben
+f565-0006 29e255412948d34c {speed 255}Aktiviere das Tonsignal mit{n}den Richtungstasten Oben,{n}Unten, Links und Rechts.{p}×-Taste: Fertig.{n}○-Taste: Verlassen.{n}Gib jetzt das Signal ein...
+f565-0007 63b5c474829eb6c1 Tonsignal bestätigt.{n}Türverriegelung wird{n}deaktiviert.
+f565-0008 721dd8687546550c {speed 255}Falsches Passwort.{n}Bitte gib das richtige Signal{n}ein.
+f565-0009 4243e1889778eed3 {speed 255}Eingabe abbrechen?{wait 10}{n}    Beenden{n}    Nicht beenden
+f566-0000 c8c9cc80664f6837 Fei{n}"Hä?{n}Die hier geht auch nicht{n}auf."
+f566-0001 148ee4b0803d25d1 Fei{n}"Wofür ist diese Anlage{n}da?"
+f566-0002 4b7d1ac7ffc61d33 Fei{n}"Seit Anbeginn der Zeit?"
+f566-0003 ffe3b801afc0fbd7 Fei{n}"Die Daten in der{n}Speicherbank?"
+f566-0004 8d277cc83e414ff8 Fei{n}"Das heißt, wir haben nur{n}für diese alten Leute der{n}Gazel gelebt?"
+f566-0005 f0c7ac8eb6ff29f0 Fei{n}"Du meinst, die Mutanten,{n}die in dieser Fabrik{n}zerlegt wurden, auch?"
+f566-0006 6449f974f611263c Fei{n}"Das ist grauenhaft...{wait 40} Wie{n}konnten sie nur..."
+f566-0008 fa2c49755ed01549 Fei{n}"Doc, hast du nicht auch{n}rausgefunden..."
+f566-0009 816839f430668cbc Fei{n}"Hey, Moment mal. Das{n}könnte doch Glück gewesen{n}sein."
+f566-0010 367389c4105884a6 Fei{n}"Elly, äh, ähm..."
+f566-0011 ddaa4d0f3a7ca610 Fei{n}"W-was...!"
+f566-0012 1e59a92ea1dfb263 Fei{n}"Hey, alles in Ordnung?{n}Elly. Elly...?"{done 40}
+f566-0015 e2bb02b86de7ee18 Fei{n}"Verdammt!{n}Erwischt!"
+f566-0016 5314b328edeabd55 Fei{n}"Elly!{wait 30} Citan!{wait 30}{n}Wo seid ihr!"
+f566-0017 45660e42f1deee10 Fei{n}"Verdammt! Nichts zu{n}machen! Sie geht nicht{n}auf."
+f566-0018 247158fd6338f6ea Elly{n}(Warum... kennt er den{n}Code für die{n}Türverriegelung?){done 5}
+f566-0019 104a6747dfd1af4b Elly{n}"Wie könnte ein Mensch...{n}10.000 Jahre leben...?"
+f566-0020 434f537a13aea8a5 Elly{n}"Sie sammeln lebende Daten{n}und übertragen sie{p}über die Speicherwürfel an{n}das Ministerium,{p}um damit ihre Körper{n}wiederauferstehen zu{n}lassen!?"
+f566-0021 12e128024195d34d Elly{n}"Citan, woher willst du{n}das wissen?{p}Nicht einmal die Regierung{n}oder die Armee weiß so{n}etwas!"
+f566-0022 4896c3bc81b5f2fa Elly{n}"Wenn ich so darüber{n}nachdenke,{p}haben wir hierher wohl{n}absichtlich den langen Weg{n}genommen.{p}Es muss einen schnelleren{n}Weg zu Bart und den anderen{n}gegeben haben.{p}Und die Route zu diesem{n}Block kann man nicht einmal{n}auf die Karte{n}herunterladen.{p}Woher wussten wir dann, wo{n}wir langmussten?"
+f566-0023 2a436d14402a4a9b Elly{n}"Das ist unmöglich.{p}Allein schon die{n}Trennwand, durch die wir{n}in diesen Block gekommen{n}sind.{p}Auf der Tafel dort stand,{n}dass das eine P4-Anlage{n}ist.{p}Da kommt nicht mal ein{n}hochrangiger Offizier von{n}Solaris rein.{p}Glaubst du, so eine Anlage{n}würde man unverschlossen{n}offen stehen lassen?"
+f566-0024 b0ed706680b9f40d Elly{n}"Und du konntest sie{n}öffnen? Wer bist du{n}eigentlich?"
+f566-0025 a07d0c0ca62ce805 Elly{n}"Da stimmt was nicht!{wait 40} Du{n}bist trotz Kriegsrecht{n}nach Solaris reingekommen,{p}hast dich in den Palast{n}geschlichen, bist durch{n}eine Tür der Stufe P4{n}gekommen{p}und weißt sogar, wozu die{n}P4-Anlage dient...{wait 30} Wie ist{n}das möglich?"
+f566-0026 6c10ba520b7e98ed Elly{n}"Auch das mit Vater. Du{n}könntest damals sehr wohl{n}in Solaris gewesen sein."
+f566-0027 729b837ae9f538c3 Elly{n}"Selbst Jessie, der damals{n}auch in Solaris war,{p}kannte den Zweck hinter{n}dem M-Projekt nicht.{p}Also, Citan, woher weißt{n}du davon? Du kennst sogar{n}mehr Einzelheiten als{n}Maria...{p}Irgendwas stimmt nicht...{n}das weiß ich genau."
+f566-0028 704bb2fc427edd82 Elly{n}"Ich bin noch nicht{n}fertig!"
+f566-0029 108d068b134f1eca Elly{n}"Ich hätte es früher{n}merken müssen. Citan...{wait 40}{n}Wer bist du?"
+f566-0030 74730a1ab94f5b2e Citan{n}"Hier entlang."
+f566-0031 96212796476ab2b3 Citan{n}"Diesen Ort hätte seit{n}Anbeginn der Zeit niemand{n}zu sehen bekommen dürfen.{p}In dieser Anlage dreht{n}sich alles um die{n}Langlebigkeitsexperimente{p}des Kaisers und des{n}Ministeriums."
+f566-0032 29f2fa61e7d4503b Citan{n}"Ja...{wait 30} vor 10.000 Jahren.{n}Hier wurden Wesen geboren,{n}die man Menschen nennt.{p}Die ersten waren der{n}Kaiser und die Ältesten{n}des Ministeriums."
+f566-0033 67fb78f5ceb9746f Citan{n}"Heute ist nur noch der{n}Kaiser übrig.{p}Sein Schicksal ist es,{n}niemals zu sterben.{p}Beim Ministerium ist es{n}jedoch anders.{p}Einst, während der{n}Diabolos-Invasion...{wait 30}{p}starben die Ältesten des{n}Ministeriums und verloren{n}ihre Körper.{p}Heute existiert das{n}Ministerium, das Solaris{n}regiert, nur noch als Daten{n}in Speicherbänken.{p}Jede ihrer Persönlichkeiten{n}besteht aus Bits und{n}Daten."
+f566-0034 bf312ae9673c7b50 Citan{n}"Ohne Fleisch und ohne{n}Seele sind sie bloß binäre{n}Zahlen.{p}Sie existieren und{n}existieren zugleich{n}nicht..."
+f566-0035 08a34b2ad181f4cc Citan{n}"Nach dem Sturz wollten sie{n}ihre Körper{p}wiederauferstehen lassen{n}und ein würdiges Gefäß{n}erschaffen.{p}Darum verlegten sie eine{n}Forschungsanlage nach{n}Etrenank,{p}die einst auf der Erde das{n}Soylent-System gewesen war.{p}Mit der Zeit diente die{n}Anlage nicht mehr nur dem{n}Leben des Kaisers und der{p}Auferstehung des{n}Ministeriums,{p}sondern stellte auch{n}Nahrung und Drogen her, mit{n}Zusätzen, um das Volk zu{n}kontrollieren.{p}Die Speicherwürfel, die Fei{n}und die anderen benutzten,{n}dienten dazu, lebende Daten{n}zu gewinnen.{p}Natürlich hat auch das{n}'Ethos' allerlei Daten{n}beigesteuert."
+f566-0038 ccaa37a15ac9016c Citan{n}"Im Grunde wollen sie die{n}nutzlosen Überreste{n}wiederverwerten."
+f566-0039 88e43d10786f2d67 Fei{n}"Doc, warte..."
+f566-0040 7c2600b8e4a25e43 Elly{n}"Halt, Fei!{n}Da stimmt was nicht!"
+f568-0000 672dc6813a8fc46a Hey, kannst du mal die Tür{n}aufmachen?
+f568-0001 49e4c53f874a53d6 Ach was, das ist leicht.{n}Drück einfach auf die{n}Schalttafel da drüben.
+f568-0002 11a13423c6ee7157 Danke...{wait 30}{n}Und zum Dank werd ich{n}dich...{wait 40} fressen!!{done 20}
+f568-0003 b237d64755fb793c T-töte miiiiich{done 30}
+f568-0004 c016167f35b373a7 Hilfe...{wait 20} Ich hab keine{n}Kontrolle mehr...{wait 30} Töte{n}mich nicht...{done 30}
+f568-0005 9221d7eaace8fce2 Die haben uns zu Wels{n}gemacht, als{n}ExperimenPO... Hä?{n}PAPOPREPAMO...{done 40}
+f568-0006 57dc0889bf3680e3 Aua, das tut weh,{n}das tut weh...{done 30}
+f568-0007 3ac7317654f386f7 D-du siehst lecker aus...{done 30}
+f568-0008 c9b351a447d25043 Ein Mutant, und dazu noch{n}ein Wels...{done 30}
+f568-0009 2931a1fac195c135 W-Wels sein ist gar nicht{n}übel...{wait 30} U-und du?{done 30}
+f568-0010 356cc6471765f615 I-ich bin ein Mensch...{wait 30}{n}War ich mal...{done 30}
+f568-0011 d31920200ecd4478 I-in der Kanalisation...{wait 30}{n}Da hast du dich ja gut{n}um...{wait 30} meinen Bruder{n}gekümmert...{done 40}
+f570-0000 225e76a95e5d860d Das wird wohl von der{n}Schalttafel daneben{n}gesteuert
+f570-0002 6bfc12ba3bd505e7 Der Aufzug ist gesperrt.
+f570-0003 7311b6667d199bd6 G-gu...{wait 20} Guten Tag...{done 30}
+f570-0004 2239f2b50fcc2b02 Hi...{wait 30}lf{wait 30}...mir...{wait 20}{n}Mein Körper...{done 30}
+f570-0005 b400cf6a0f9a6d0d Äh... mein Verstand...{n}stan?{wait 20}{n}S-stan sta sta s...{done 30}
+f570-0006 63208b337913f598 Mei...{wait 30}mein Hund, bitte...{n}kümmer dich um ihn...{done 30}
+f570-0007 204a25bce3da5a8b Yo!{n}Lange nicht gesehen.{done 40}
+f570-0008 05acb10d51f70c3e Ich bin's.{n}Der, dem in Kislev der{n}Hund gehört hat...
+f570-0009 1abcd796aa1e6f83 ...Ich seh vielleicht so{n}aus, aber dem Hund geht's{n}gut...
+f570-0010 2c9c5d11f23d0431 ...Bitte denk nicht mal{n}dran, mich rauszulassen...{p}...auch wenn ich noch bei{n}Bewusstsein bin...{n}irgendwann... werde ich...
+f570-0011 55464bec19299f5e D-du hast aufgemacht...{wait 30}{n}Ich hab doch gesagt...{wait 40}{n}mach nicht auf!!{done 20}
+f571-0000 490f2c967fc24e48 Sieht aus, als würde das{n}von der Schalttafel{n}daneben gesteuert.
+f571-0005 5e488145869811a1 Irgendwie...{wait 20} krieg ich...{wait 30}{n}Lust, dich aufzufressen...{done 30}
+f572-0000 99717d0ec2d5bfc2 Fei{n}"Ein... Gear!?"
+f572-0001 51d19ed492b4f19b Fei{n}"Aber das Ding ist ja{n}riesig!"
+f572-0002 408d5d3602c408b5 Elly{n}"Was... ist das denn...?"
+f572-0003 91109af2b91ede43 Elly{n}"Nein... Schau mal!{p}Die Oberfläche der{n}Panzerung ist nicht in{n}Segmente geteilt...{p}Genau wie bei Barts Gear{n}{name 23} und dem Gear, den{n}wir in Shevat gesehen{n}haben...{p}Das ist ein Omnigear!"
+f572-0004 159e49ea5b4ef0d3 Elly{n}"Ja. Er muss ungefähr{n}dreimal so stark sein wie{n}unsere Gears."
+f572-0005 ad7b48391d2f3eee Citan{n}"Das ist also... der{n}Omnigear von Solaris."
+f574-0000 25c7ef87e1d4ea8b Fei{n}"Ist das nicht das Ding,{n}mit dem wir immer{n}speichern?"
+f574-0001 68d19cebb225368d Fei{n}"Wofür ist das...?"
+f574-0002 708bf977afaddcad Elly{n}"Was ist das!? Daten aus{n}den Speicherwürfeln!?"
+f574-0003 759696c47d0753f3 Elly{n}"Diese Anlage ist das{n}Zentrum für{n}Integrationskontrolle?"
+f574-0004 c2ac927d7d694e62 Citan{n}"Die Daten aller Menschen,{p}die je einen{n}Speicherwürfel benutzt{n}haben,{p}werden aus der ganzen Welt{n}hierher gesendet."
+f575-0000 02868ef4d8944bde Sicherheitssystem ist{n}deaktiviert.
+f575-0001 5e8be72b15179853 Sperre des{n}Sicherheitssystems AUS
+f579-0000 1ac15875f6e75623 Fei{n}"Äh,{n}w-was..."{done 30}
+f579-0001 e06d7fe5afe1d0d1 Fei{n}"D-das..."{done 30}
+f579-0004 dd80c11e1095d1b9 Fei{n}"Hä!?{n}Das ist..."{done 30}
+f579-0005 70e97a819e21a9fa Fei{n}"Guh... gr.."{done 30}
+f579-0006 d76ae3749d62b53f Fei{n}"Ich...{n}schaff's nicht."{done 40}
+f579-0007 e57d8788ab00aa44 Fei{n}"Äh...{wait 30}{n}Das ist..."
+f579-0008 8d3e2c5b480e185e Fei{n}"Was ist das!?{wait 20} Warum zeigt{n}ihr mir das!?{p}Wer!?{n}Wer hat das getan!?{p}Elly!{n}Doc!{p}Wo seid ihr!?{n}Wo..."
+f579-0009 6f21e7c0f8333eb0 Fei{n}"Was...?"
+f579-0010 9f7dc602b74d8432 Fei{n}"Doc!?{p}D-diese Typen? Was soll{n}das!?"
+f579-0013 b3fe0f347fa5dbbd Fei{n}"Doc!!{wait 20} Was ist hier los!?{p}Was macht ihr alle...?{wait 30}{n}Doc! Antworte mir!"
+f579-0014 e78cf3f8123d2894 Fei{n}"Ein Schutzengel von{n}Solaris?{wait 30} Mich überwachen?"
+f579-0015 d6826cedcf176057 Fei{n}"Die Körper von Bart und{n}den anderen gehören euch?{p}Ist das wahr!? Doc!{p}Was reden die da?"
+f579-0017 2adcab9443215090 Fei{n}"...Rache?"
+f579-0018 0a0e46fe5336c8e7 Fei{n}"Ist das...{wait 20} so...?{p}Du hast mit diesen Typen{n}unter einer Decke{n}gesteckt...{p}Deshalb hast du, deshalb{n}sind alle..."
+f579-0019 e69b8bc7d4a1da91 Fei{n}"Warum!{p}Ihr habt mit uns{n}Erdbewohnern doch die{n}ganze Zeit gemacht, was{n}ihr wolltet!{p}Euch gehört die Welt doch{n}schon!{p}Was wollt ihr denn noch?"
+f579-0020 dde89061d044e094 Fei{n}"Das Luftparadies Mahanon?{wait 30}{n}Der Ort, der auf die Erde{n}gestürzt ist..."
+f579-0021 85c6cf0484df2054 Fei{n}"Was soll das heißen!?"
+f579-0022 9b3cb32ce6d26d2c Fei{n}"Das ist doch{n}lächerlich!?"
+f579-0024 bbf2c969bd5d8d6e Fei{n}"...Ihr habt also gar{n}nicht vor, mit Solaris'{p}Macht die Welt zu{n}beherrschen?"
+f579-0026 43c7d7e7859631bb Fei{n}"Was habt ihr mit mir vor?{n}Und mit Bart und den{n}anderen? Wo ist Elly?"
+f579-0027 a7fcb0ac6d722892 Fei{n}"Verdammt...{wait 30} Das hier...{wait 30}{n}Was hab ich..."
+f579-0028 55b1f3bad70ee006 Fei{n}"Verdammt noch mal!{p}Wir wurden doch nicht{n}geboren, um von denen{n}benutzt zu werden!{p}Dafür sind wir nicht den{n}ganzen Weg nach Solaris{n}gekommen!{p}Ich, wir, alle... wir{n}wollen uns nur einen Ort{n}schaffen, an den wir{n}gehören...{p}Dafür haben wir{n}gekämpft... Aber jetzt..."
+f579-0029 46d266d54d91f38c Fei{n}"Ich...{wait 40} Ich..."
+f579-0030 7c35a9aaf1e673d1 Fei{n}"Aufhören! Bitte!"
+f579-0031 3962a57cd9fe556a Citan{n}"Bist du bei Bewusstsein?"
+f579-0032 f9efd0f2001c5ac6 Citan{n}"Du kannst dich nicht{n}bewegen.{p}Diese Maschine hat deine{n}Nervensignale physisch{n}unterbrochen.{p}Du wirst keinen Finger{n}rühren können, ganz gleich,{n}was dein Verstand sagt."
+f579-0033 7b3ba04903b698d3 Citan{n}"Keine Sorge... Sie haben{n}ihre Aufgaben...{wait 30} und du{n}hast deine.{p}Ich stelle nur{n}Nachforschungen an."
+f579-0034 5643a4f92845a5dd Citan{n}"Die Schlacht ist also{n}geschlagen... sagst du?{p}Darüber hat das{n}Ministerium schon früher{n}gesprochen..."
+f579-0035 e3c44b69cc63eb09 Citan{n}"Es ist viel einfacher,{p}einen Platz zugewiesen zu{n}bekommen, als sich selbst{n}einen zu schaffen.{p}Nicht einmal etwas so{n}Simples begreifst du?"
+f579-0036 eeab9840f454be0f Citan{n}"Kindische Ideale{n}verblassen angesichts der{n}Wirklichkeit.{p}Tatsächlich sind aber viele{n}damit zufrieden.{p}Wer seinen Platz zugewiesen{n}bekommt, trägt keinerlei{n}Risiko.{p}Am eigenen Unglück sind{n}dann andere schuld.{p}Weißt du, warum Menschen{n}nicht allein existieren{n}können,{p}sondern nur in etwas{n}Größerem wie einer Gruppe{n}oder einem Land?{p}Die Menschen brauchen einen{n}Ort, an dem sie sie selbst{n}sein können...{p}Je stabiler er ist, desto{n}besser wirkt er."
+f579-0037 0593d7ac6b29b11a Citan{n}"Das Ministerium gibt ihnen{n}einen solchen Ort.{p}Unter totaler Überwachung{n}braucht niemand das Risiko{n}zu tragen, seine eigene{n}Individualität zu bewahren.{p}Sie leben einfach in der{n}Illusion, ein 'Individuum'{n}zu sein. Was könnte{n}bequemer sein?{p}Tatsachen sind Tatsachen,{n}also finden wir uns doch{n}damit ab. Das macht es für{n}uns alle leichter.{p}Widerstand ist zwecklos. Er{n}macht alles nur{n}schmerzhafter."
+f579-0038 71af54c9e735a825 Citan{n}"Willst du immer noch etwas{n}dagegen unternehmen?{p}Sieh dich doch an...{p}Was glaubst du jetzt noch{n}ausrichten zu können? Du{n}kannst dich nicht bewegen.{p}Du konntest nicht einmal{n}deine Freunde beschützen,{n}die mit dir gekämpft haben,{n}als sie dich brauchten.{p}Du konntest nicht einmal{n}den wichtigsten Menschen in{n}deinem Leben beschützen,{n}Elly."
+f579-0039 23418b155c73cd50 Citan{n}"Du kannst gar nichts{n}tun."
+f579-0041 b70c3c54fbf61667 Fei{n}"Doc...{n}Bist du da?"
+f579-0042 79990e8adff4b5d6 Du hast dieses Schauspiel{n}heraufbeschworen.
+f579-0043 a7f4b4484c5e473e Diese Stimme ist es, die{n}dich verfolgt...
+f579-0044 61d4019f0b6c0d56 Verfluchter,{n}Unberührbarer...
+f579-0045 a9ae2f3b6a81374c O geliebtes Kind Gottes,{n}jene, die unsere Gebete{n}verhindern...
+f579-0046 54dc242bea0305b4 Nimm...
+f579-0047 06c482300d360408 Zerstöre...
+f579-0048 ce2f0896bf7c5b16 Verbrenne im Feuer{n}Gottes...
+f579-0049 887d9f6142fa5d98 Ältester{n}"Einer der Schutzengel von{n}Solaris ist hier, Hyuga{n}Ricdeau."
+f579-0050 1e3b05426a1ef2a5 Ältester{n}"Dieser Mann gehört zu{n}Cain...{wait 30}{p}Er empfängt seine Befehle{n}von dem, den man den{n}Kaiser nennt.{p}Du hast sein Reich{n}betreten und standest{n}unter seiner ständigen{n}Aufsicht..."
+f579-0051 cad3d568af7707b4 Ältester{n}"O ja.{p}Wir haben Solaris gelenkt{n}und sogar die 'Animus'{n}ausgewählt, die von dir{n}angezogen wurden.{p}Und wir haben dich hierher{n}nach Solaris geführt."
+f579-0052 566f3a5ff83c0ac1 Ältester{n}"Die 'Animus' sind für{n}unsere Auferstehung{n}nötig...{p}Das sind unsere Körper...{n}Das ist es, was wir{n}besitzen."
+f579-0053 ef144c1f3ad1e7a0 Ältester{n}"Ja, nur dafür existieren{n}wir..."
+f579-0054 56fd177b591b0255 Ältester{n}"Warum so beunruhigt?{p}Etwa, weil dich jemand{n}verraten hat, dem du{n}vertraut hast?"
+f579-0055 bff42f9708316f6a Fei{n}"Mit euch rede ich nicht!{n}{wait 30}Doc, antworte mir!"
+f579-0056 6b9fe06da7902c71 Citan{n}"3 Jahre..."
+f579-0057 18e13895fd2160ec Citan{n}"Drei Jahre lang war ich{n}an deiner Seite.{p}Ich musste herausfinden,{n}ob du unser Feind wirst{n}oder nicht..."
+f579-0058 e15d63652da77f4e Ältester{n}"Ja, der Feind. Deine{n}Existenz ist eine{n}Bedrohung für uns..."
+f579-0059 5c99821bca2b61c8 Ältester{n}"Es war nötig, dich im{n}Auge zu behalten."
+f579-0060 23b194b752b865b3 Ältester{n}"Der Befehl, dich zu{n}überwachen, kam von{n}Cain..."
+f579-0061 cf8044ede0d8ce5d Ältester{n}"Wir planten die Reifung{n}der 'Animus' und deine{n}Auslöschung.{p}Auch Hyuga haben wir zu dir{n}geschickt."
+f579-0062 67549c04e31db2a6 Ältester{n}"Doch jeder Versuch, dich{n}auszulöschen, ist{n}gescheitert...{p}Wegen dieses nichtsnutzigen{n}Abfalls..."
+f579-0063 1ed96e68c8baa0fa Ältester{n}"Dennoch besitzen wir nun{n}die 'Animus'.{p}Hyuga hat seine Pflicht{n}gut erfüllt."
+f579-0064 259b29b20a674627 Ältester{n}"Inzwischen musst du{n}wissen,{p}dass wir Gott auferstehen{n}lassen wollen."
+f579-0065 cd0aa847de72ab76 Ältester{n}"Gott wird aus seinem{n}langen Schlummer erwachen,{p}sobald der Mensch das Land{n}bevölkert hat...{p}Dann wird auch Mahanon{n}erwachen..."
+f579-0066 dd5f08f782967128 Ältester{n}"Paradies...{n}Hahaha.{p}Das mag die passende{n}Bezeichnung sein... Unsere{n}Arche...{p}In ihrem zentralen Block{n}ist Lord 'Mahanon'{n}eingeschlossen.{p}Dort liegt der Quell der{n}Weisheit Gottes... Ein{n}Paradies des Wissens..."
+f579-0067 1c9fe2c6b98e4ff7 Ältester{n}"Mit diesem Wissen werden{n}wir den erwachten Gott{p}auferstehen lassen und{n}unsere 'Arche' bauen,{p}die uns gemeinsam in das{n}große Universum tragen{n}wird."
+f579-0068 0a5937619d065665 Ältester{n}"Der Bau unserer Arche...{p}Um in diesem großen{n}Universum über die{n}Streitmacht Gottes zu{n}gebieten...{p}Die Erschaffung des Engels{n}'Malakh'. Genau diesem{n}Zweck diente das{n}M-Projekt..."
+f579-0069 f6f6a35f9bb1bcdf Ältester{n}"Wir sind Waisen in diesem{n}Universum.{p}Zusammen mit Gott wurden{n}wir in Einsamkeit auf{n}diesen Planeten{n}verstoßen."
+f579-0070 6b22d6a86caf20c8 Ältester{n}"Wir Menschen wurden nicht{n}auf diesem Planeten{n}geboren.{p}Vor langer Zeit kamen wir{n}von einem anderen{n}Himmelskörper hierher.{p}Wir sind Wesen von einem{n}fremden Planeten."
+f579-0071 72e4627f232a3e81 Ältester{n}"Das ist wahr. Du hast die{n}verschiedenen Regionen{n}dieser Welt gesehen.{p}Was glaubst du, warum es{n}keine Aufzeichnungen über{n}Menschen gibt, die älter{n}als 10.000 Jahre sind..."
+f579-0072 b202d8278ccc416e Ältester{n}"Das ist der Wille Gottes.{p}Die Wiederkehr Gottes ist{n}vorherbestimmt seit der{n}Zeit vor der Genesis..."
+f579-0073 896336a57afa00cc Ältester{n}"Wir werden eins mit Gott{n}sein.{p}Mit neuen 'Animus'...{n}werden wir noch einmal zum{n}Sternenhimmel{n}zurückkehren..."
+f579-0074 afb52ca2452e5139 Ältester{n}"Das ist der Sinn unserer{n}Existenz."
+f579-0075 ecabe8089eaa78c2 Ältester{n}"Das ist unser höchstes{n}Ziel."
+f579-0076 29c3f427dbb79912 Ältester{n}"Natürlich.{p}Welchen Sinn hätte es,{n}einen so unbedeutenden{n}Planeten wie diesen zu{n}beherrschen?{p}Gott hat uns das Recht{n}gegeben, über das Universum{n}zu herrschen."
+f579-0077 225cb5a1d5845de6 Ältester{n}"Ja. Nur wir, in denen kein{n}unreines Blut fließt, haben{n}ein Recht{p}auf Vergebung..."
+f579-0078 1eafb13eb14045ff Ältester{n}"Also werden wir Gott{n}auferstehen lassen."
+f579-0079 c2eeaa00eb8e64c6 Ältester{n}"Seit unserer Vertreibung{n}aus dem Paradies ist eine{n}Ewigkeit vergangen.{p}Wenn die Zeit der{n}Wiederkehr Gottes nicht{n}kommt,{p}müssen wir dem Weg der{n}Zerstörung folgen.{n}Doch..."
+f579-0080 4941de0a90f56c11 Ältester{n}"Mit den 'Animus' in{n}unserer Hand ist unsere{n}Auferstehung nahe...{wait 30}{p}Danach folgt die{n}Auferstehung Gottes"
+f579-0082 cdbddb41d65fdd0a Krelian{n}"Diese hier wartet nur{n}noch auf das Erwachen..."
+f579-0084 275df2d7aa82481e Fei{n}"Doc..."
+f579-0085 98fab4f092a8a9cc Fei{n}"Nur der wahre...!"
+f579-0086 bcfaf07c83364b11 Fei{n}"Hört...{wait 30} auf..."
+f579-0087 150a25c9b188bd02 Citan{n}"Nun können wir uns in{n}Ruhe unterhalten...{wait 30} Id..."{done 60}
+f579-0088 6e661ce8b047e191 Citan{n}"...Du kannst nichts{n}dagegen tun."
+f579-0089 9786c27ce4e26b44 Id{n}"Du begreifst schnell.{n}Genau wie erwartet, Citan,{n}...oder war es 'Doc'?"
+f579-0090 8a0acdd706ed48a3 Citan{n}"Ich wollte dich schon{n}lange treffen, Id. Ich{n}wollte mit dir sprechen.{p}Das habe ich wohl dieser{n}Maschine zu verdanken, die{n}die Nervenverbindungen{n}kappt.{p}Wie dem auch sei, was macht{n}Fei im Augenblick?"
+f579-0091 2c60b7d87f0dc86e Id{n}"Fei?{n}Welchen Fei meinst du?"
+f579-0092 10a9d096cc80bc05 Citan{n}"Gibt es mehr als einen?"
+f579-0095 ebe210f688ab85a9 Id{n}"Der, den du Fei nennst,{n}schläft."
+f579-0096 34e5c6efd6d0ff46 Citan{n}"Er schläft?"
+f579-0097 1d113abe96050bbf Id{n}"Wenn ich wach bin, schläft{n}er.{p}Deshalb erinnert er sich{n}nicht an das, was ich tue."
+f579-0098 06a84a1bfebb2113 Citan{n}"Warum weiß er es nicht?"
+f579-0099 77607733a613c10c Id{n}"Das ist doch klar. Er ist{n}mir untergeordnet.{p}Er kann nicht in meine{n}Erinnerungen blicken.{n}Eigentlich dürfte es ihn{n}gar nicht geben.{p}Dieser Mann hat seine{n}Persönlichkeit gewaltsam{n}erschaffen.{p}Fei ist ein Mieter im Raum{n}der Feigheit..."
+f579-0100 2e48098066ef5ae4 Citan{n}"Dieser Mann?"
+f579-0101 263c63962dbd4972 Id{n}"Unser Vater, Khan.{p}Er versiegelte meine{n}Persönlichkeit im tiefsten{n}Winkel meines Bewusstseins.{p}Aus irgendeinem{n}unerklärlichen Grund{n}entstand dabei der jetzige{n}Fei."
+f579-0102 387256e5c772149c Citan{n}"Was hast du mit Feigheit{n}gemeint?"
+f579-0103 3a084615e5672c5d Id{n}"...{n}Warum fragst du nach ihm?{p}Glaubst du, du könntest{n}etwas tun?"
+f579-0104 95b81b76404ea89f Citan{n}"Man hat selten Gelegenheit,{n}mit einem echten{n}Schizophrenen zu sprechen.{p}Als Gelehrter bin ich{n}überaus fasziniert."
+f579-0105 bc36ee4f79b41fb0 Id{n}"Bei Freunden wie dir...{n}was, Doktor?{p}Du gefällst mir, Citan.{n}Aber der da ist{n}unbedeutend.{p}Er ist schließlich nur ein{n}Versager. Ein Feigling wie{n}er verdient es nicht,{n}'Feis Existenz' zu sein.{p}Ein Jammerlappen, der{n}immer nur vor der{n}Wirklichkeit geflohen ist.{p}Er hat sich kein einziges{n}Mal gewehrt, wenn ich ihn{n}kontrolliert habe.{p}Ein Feigling, der sich{n}geweigert hat zu leben.{p}Man hätte ihn auslöschen{n}sollen. Aber er existiert{n}immer noch! Warum{n}verschwindet er nicht?{p}Verdammt... Mir graut{n}schon davor, mit ihm im{n}selben Körper zu stecken."
+f579-0106 e5b0a261b7059dc0 Citan{n}"Wechseln wir das Thema.{p}Ich wüsste gern, wie und{n}warum sich eure{n}Persönlichkeiten gespalten{n}haben.{p}Da du die Kontrolle hast,{n}nehme ich an, dass du die{n}Geschichte kennst.{p}Normalerweise spalten sich{n}Persönlichkeiten nicht so{n}wie bei dir.{p}Es sei denn, es gab in der{n}Vergangenheit irgendein{n}Trauma."
+f579-0107 878d679f6590bcf8 Id{n}"Ich soll dir von meinen{n}Erinnerungen erzählen?{n}Versteh mich nicht falsch.{p}Ich habe dir nicht das{n}Recht gegeben, mich zu{n}verhören.{p}Nur weil mich diese{n}Maschine festhält,{n}solltest du dein Glück{n}nicht herausfordern.{p}Wenn ich wirklich wollte,{n}könnte ich die Fesseln{n}sprengen und dich{n}zermalmen.{p}Vergiss das nicht."
+f579-0108 3c6bc124ca326b89 Citan{n}"Warum tust du es dann{n}nicht?"
+f579-0110 cc0c87b8ae0b2471 Citan{n}"Soll ich dir sagen, warum?{p}Du hast Fei nicht völlig{n}unter Kontrolle, nicht{n}wahr?{p}Deine Kontrolle über ihn{n}ist unvollständig.{p}Diese Fesseln zu sprengen{n}würde ungeheuer viel{n}geistige Energie kosten.{p}Wäre deine Energie{n}verbraucht, käme Fei wieder{n}zurück.{p}Im Grunde müsstest du von{n}der Bühne abtreten.{p}Und natürlich ist ungewiss,{n}wann du zurückkehren{n}könntest. Also wirst du es{n}nicht tun.{p}Irre ich mich?"
+f579-0111 0a4f2a5c8a033ecc Id{n}"Du kennst mich also nur{n}zu gut. Ich habe nicht die{n}volle..."
+f579-0112 0c36aa1d6d22d230 Citan{n}"Was ist los, Id?"
+f579-0113 9cbe0828db0e3d8e Id{n}"Du hast mich auf die{n}Bühne gezwungen.{p}Er wacht auf. Unter{n}normalen Umständen hätte{n}ich mich halten können.{p}Aber es geht nicht. Daran{n}ist nur diese Frau schuld.{p}Ihre Existenz macht Fei{n}widerstandsfähig."
+f579-0114 fc1321739068d7be Citan{n}"Meinst du Elly?"
+f579-0115 cd15dc0197f994cb Id{n}"Diese Frau... auch sie.{n}Alle. Ich muss sie...{n}auslöschen..."
+f579-0116 bfa6b702a6d8abff Citan{n}"Ich verstehe nicht. Ich{n}verstehe dich nicht, Id."
+f579-0117 364eff0f8271d900 Id{n}"Das musst du auch nicht{n}verstehen.{p}Aber wenn die Zeit kommt,{n}dann nimm es, wie es{n}kommt. Die Wirklichkeit{n}und den Tod..."
+f579-0118 29087d15e7797b54 Id{n}"Irgendwann bist auch du{n}an der Reihe... Man sieht{n}sich."
+f580-0000 30d4c62caf2b82f5 Fei{n}"Was ist das für ein Ort?"
+f580-0001 4be9f372a9350929 Fei{n}"Warum gibt es in einer{n}Anlage von Solaris{n}Hologramme von uns?"
+f580-0002 ba6c07c8e2f3dfcc Elly{n}"H-Hologramme von{n}uns...!?"
+f580-0003 4054b6f3dcfa508f {speed 255}□ Fei{n} Lammnummer 001589750{n} Fei Fong Wong{n} Ätherreaktion...Unendlich{n} Anima-Affinität...Unendlich{n} Bemerkungen{n} Kontakt.{p} Sofortige Beseitigung{n}nötig.
+f580-0004 7e549bcb038dd1b8 {speed 255}□ Elly{n} Ministeriumsnr. 6920188-2{n} Elhaym Van Houten{n} Ätherreaktion...Unendlich{n} Anima-Affinität...Unendlich{n} Bemerkungen{n} Möglicher Antityp.{n} Bergung und erforderliche{n} Analysen genehmigt.
+f580-0005 b66f6f17e1c816c2 {speed 255}□ Citan{n} Lammnummer 584921547{n} Hyuga Ricdeau{n} Ätherreaktion...240{n} Anima-Affinität...98{n} Bemerkungen{n} Keine.
+f580-0006 c4ec44b829dd32cc {speed 255}□ Bart{n} Lammnummer 221589542{n} Bartholomew Fatima{n} Ätherreaktion...210{n} Anima-Affinität...90{n} Bemerkungen{n} Nach Bergung der Anima{n} 'Dan' Animus-Anpassung{n} einplanen.
+f580-0007 7b42641a3ad77f25 {speed 255}□ Billy{n} Ministeriumsnr. 321658-11{n} Billy Black{n} Ätherreaktion...290{n} Anima-Affinität...92{n} Bemerkungen{n} Animus-Anpassung{n} einplanen.
+f580-0008 0dda8216bfd46b46 {speed 255}□ Rico{n} Testhybrid-Nr. 000-215914{n} Ricardo Banderas{n} Ätherreaktion...160{n} Anima-Affinität...85{n} Bemerkungen{n} Vom 'Ethos' als Testhybrid{n} erschaffen. Zur Messung des{n} Kampfpotenzials vom{n} Battling-Verband von Kislev{n} genutzt. Daten übertragen.{n} Animus-Anpassung einplanen.
+f580-0009 cf769bcd61eaad5c {speed 255}□ Emeralda{n} Codename Emeralda{n} Ätherreaktion...k. A.{n} Anima-Affinität...Keine{n} Bem. Nanomaschinenkolonie.{n} Datenanalyse abgeschlossen.{n} Annullieren und entsorgen.
+f580-0010 92dd9f27a164b27f {speed 255}□ {name 7}{n} Primitives Tier{n} Ätherreaktion...k. A.{n} Anima-Affinität...k. A.{n} Bemerkungen{n} Unbrauchbar.{n} Annullieren, entsorgen.
+f580-0011 bcf3b5fee0377cf8 {speed 255}□ Maria{n} Lammnummer 54109854{n} Maria Balthasar{n} Ätherreaktion...170{n} Anima-Affinität...74{n} Bemerkungen{n} Unbrauchbar.
+f589-0001 3449a13dd02dd348 Citan{n}"Das ist..."
+f589-0002 e6efa77e95f0d62e Citan{n}"Wahrscheinlich ein{n}Passwort in Form eines{n}Tonsignals."
+f591-0000 1bb52b219970da4b Fei, halt durch!{done 60}
+f591-0001 07157e59ae90dab2 Fei{n}"...{wait 20}...{wait 20}...{wait 20}...{wait 20}{n}D-du Verräter!!"
+f591-0002 65be875e3075a067 Fei{n}"Halt mich nicht auf,{n}Bart!! Er hat uns{n}verraten! Uns und Elly!"
+f591-0003 73a0614548f749e1 Fei{n}"Lass los!{n}Lass mich los!"
+f591-0005 d766ee9af647693d Fei{n}"Was... Aber Doc hat doch{n}gerade... Ist das wahr?"
+f591-0007 cc5defc2fb17d0a9 Fei{n}"So ist das also..."
+f591-0008 9efe4e09fe0fbd88 Fei{n}"Ganz sicher?"
+f591-0010 b5d447845ea63206 Fei{n}"Warte! Was ist mit Elly{n}passiert? Warst du nicht{n}bei ihr?"
+f591-0011 aff4f16bf95ba4e9 Fei{n}"Warum nur Elly...?"
+f591-0012 279298540dfa08d4 Fei{n}"Ist das der Grund,{n}warum... Elly...?"
+f591-0013 a82d37f857ac9a7b Fei{n}"Und was ist mit dir,{n}Doc...?"
+f591-0014 0cca6adf57c8fabf Fei{n}"Doc!{n}Ein Schwert...?"
+f591-0015 d82785c3b16cb6cb Fei{n}"...Verstehe...{n}...Aber..."
+f591-0016 46e1df6afd1bc2c7 Fei{n}"Du bist und bleibst ein{n}Schlitzohr, Doc..."
+f591-0017 ca4a6d103b31cb12 Bart{n}"Fei, bist du bei{n}Bewusstsein? Dann los! Wir{n}hauen ab!"
+f591-0018 4b39009150b09837 Bart{n}"H-hör auf! Fei!"
+f591-0019 01ea6b9776b6182e Bart{n}"Hör auf! Fei!{n}Du irrst dich!"
+f591-0020 47cc5c0761cf2cbb Bart{n}"Hmpf...{wait 32}{n}Wenn Billy es sagt, hörst{n}du zu..."
+f591-0021 b56e0fdb9ece7adc Bart{n}"Hör mir jetzt gut zu!{p}Dieser Limiter ist in{n}unsere Körper{n}eingepflanzt.{p}Und im Moment ist diese{n}Forschungsanlage der{n}einzige Ort, an dem man{n}ihn uns entfernen kann!{p}Citan hat Krelian und die{n}anderen Typen getäuscht{n}und uns hergebracht, um{n}den Limiter zu entfernen!"
+f591-0023 a15e388587adbe94 Bart{n}"Übrigens, Citan. Du hast{n}Feis Limiter doch{n}entfernt, oder?"
+f591-0024 ea559b95aac8c325 Bart{n}"Na also.{n}Dann nichts wie raus{n}hier!"
+f591-0025 54b27a9ad84c61ab Bart{n}"Der Grund ist mir egal!{n}Jetzt{p}helfen wir erst mal Elly{n}und dann schnell raus{n}hier!"
+f591-0026 7bce9b364ae343a3 Bart{n}"Yo! Citan! Überlass das{n}mit Fei und Elly mir!{p}Jetzt, wo der Limiter weg{n}ist, hat Solaris keine{n}Chance mehr!"
+f591-0027 c5e61c44807d664f Bart{n}"I-ist das dein Ernst...?"
+f591-0028 318b454104bcec00 Billy{n}"Beruhige dich, Fei!{p}Bart lügt nicht, Citan hat{n}uns geholfen!"
+f591-0029 e9b955b67eb279a2 Billy{n}"Kein Limiter?{n}Liegt das nicht daran, dass{n}Elly aus Solaris stammt?"
+f591-0030 c0ce58034a2c443d Billy{n}"Du hast recht.{p}Wenn wir hier versagen,{n}bringe ich die Leute in{n}Gefahr, die Ellys Eltern{n}zu Hilfe geeilt sind."
+f591-0031 55bf66a75aa7ab51 Billy{n}"Citan, wir gehen wie{n}geplant in Krelians{n}privates Forschungslabor.{p}Wir treffen uns dann am{n}vereinbarten Treffpunkt."
+f591-0032 ddd6ae3c1936947b Citan{n}"Das ist nicht der einzige{n}Grund, warum ich euch{n}hergebracht habe.{p}Wer von Solaris unabhängig{n}werden will,{p}muss die wirkliche Lage und{n}das wahre Gesicht von{n}Solaris kennen.{p}Wer was tut und warum."
+f591-0033 bc2896b4cdbb1e0d Citan{n}"Nach außen hin{p}hatte ich vom Kaiser einen{n}geheimen Befehl: Kontakt{n}zu dem Körper aufzunehmen,{p}den das Ministerium haben{n}wollte, die Daten zu{n}senden...{p}und den Körper nach{n}Möglichkeit herzubringen.{p}Das war mein Auftrag.{p}Deshalb blieb mir nichts{n}anderes übrig, als euch zu{n}täuschen. Bitte verzeiht{n}mir."
+f591-0034 bf7fb60bae0d2127 Citan{n}"Außerdem{p}musste ich in dieser{n}Anlage selbst etwas{n}überprüfen..."
+f591-0035 090cfaa5d7157d9b Citan{n}"Das erzähle ich euch,{n}wenn wir von hier{n}entkommen sind.{p}Es ist etwas, das ihr{n}wissen müsst."
+f591-0036 6cbf17b4a7e04c9d Citan{n}"...Was?"{wait 32}{n}J-ja, natürlich...{n}Das ist..."
+f591-0037 16734fd59d714527 Citan{n}"Elly wurde in Krelians{n}Forschungslabor gebracht.{p}Es ließ sich nicht{n}verhindern.{p}Es tut mir leid."
+f591-0038 7cc6c015b6086fe8 Citan{n}"Ich weiß es nicht...{p}Aber eines beunruhigt{n}mich... Als Krelian Elly{n}mitnahm,{p}hatte ich Gelegenheit, an{n}Ellys Zelldaten zu kommen.{p}Ich habe sie analysiert{n}und etwas sehr{n}Interessantes gefunden...{p}Verzeihung, ich meine...{n}etwas Ungewöhnliches.{p}Ihr wurde kein Limiter{n}eingepflanzt."
+f591-0039 043b06bca52da9e7 Citan{n}"Selbst den Bürgern von{n}Solaris wird bei der{p}Geburt ein Limiter{n}eingepflanzt.{p}Es gibt Ausnahmen bei{n}bestimmten Leuten wie{n}Ramsus und mir,{p}deren Limiter später{n}entfernt werden können,{p}durch eine Behandlung wie{n}die, die ich bei Bart{n}durchgeführt habe.{p}Aber dafür braucht man die{n}Erlaubnis des{n}Ministeriums."
+f591-0040 bde523b28df73578 Citan{n}"Es muss mehr{n}dahinterstecken. Ich kenne{n}den Grund nicht,{p}aber Krelian ist von ihren{n}Daten geradezu besessen."
+f591-0041 ea732fdb01582892 Citan{n}"Es gibt noch etwas zu{n}erledigen. Ich werde das{n}letzte Tor zerstören."
+f591-0042 b68dea5786db00cf Citan{n}"Ach ja!{p}Übrigens, junger Mann, was{n}die Wirkung der{n}Limiter-Entfernung{n}angeht...{p}Die Ergebnisse zeigen sich{n}nicht so schnell.{p}Eure physischen Limiter{n}haben sich bereits auf{n}natürliche Weise gelöst.{p}Entfernt habe ich den{n}psychologischen Teil.{p}Das heißt... die unbewusste{n}Furcht und Ehrfurcht vor{n}dem Ministerium und dem{n}Kaiser ist verschwunden.{p}Im Grunde könnt ihr nun{n}ohne Angst und ohne Zögern{n}gegen sie kämpfen.{p}Es ist nicht so, dass ihr{n}plötzlich stärker geworden{n}wärt."
+f591-0043 5921e3c7f1f7411f Citan{n}"...Ja. Yui hat es mir{n}gegeben, als ich aufbrach.{p}Bevor ich sie{n}kennenlernte, habe ich es{n}oft benutzt.{wait 10}{p}Doch lange Zeit hatte ich{n}geschworen, damit nicht{n}mehr zu töten.{p}Aber jetzt ist nicht die{n}Zeit für moralische{n}Bedenken.{p}Es wäre nicht gerecht,{n}wenn ich als Einziger{n}'unschuldig' bliebe."
+f591-0044 2939766fd919c61e Citan{n}"Ja?"
+f591-0045 accbbed30e58ee52 Citan{n}"Das liegt in meiner{n}Natur. Entschuldige,{n}verzeih mir."
+f592-0000 cca4a2b8bd360bc2 "Während des Alarms bleibt{n}die Wartungsluke{n}geschlossen."
+f593-0000 a6c03d0ab9b15bd7 Jessie{n}"Wo bleibt ihr denn so{n}lange!? Meine Munition{n}reicht nicht ewig!{p}Beeilt euch und pustet sie{n}weg!"
+f593-0001 1b650c13725cdfda Jessie{n}"...{wait 32}{n}Was zum Teufel treibst du{n}da?"
+f593-0002 401362b32a581f06 Jessie{n}"Du meinst den Kaiser...?{n}Bist du sicher, Hyuga...?"
+f593-0003 12ad6411158848db Jessie{n}"...Jaaaa!{n}Nichts wie weg hier!!{wait 35}{n}...Hä!?"
+f593-0004 2d1dec6e28bdcf9a Jessie{n}"Kahr, du bist zwar ein{n}Feind,{p}aber warum bist du so auf{n}diesen einen Jungen{n}fixiert!?{p}So warst du früher nicht!"
+f593-0005 9abd2dbd064dc3e1 Jessie{n}"Hey, wir gehen!{p}Keine Ahnung, was da los{n}war, aber für den hab ich{n}jetzt keine Zeit!"
+f593-0007 0605c4c3550bff01 Citan{n}"Tut mir leid. Ich habe{n}noch andere Dinge zu{n}erledigen."
+f593-0008 9557e875d2c56234 Citan{n}"Zu Seiner Majestät..."
+f593-0009 ced690b7f047c548 Citan{n}"Ja. Seine Majestät ist im{n}Bilde.{p}...Er sagt, wir sollen es{n}'ihnen' überlassen..."
+f593-0010 961581927859bd12 Citan{n}"So! Geschafft!!{n}Jessie!!"
+f593-0012 1459f8859693652e Citan{n}"Kahr, wir stehen nur auf{n}verschiedenen Seiten.{p}Ich wollte dich nicht{n}verraten. Ich habe{n}beschlossen, bei Feis{n}Gruppe zu bleiben."
+f593-0013 f0cc4abb50a4741f Citan{n}"K-Kahr..."
+f593-0014 a489b8d4fa6854f8 Citan{n}"Aber..."
+f593-0015 ab1f2761b7c24c05 Citan{n}"...{wait 45}Verstehe..."
+f593-0016 9491aa6645c20109 Ramsus{n}"Wo ist er...?{n}Hyuga..."
+f593-0017 c8b2bb8ee6c58b52 Ramsus{n}"Du also auch{wait 32}...{n}Auch du verrätst mich."
+f593-0018 932fc75c981637f8 Ramsus{n}"Hast du 'Fei' gesagt!?{p}Auch du... stehst auf{n}seiner Seite... Das{n}verzeihe ich dir nie!{n}NIEMALS!"
+f593-0019 8877e99a393b6821 Ramsus{n}"Schweig! Ich muss ihn mit{n}meinen eigenen Händen{n}erledigen...{p}Und ihr alle, die ihr mit{n}ihm gemeinsame Sache{n}macht, seid meine Feinde!{p}Feinde, die mir 'das{n}Meine' stehlen! Feinde!{n}Feinde, Feinde!!"
+f593-0020 fe843c858e53eccc Ramsus{n}"Ihr Verräter!!"
+f594-0000 7a9eb21eaf23027e Billy{n}"Laut Citan{p}müsste Krelians privates{n}Labor unter uns liegen."
+f595-0000 a4187891898ecdcf Fei{n}"Elly!!{wait 45}{n}...{wait 32}...{n}Alles in Ordnung?"
+f595-0001 93bab20810abdfc3 Elly{n}"Fei...{n}...Ja...{wait 23} ja, mir geht's{n}gut."
+f595-0002 df886dd037e7072f Bart{n}"Tut mir leid, euch beide{n}zu stören,{p}aber für ein rührendes{n}Wiedersehen ist jetzt{n}keine Zeit."
+f595-0003 140b62c80605304d Billy{n}"Schnell, hier lang."
+f596-0000 e4e0b3b9e6e9fbbf Elly{n}"Ich muss meine Eltern{n}schnell an einen sicheren{n}Ort bringen...!"
+f596-0001 574a7066a9841989 Elly{n}"Vater!{n}Mutter!"
+f596-0002 59d2cb6a302af7ca Elly{n}"D-danke, Hammer."
+f596-0004 7816b333715f9578 Citan{n}"Fei, beeilen wir uns!!{n}Hier finden sie uns{n}leicht!"
+f596-0005 2772f083aceb3987 Citan{n}"Hört mal alle her, wir{n}haben keine Zeit zu{n}verlieren."
+f596-0006 696f95da4077dca8 Citan{n}"Damit wir nicht{n}auffallen, sollten wir uns{n}in zwei Gruppen aufteilen.{p}Fei, du hast schon viel{n}geleistet, aber ich{n}möchte,{p}dass du vorausgehst und{n}noch zwei von uns{n}mitnimmst.{p}Geht von hier aus nach{n}Südwesten und überquert{n}zwei bewegliche{n}Verbindungsbrücken.{p}Dort findet ihr einen{n}Hangar, der nach draußen{n}führt.{p}Wir treffen uns an der{n}Fußgängerbrücke in der{n}Nähe.{p}Wenn du die blauen{n}Speicherwürfel ansprichst,{p}kannst du Kontakt zu den{n}anderen Gruppenmitgliedern{n}aufnehmen.{p}So kannst du ändern, wer{n}gerade in deiner Gruppe{n}dabei ist."
+f596-0007 a7ed78393d37476d Citan{n}"...Gut. Bitte übernimm{n}dich nicht."
+f596-0008 9f4f13108c795a48 Bart{n}"Hauen wir ab, solange es{n}noch geht!"
+f596-0009 c1a21994dd40f399 Billy{n}"Bleibt wachsam, bis alles{n}vorbei ist. Wir müssen{n}heil zurück!!"
+f596-0010 37d7163a6a191f38 Rico{n}"Diese Trottel in{n}Solaris... Hoffentlich war{n}ihnen das eine Lehre."
+f596-0011 130807f72f5e865a Rico{n}"Bedank dich bei Hammer!{p}Hammer hat deine Eltern{n}genau im richtigen Moment{n}rausgeholt. Stimmt's,{n}Hammer!?"
+f596-0012 e39b174753266219 Emeralda{n}"Fei-Kim, gehen wir{n}zusammen! Los!"
+f596-0013 e9c5bfa7beffe898 Emeralda{n}"Oh, da ist Fei!!{n}Fei-Kim ist da!!"
+f596-0014 cf428373408133a3 {name 7}{n}"Ich bin nicht in{n}Riesenform,{p}da bleibt einiges chu{n}wünschen übrig."
+f596-0015 ff1739e35844b853 Erich{n}"Fei, jetzt geht es uns{n}genauso wie dir."
+f596-0016 6c7e2284e393a3ef Erich{n}"Auch dir möchten wir{n}danken.{p}Ich hätte nie gedacht,{n}dass ich meine Tochter{n}noch einmal wiedersehe...{p}Danke, Hammer."
+f596-0017 51a26a66a7b610ac Erich{n}"Ich gehe schon mal zum{n}Hangar voraus und besorge{n}uns ein Transportmittel.{p}In Solaris herrscht gerade{n}Chaos.{p}Wenn ich allein gehe, kann{n}ich ein paar Beziehungen{n}spielen lassen."
+f596-0018 4661002403b5ce79 Erich{n}"Ja, ich weiß."
+f596-0019 d67fbb530532832a Erich{n}"Elly, Medena...{n}Bis bald."
+f596-0020 139db63dbd996036 Medena{n}"Fei, jetzt sitzen wir im{n}selben Boot wie du."
+f596-0022 6d1c59b56e33e66f Medena{n}"Liebling...{n}Bitte sei vorsichtig..."
+f596-0023 5045fd05d8256c76 Hammer{n}"S-s-schnell, lauft weg...{n}Ja, lauft weg.{p}Ja, genau!"
+f596-0024 c50198f3b5f3bc65 Vor der Flucht solltet ihr{n}euch gut ausrüsten,{n}also...{p}Das ist Hammers letzter{n}Räumungsverkauf!{n}     {speed 255}Gegenstände!{n}     Accessoires!
+f596-0025 cfd983c119f2a2f4 Hammer{n}"J-ja...{wait 32}{n}Ja... genau..."
+f596-0026 61b1eba049fd61de Jessie{n}"Früher war dieses Land{n}nicht so... glaub ich...{p}Na ja, vielleicht war ich{n}einfach nur zu jung."
+f596-0027 c43b059c7ce4cf4b Jessie{n}"Als ich die Tore{n}gesprengt hab,{p}hab ich hier und da den{n}Alarm abgeschaltet.{p}Es ist aber immer noch{n}gefährlich. Passt auf euch{n}auf!"

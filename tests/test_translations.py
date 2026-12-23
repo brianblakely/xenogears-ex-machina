@@ -108,6 +108,60 @@ class Fit(unittest.TestCase):
         self.assertIn("small font", tr.problems(row, "Va%", EXTRA)[0])
 
 
+class OwnFont(unittest.TestCase):
+    """A language with a font of its own (font.txt): Chinese."""
+
+    HANZI = "一二三四五六七八九十百千万，"
+
+    def characters(self):
+        extra = {c: tr.FONT_PAGES[0] + n // len(tr.FONT_SECOND) << 8 | tr.FONT_SECOND[n % len(tr.FONT_SECOND)]
+                 for n, c in enumerate([*self.HANZI, *map(chr, range(0xE000, 0xE100))])}
+        return tr.Characters(extra, extra, font=True)
+
+    def test_its_characters_are_wide_two_byte_glyphs_beside_the_games_own(self):
+        extra = self.characters()
+        self.assertEqual(tr.encode("一LV。", extra), bytes([0xE0, 0x10, 0x2B, 0x35, 0x88, 0]))
+        self.assertEqual(tr.width(tr.tokens("一LV。", extra)), 3 + 2 + 2 + 3)
+        # 238 characters a page, no second byte one of the controls' or of the game's two-byte glyphs' first bytes.
+        self.assertEqual(sorted({code & 0xFF for code in extra.values()}), list(range(0x10, 0xFE)))
+        self.assertEqual(extra[chr(0xE000 + 238 - len(self.HANZI))], 0xE110)
+
+    def test_its_lines_break_between_characters_but_not_beside_a_mark_or_in_a_number(self):
+        extra = self.characters()
+        original = text('Fei{n}"Hello{wait 9} there."', columns=24, rows=4)
+        wrapped = tr.wrap(original, "一{n}“一二三四五六七，八九十百千{wait 9}万LV100一二”", extra)
+        self.assertEqual(wrapped, "一{n}“一二三四五六{n}七，八九十百千{wait 9}万{n}LV100一二”")
+        self.assertEqual(tr.problems(original, wrapped, extra), [])
+        # A page's lines are filled anew without spaces between them, and end at sentences.
+        wrapped = tr.wrap(text("Hello", columns=24, rows=2), "一二三四{n}五六。七八九十{n}百千万一二三。", extra)
+        self.assertEqual(wrapped, "一二三四五六。{p}七八九十百千万一{n}二三。")
+        # Its last character is not left on a line alone, with or without a mark.
+        for end in ("", "。"):
+            wrapped = tr.wrap(text("Hello", columns=24, rows=2), "一二三四五六七八九" + end, extra)
+            self.assertEqual(wrapped, "一二三四五六七{n}八九" + end)
+
+    def test_the_menus_small_words_take_its_flat_characters(self):
+        extra = self.characters()
+        flat = chr(0xE000)
+        word = text("", columns=12, rows=1, group="menu text")
+        word.small = "word"  # six letters of 6 pixels
+        self.assertEqual(tr.problems(word, flat * 3, extra), [])
+        self.assertIn("at most 12", tr.problems(word, flat * 4, extra)[0])
+        self.assertIn("small font", tr.problems(word, "一", extra)[0])
+        self.assertIn("small font", tr.problems(word, "一", EXTRA | {"一": 0xFF80})[0])
+        row = text("FUEL", columns=8, rows=1, group="menu text")
+        row.small = "row"  # four letters of 8 pixels
+        self.assertEqual(tr.problems(row, flat * 2, extra), [])
+        self.assertIn("at most 8", tr.problems(row, flat * 3, extra)[0])
+
+    def test_a_text_its_font_would_misread_is_untranslated_until_it_is_translated(self):
+        texts = [tr.Text("f001-0000", "0" * 15 + str(n), markup, 52, 4, "field messages")
+                 for n, markup in enumerate(("{E0}{9A}", "{93}{9A}", "{FE3C}", "{FFFF}", "Hi", "..."))]
+        self.assertEqual([t.markup for t in tr.untranslated(texts, self.characters(), set())], ["{E0}{9A}", "{FE3C}", "Hi"])
+        self.assertEqual([t.markup for t in tr.untranslated(texts, tr.Characters(EXTRA), set())], ["Hi"])
+        self.assertEqual([t.markup for t in tr.untranslated(texts, self.characters(), {texts[0].hash, texts[4].hash})], ["{FE3C}"])
+
+
 class Entries(unittest.TestCase):
     def test_an_entry_is_named_by_its_texts_hash_carried_on_over_its_place(self):
         raw = bytes([0x25, 0x41, 0x45, 0x00])

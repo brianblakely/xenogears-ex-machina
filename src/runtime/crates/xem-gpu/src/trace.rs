@@ -588,7 +588,7 @@ impl VramRect {
     }
 
     /// The pieces of a rectangle that may run past the VRAM edges.
-    pub(crate) fn wrapped(x: usize, y: usize, width: usize, height: usize) -> Vec<VramRect> {
+    pub fn wrapped(x: usize, y: usize, width: usize, height: usize) -> Vec<VramRect> {
         let mut out = Vec::new();
         let (x, y) = (x & (VRAM_WIDTH - 1), y & (VRAM_HEIGHT - 1));
         let xs = [(x, (VRAM_WIDTH - x).min(width)), (0, width.saturating_sub(VRAM_WIDTH - x))];

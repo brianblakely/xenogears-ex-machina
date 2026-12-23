@@ -158,8 +158,9 @@ off plays that part as the original did.
 
 - The original English script, the
   [Perfect Works Build](https://github.com/PWBuild-Team/Perfect_Works_Build)
-  team's retranslation, French, Italian, Spanish and Brazilian Portuguese,
-  switchable at any time with no patched discs.
+  team's retranslation, French, Italian, Spanish, German, Brazilian
+  Portuguese and Simplified Chinese, switchable at any time with no patched
+  discs.
 - **Movie subtitles** in the language of the game text.
 - On a computer or Android, with your Japanese discs beside the North
   American ones: the Japanese release's text, or Japanese movies and battle

@@ -1,0 +1,964 @@
+mc222-0000 66929c25ec109a28 Angr.
+mc223-0000 19201d19be794a53 Pr.%
+mc224-0000 4ab80a62d18b4cb7 Abwehr
+mc225-0000 7a093e2acad6ef77 Ausw.%
+mc226-0000 ca4e90f96b9fd279 Aeth.
+mc228-0000 b3150d64a6d84094 AethAbw
+mc230-0000 3ca343c021183f4d Gew.
+mc235-0000 37dc10aa65c41b8c Agilit.
+mc243-0000 734f4638f06b8e07 Abwehr
+mc244-0000 9d26741a5639cd98 AethAbw
+mc245-0000 7850f10577a825aa Tank
+mc246-0000 69640c11c4a3d963 Reakt.
+mc247-0000 cd268d3f57320059 AethV.
+mc248-0000 cfb0a973179cf769 HitzMax
+mc291-0000 4e7327884f8dc483 Neues Spiel
+mc292-0000 55d6026ee2931a1a Fortsetzen
+mc293-0000 90714db145ce1c96 Ton
+mc294-0000 5863171b11a4c23b Beenden
+mc295-0000 78d01d47ae00d7dd Speichern
+mc296-0000 8f4cffc5bafba798 Laden
+mc297-0000 32a9b7ccd45a3947 Kopieren
+mc298-0000 5a8228d083b5dbb4 Löschen
+mc299-0000 c2f666a5234e7783 Status
+mc300-0000 c391d5c8272fe8b4 Ausrüsten
+mc301-0000 915b93ce0f6ced8c Gegenstände
+mc302-0000 3fdf049c87dd3564 Fähigkeiten
+mc303-0000 5a66f75a0bf78aa6 Gear
+mc304-0000 524280b586d8680d Datei
+mc305-0000 4c2fd9c8d280bdd2 Verlassen
+mc306-0000 8cd723b73632bd8d Techniken
+mc307-0000 30eb84a7f39b6004 Fähigkeiten
+mc308-0000 5bbdbce0792e4580 Ausrüsten
+mc309-0000 7bbfddb27ed83dd6 Kaufen
+mc310-0000 886d5e7ea561a848 Verkaufen
+mc312-0000 905d36194c933f38 Gegenstände
+mc313-0000 9bf7f82a888c2769 Waffen
+mc314-0000 7a6537bd3552c453 Accessoires
+mc315-0000 54e2f8875bc91f31 Ausrüstung
+mc316-0000 b35b86afe6ca555d Gear-Optionen
+mc318-0000 4fa4c046df2e2d17 Ausrüsten
+mc319-0000 92f365dbe6475ae6 Umsteigen
+mc320-0000 7e668a15cfee4504 Stereo
+mc321-0000 ab362bae4dc97179 Stereo breit
+mc322-0000 0408a9dd2c30eccf Mono
+mc323-0000 4241da82ef5cb534 Tuning
+mc324-0000 ccf237e32eb82b65 Waffen
+mc325-0000 3c5944c00aaff595 Teile
+mc326-0000 9c8012e9c1a15c18 Treibstoff
+mc327-0000 dba3037a22f7a53c Motor
+mc328-0000 48063a2868bd44fc Rahmen
+mc329-0000 b2197d8e94cc7e6d Panzerung
+md014-0001 037fdcc7464a5b99 Heilt 50 HP
+md014-0002 dc89b9b1b60f75d8 Heilt 150 HP
+md014-0003 5668939b5ca19fcd Heilt 500 HP
+md014-0004 9380aabb7583679b Heilt alle HP
+md014-0005 c28b8372f96531e6 Heilt alle HP der Gruppe
+md014-0006 a85b0a65732e5936 Füllt 10 EP auf
+md014-0007 8721d63bc300ee5d Füllt 20 EP auf
+md014-0008 1ee146341d53e890 Füllt 30 EP auf
+md014-0009 37d8bdeb17ca96ee Füllt alle EP auf
+md014-0010 8a65894123ae5e6e Belebt bei KO wieder
+md014-0011 54db709128f4dda5 Belebt wieder, heilt alle HP
+md014-0012 01d9ac8f0fb057f9 Entfernt PHY-Statuseffekte
+md014-0013 f30d07b928ecee0b Entfernt MEN-Statuseffekte
+md014-0014 84a7a5a4145b2448 Entfernt alle Statuseffekte
+md014-0015 f184335cb9550261 Wind +/Erde -
+md014-0016 33dc7637446c541f Erde +/Wind -
+md014-0017 038a22c925a5c57e Feuer +/Wasser -
+md014-0018 995b956cb2fa1998 Wasser +/Feuer -
+md014-0019 30673dbaa61a7d74 Erhöht die Abwehr
+md014-0020 eda233c1cbd5ad4b Erhöht das Tempo
+md014-0021 6638cb010e487016 Ermöglicht 'Totstellen'
+md014-0022 fb6888769254cdff Beendet 'Totstellen'
+md014-0023 26aa464654ca0a0a Blockiert PHY-Statuseffekte
+md014-0024 d92d70dcd45a7f68 Blockiert MEN-Statuseffekte
+md014-0025 36bd1dfef0ef3481 Beendet PHY-Hilfseffekte
+md014-0026 c5404e8cf5a04fef Beendet MEN-Hilfseffekte
+md014-0027 8a5f808234c402eb Beendet Ausrüstungseffekte
+md014-0028 9b3ac70c1240ee9a Gibt Angriffen Windelement
+md014-0029 d8d4a7c6a13b8ad0 Gibt Angriffen Erdelement
+md014-0030 1834ad45f64412c2 Gibt Angriffen Feuerelement
+md014-0031 73e2df6dfc1c86c7 Gibt Angriffen Wasserelement
+md014-0032 a1e35f1b5f14dd03 Waffenkraft +50% (Kampf)
+md014-0033 5b8dfb09acb48e48 Nur für Kämpfer
+md014-0049 b61534e4af712bf3 Füllt alle HP und EP auf
+md014-0050 9b0f7848c825591a Alle HP/EP der Gruppe voll
+md014-0051 2d9b9d2bfab0c5f3 Erhöht den Angriff um 1
+md014-0052 e75621d543f8445d Erhöht die Abwehr um 1
+md014-0053 60e4ef5fba73fa53 Erhöht den Äther um 1
+md014-0054 55f4cd845e379dea Erhöht die Ätherabwehr um 1
+md014-0055 4c5a0f986ab17f87 Erhöht die max. HP um 20
+md014-0056 604889935ff1f071 Erhöht die max. EP um 5
+md014-0057 3e57c5a04793acee Heilt 50 HP, nicht im Kampf
+md014-0058 e3ffa6eb9ee3ef1b Heilt 150 HP, nicht im Kampf
+md014-0059 d1bcdc3b959bd07c Heilt 500 HP, nicht im Kampf
+md014-0060 8453463a083de3da Lässt sich teuer verkaufen
+md014-0063 7318fa70d5a4d025 Füllt 10 EP, nicht im Kampf
+md014-0064 14672de51a2a340c Lieblingsspeise der Affen
+md014-0065 4faa9cef6b8475c0 Passt gut zu Milch
+md014-0066 3ad419f07d0d12b7 Passt gut zu Fisch
+md014-0067 4fd587d45b06c424 Extrem stinkendes Getränk
+md014-0068 faec51f566850107 Wasser der Kirche von Nisan
+md014-0069 f50767f6f44185f0 Leitungswasser aus Aveh
+md014-0070 cc4b7bb1d06d931a Kugeln und Gas nicht dabei
+md014-0071 340554fb4f9fef55 Modell 1:6, 24 Teile
+md014-0072 ee79f37d3831a18b Macht dich etwas schlanker
+md014-0073 0565a88c3d671204 Macht dich viiiel schlanker
+md014-0074 08316d25f0bef949 Macht dich etwas dicker
+md014-0075 90d8e840f3a77fa2 Macht dich viiiel dicker
+md014-0076 3a208d7f356c588c Schere-Stein-Papier-König
+md014-0077 77e820b28dca1b62 Versteckspiel-König
+md014-0078 d5874c69efeaf650 Fangspiel-König
+md014-0079 5a67a66160b010c6 Es funkelt wie ein Juwel...
+md014-0080 d4ad88051b1acdea Ein typischer Adamski-Typ
+md014-0081 c56d3204aef12a1c Für das Gear-Dock in Nortune
+md014-0082 11612e7d7b8cdbea Für Nortunes Kanalisation
+md014-0083 22b2e9033038ee58 Mit kunstvollen Gravuren
+md014-0084 8388661ca311955e 'Die Abenteuer von Big Joe'
+md014-0085 d3d87eb6b59cbf12 Nicht mehr besonders komisch
+md014-0086 be867ce26829d40f Hilfreiche Höllenpredigten
+md014-0087 67334306ee8a6de6 Es zappelt und windet sich
+md014-0088 296aa3c63090d25c Ein nahrhaft aussehendes Ei
+md014-0089 401e6d6fea0ae61b Von Züchtern empfohlen
+md014-0091 d9ea80572a0a27b9 Reißfester Faden
+md014-0092 6d414862a5da75d8 Musik-Disk für die Jukebox
+md014-0093 0b3d4a3012f3f848 Knuddelige Puppe
+md014-0094 bef276743d4d2401 Keine Kameras in der Arena
+md014-0095 a07bcfe27c320655 Alte Chu-chu-Holzstatue
+md014-0096 0f555399855e4720 Rostiger Schlüssel
+md014-0097 60a1fd72a10495bf Karte: Nortunes Kanalisation
+md014-0098 eeeff5c041a4536b Karte von Merkava
+md014-0099 5ed74a6e5cfb1b09 Karte vom Hangar in Shevat
+md014-0100 e78169edc0a2d424 Sieht nutzlos aus
+md014-0101 b3f5c6c7c6b1aa62 Ein weißer Stein
+md014-0102 961f3799dce1d2d4 Ein roter Stein
+md014-0103 616c9f19d5d20254 Ein schwarzer Stein
+md014-0106 6ccec98014a6d430 Karte für die Solaris-Basis
+md014-0107 2f741f04437fe63b Solaris-Ausweis, 3. Klasse
+md014-0108 95efa152b1fd1470 Igitt, pfui! Voller Läuse!
+md015-0000 98292e86a4ff23ac Kugelförmiger
+md015-0001 da2fb158017b6c99 Chi-Angriff
+md015-0002 b656ac6fa5dcece3 Heilt HP
+md015-0004 38e1834719c71f0d Angriff steigt
+md015-0006 a32bb2e72b0bb540 Konter, wenn
+md015-0007 34063a2f8b25df12 Gegner angreift
+md015-0008 053aea72a37eeeda Abwehr steigt
+md015-0009 23f87cae57873766 Angriff sinkt
+md015-0011 cc17831c28843571 Abwehr sinkt
+md015-0012 ce6fafc5544c99a9 Explosion aus
+md015-0013 88f990dce1e9bd00 Raum-Chi
+md015-0014 34c4d226999d87d9 Trifft Gegner/
+md015-0015 6aa35070f964d00d beendet Effekte
+md015-0032 606633e2a6205da0 Blitz
+md015-0033 820e22702e6b6655 Windangriff
+md015-0034 ca0964a635a96dac Erdwelle
+md015-0035 c962f89d8afdfccf Erdangriff
+md015-0036 30102b9edd2df512 Feuermantel
+md015-0037 447a70644b77cc2d Feuerangriff
+md015-0038 75a060f77f4e6d0c Schockfrost
+md015-0039 9a726da44a4ffc16 Wasserangriff
+md015-0040 7f94f4cf88391deb Hochspannung
+md015-0041 951d57ab9e70c722 Windangr. Zone
+md015-0042 7caf8e43e44e342c Erdrutsch
+md015-0043 65f69616a9f04ea8 Erdangr. Zone
+md015-0044 a115c8c2885e6e80 Einäscherung
+md015-0045 5d3d26c5cd314f4a Feuerangr. Zone
+md015-0046 2df1f4fed1c3a270 Großer Frost
+md015-0047 8467a4893ce76d9b Wasserangr. Zone
+md015-0048 aa3051cb2f852e5a Plasmablitz
+md015-0049 3b5d688aeddf8aa6 Windangr. alle
+md015-0050 66c8dabd3851b360 Lebend begraben
+md015-0051 781ce881a55ce3cc Erdangr. alle
+md015-0052 736ec1d1a17f282a Detonation
+md015-0053 49b577035334ac5e Feuerangr. alle
+md015-0054 6d5b4675a0fc85b7 Lawine
+md015-0055 e43e1b4fbee6acbd Wasserangr. alle
+md015-0066 11c2a7578627f98f Nächster Äther
+md015-0067 dcb3fb57073a9127 wirkt auf alle
+md015-0068 fa973155127471dc Blockiert
+md015-0076 1c119685ac027657 Entfernt PHY-
+md015-0077 7910c0580a98a2b3 Effekte
+md015-0078 a5ea547e8f5602f5 Entfernt MEN-
+md015-0084 131c8df00a532230 Nächste Runde
+md015-0085 9f54f6a0bd78c9b5 kommt schneller
+md015-0096 418c1e7ad19d6710 Gegner
+md015-0097 b7a06af7e6bc1c4b Präz. sinkt
+md015-0098 c6c72c01485825b3 Ätherangriff
+md015-0099 984d3ad0beaf1d98 mit Goldmünze
+md015-0100 6e3821b59b89206d Lenkt Angriffe
+md015-0101 fdd201af60efc8ae auf sich selbst
+md015-0104 fe49c8da2b5124ea Präz./Ausw. +
+md015-0106 6a31351ce9fa827b Konter gegen
+md015-0107 23928103656691dd Gegner
+md015-0108 c72c831ea259e43e Windkraft
+md015-0109 ec2338161ac81bdb für Angriffe
+md015-0110 62546dce54bcd9e0 Erdkraft
+md015-0112 ce6b974d9d0535a6 Feuerkraft
+md015-0114 513104b610cf572b Wasserkraft
+md015-0128 478564f18bf0e02c Entfernt alle
+md015-0132 419d1b60430c90e0 Heilt HP (alle)
+md015-0138 5dc7ef1c719fa584 Blockiert
+md015-0146 e76a0123e25ae483 Entfernt
+md015-0147 19e61b2953752227 KO-Status
+md015-0164 fd316bfe7950c94a Ätherabw. steigt
+md015-0166 0415f9cbb53e0088 Gatling-
+md015-0167 88ba49e695027f0c Geistschüsse
+md015-0192 9849d278794da735 Nanoblitz
+md015-0194 15e4e212b7c9cc7b Nanowürfel
+md015-0196 66ad22cf22cb270e Verbrennung
+md015-0198 f0cb8f32374058be Wasserfall
+md015-0200 47add2c0a6abf972 Luft zu Plasma
+md015-0204 8af0d2e23dfe4641 Feuersturm
+md015-0206 3dad4c76b0069bfd Geysir
+md015-0230 fe487ab22e47eda0 Gegner
+md015-0231 5cd1a68a3ae88e31 ignoriert dich
+md015-0232 25debd0ecb8e2521 Entfernt
+md015-0234 95ff514d7a630a65 Luftgeschoss
+md015-0236 6fb32eeb17e3f9b9 Titanenruf
+md015-0238 a9fee610befec4f4 Mystische Kraft
+md015-0239 d0bedf65f44e0521 Angriff (alle)
+md015-0256 30b2456465670bf7 Laserstrahl
+md015-0257 cef216b81c5d17bd aus dem Kopf
+md015-0258 7fff6d0ddd1c86fd Raketen
+md015-0259 8309dfce17d24218 aus dem Rücken
+md015-0260 90d4cf5c6273b522 Megafaust
+md015-0261 37096738af65241f PHY-Angr./neutral
+md015-0262 569bd772b0102c12 Gigatritt
+md015-0264 996b66a0e08371f0 Versiegelte
+md015-0265 1e002c7db3e878c1 Gravokanone
+md015-0291 dbf10ee7e28f291a wirkt auf alle
+md015-0301 846d5c54c4f8c897 PHY-Status
+md015-0303 38ba5e8524ff4951 MEN-Status
+md020-0000 5ce4b91dda3c077a Vergrößerter
+md020-0002 6d3e29186239b93c Heilung
+md020-0003 ef3ac3c245cc9d05 der Gear-Abwehr
+md020-0004 a447199a753e6b16 Gear-Abwehr +
+md020-0006 fdde0ab637c04471 Gear-Angriff +
+md020-0010 f0c9ea5e6f92c0ff Gravolinse
+md020-0011 25f78183b7bbe17f Raum-Chi-Angriff
+md020-0032 2bec09be7f97788f Verstärkter
+md020-0034 10056c5ece33d0a4 Heilung
+md020-0035 c01aef9fee813f37 der Gear-Abwehr
+md020-0036 04cac472a31fa691 Abwehr steigt
+md020-0038 38782947196d9d16 Angriff steigt
+md020-0073 6d1dd25fabf89a67 Windangr. Zone
+md020-0075 a3583f737099a63d Erdangr. Zone
+md020-0077 198099e58d11fb5f Feuerangr. Zone
+md020-0098 d81905be49df0785 Nächster Äther
+md020-0100 b82803be8ac7afca Barriereschild
+md020-0101 a8dc71a81669e580 gegen Erde
+md020-0103 2786e04b2972ae6c gegen Wind
+md020-0105 bca26c4584506041 gegen Wasser
+md020-0107 c767d159498dcad4 gegen Feuer
+md020-0109 cc5c27b7a47ed7e2 Gear-Angriff -
+md020-0111 fc85d6791191fb05 Gear-Abwehr -
+md020-0128 d9064a84139f5944 Gegner-Präz.
+md020-0129 15c67cfcd50a9523 sinkt
+md020-0130 eae11b9286905007 Wirft schnelle
+md020-0131 471855875af0dc7c Angriffsscheibe
+md020-0132 aacc76aa72092267 Windkraft
+md020-0133 622f662559e7ee20 für Gear-Waffe
+md020-0134 86ddc65000632f19 Erdkraft
+md020-0136 e30dd49e40f202af Feuerkraft
+md020-0138 4271b55b3b6d57e0 Wasserkraft
+md020-0192 f0cfd4be82c591c7 Schnellfeuer
+md020-0193 64993201c061331a Ätherangriff
+md020-0224 2726d374f4a9a6b6 Heilt HP
+md020-0296 49b0ab784bdfa1b3 Luft zu Plasma
+md020-0297 e050a8722ac1bbd1 Wind (alle)
+md020-0298 ada7cd64599be489 Lebend begraben
+md020-0299 52d1c9f2a172768b Erde (alle)
+md020-0301 f10a28281c4dd3a9 Feuer (alle)
+md020-0303 04ec147d576dd0ba Wasser (alle)
+md020-0321 baede6849d2cd93e Wind
+md020-0323 9ff1de64199f1ed0 Erde
+md020-0325 dff5f8f53b330092 Feuer
+md020-0327 a9648219e47fc279 Wasser
+md020-0329 fdba20c2a52e40c2 Wind (Zone)
+md020-0331 a1b1a1c6bd6f9694 Erde (Zone)
+md020-0333 64bbbc37a9f5d6da Feuer (Zone)
+md020-0335 a7c32e10ec2df5db Wasser (Zone)
+md020-0337 3e78431eb32be4c6 Wind (alle)
+md020-0339 46be49697011bdb0 Erde (alle)
+md020-0341 c22cfab397d82aa6 Feuer
+md020-0343 55c1eaff4545a62b Wasser
+md020-0386 e225ef7b55a4a18d Wirft schnelle
+md020-0388 4340fc90936395ad Windkraft
+md020-0390 f931c6aa431712d3 Erdkraft
+md020-0392 ba7ca5b3450109e5 Feuerkraft
+md020-0394 d95a03b0c2eeb3d0 Wasserkraft
+md020-0448 233958a83547a0d8 Schnellschuss
+md020-0480 557d11952ce5fbab Große Chi-Welle
+md020-0481 382bca94d0eced46 Gear-Angriff
+md021-0001 4aee527e4710f7f9 Rahmen-HP
+md021-0002 8e184d30c5bebeb0 Id-Modus
+md021-0003 d6ad41284f186af5 für 3 Runden
+md021-0004 11fc79edf9569390 X-Chi-Salve
+md021-0005 669f5c0212c25845 Äther/neutral
+md021-0006 94412fd3d97988be Strahlt Hitze ab
+md021-0007 c45ee9913b51503e Äther/Feuer
+md021-0018 e8609c324ad333c4 Lenkmodul
+md021-0032 dc3ca8490f744b46 Heilt Rahmen-HP
+md021-0034 57819620e5352cb8 Ygg-Feuerschutz
+md021-0042 e8455c5c9f35d075 MX-Werfer
+md021-0044 e11e675f0f3eb7e6 DMX-Werfer
+md021-0109 5402e4262e64735a Äther/neutral
+md021-0144 9b61f7bc10def364 Ygg-Hauptkanone
+md039-0004 3deb5d11aa2c475e Versetzt in Schlaf
+md039-0010 39fa3c9688bdca32 Gegner-STAB sinkt
+md039-0019 1f48c21c25522c1a Nutzt Gift
+md039-0021 493fb3d2f9e2b173 Äther sinkt
+md039-0031 bded107a8762b34c Rang A
+md039-0032 1cf30c340d130f44 Rang AA
+md039-0033 43a0407237068b6c Rang AAA
+md039-0050 5dfea41cac132f71 100 Schuss
+md039-0061 01ba6b77da67b563 Windangriff (100)
+md039-0062 a0afcce4147f5c0d Erdangriff (100)
+md039-0063 882d885fc89b25bb Feuerangriff (100)
+md039-0064 dfd064e60201eb60 Wasserangriff (100)
+md039-0067 41f5a2fd948c2c39 Windangr. unbegr.
+md039-0068 c2116470efd176b3 Erdangr. unbegr.
+md039-0069 4628214dcd8f4b81 Feuerangr. unbegr.
+md039-0070 d7febf22414869fa Wasserangr. unbegr.
+md040-0031 13308ff2e7c4c31e Ausweichen/Ätherabwehr +10
+md040-0032 48df75346a342ff0 Äther/Abwehr +10
+md040-0049 2be0a2bf177524f5 Abwehr steigt bei Freund-KO
+md040-0050 efc059f0258f0504 Abwehr sinkt bei Freund-KO
+md040-0090 de40c950ccce3dea Angriff +2
+md040-0091 de3d6350cccb5ac1 Angriff +5
+md040-0092 ddfb1e94103dd004 Abwehr +2
+md040-0093 de0550941046797f Abwehr +5
+md040-0094 5b1f52b09e179eff Präzision +2
+md040-0095 41c601b08fea3aae Präzision +5
+md040-0096 d252fad706b1fa01 Ausweichen +2
+md040-0097 d25660d706b4dd2a Ausweichen +5
+md040-0098 6ae8cad55c3fa1a2 Äther +2
+md040-0099 6ae564d55c3cbe79 Äther +5
+md040-0100 d9bfe248ec7fc76d Ätherabwehr +2
+md040-0101 d9c34848ec82aa96 Ätherabwehr +5
+md040-0102 309667cdffad1e00 Agilität +1
+md040-0103 30c961cdffd86d67 Agilität +2
+md040-0104 c5f59ee41c919203 Max. HP +10% / Heilung
+md040-0105 64c7c7fd5de4d493 Max. HP +25% / Heilung
+md040-0106 e24b3f277b5a1cab Halbiert EP-Kosten im Kampf
+md040-0107 a601e26e33b6fe33 Todesstöße schneller erlernt
+md040-0108 6890f7ec88169b38 Erhaltene Exp +50%
+md040-0109 a72335c9a2847dec Häufiger seltene Gegenstände
+md040-0110 132e760a74b5a43a Verdoppelt Hilfseffekt-Dauer
+md040-0111 6f5bf2bd11b9ac5f Todesstoß wie Himmelstaler
+md040-0112 e8823c53894e6ded Verdoppelt die HP-Heilung
+md040-0113 097b4bdd08a9426b Weniger HP, mehr Angriff
+md040-0115 90cac4d1371bfe0a Erhöht das Ausweichen
+md040-0116 0fea93d572f5778d Angriff/Ätherabwehr +10
+md040-0117 4840328e80e3ff46 Angriff/Abwehr +5
+md040-0118 1d6bf86b402a6683 Blockiert PHYSISCHE Effekte
+md040-0119 b6d29f15a5ad80c1 Blockiert MENTALE Effekte
+md040-0120 1a32372761ceeb38 Blockiert Gift
+md040-0121 7084630d4d16e17b Blockiert Schlaf
+md040-0122 b03fc9b0eb99d7a8 Blockiert Konfusion
+md040-0123 b65870e08bd631e1 Blockiert Vergessen
+md040-0124 545a768fcc743a53 Halbe Wartezeit je Runde
+md040-0126 43266c543e59340e 2x EP-Kosten für 2x Effekt
+md040-0127 c9888282880d7cc0 Blockiert EP-Raub-Angriffe
+md040-0128 265617bbadce6a9c Abwehr gegen Windelement
+md040-0129 da6deb00cfed8ece Abwehr gegen Erdelement
+md040-0130 bfd473317a15172c Abwehr gegen Feuerelement
+md040-0131 a0ea8725fc0991e3 Abwehr gegen Wasserelement
+md040-0132 b5ecd76f8919f485 Abgewehrtes Element heilt HP
+md040-0133 ee7ffba4351ac45d Verdoppelt Elementabwehr
+md040-0134 d51e7429d40b024a El.-Abw. stoppt Ätherwaffen
+md040-0135 39af7dd5a98c373a Von Chu-chu gebastelt (?)
+md040-0138 21d9c48081a65765 Schöpfer unbekannt (?)
+md040-0140 c7613e3c8a7857bc Äther und Abwehr +10
+md040-0142 e07167555cf4b6ff Schatz des Chu-chu-Stammes
+md044-0015 0be7ddd222dd983e Z-Leg. 20/5
+md044-0021 746cd4ec24039d65 Z-Leg. 30/10
+md044-0026 af5bbd6e254021fb Z-Leg. 40/15
+md044-0030 e4cbfa90fa6b940e RX-Metall 50
+md044-0031 466650fbe6786406 Z-Leg. 50/20
+md044-0035 215327911cac7173 RX-Metall 60
+md044-0036 31cd6446f1f17400 Z-Leg. 60/25
+md044-0040 184a849117739a4c RX-Metall 70
+md044-0041 668ebab15b0b4da5 Z-Leg. 70/25
+md044-0045 0ff2999112d0e779 RX-Metall 80
+md044-0046 dfe68706292873d0 Z-Leg. 80/30
+md044-0050 06e9f6910d981052 RX-Metall 90
+md044-0055 67febdea40a715de Z-Gold 100
+md047-0001 7a0462193aff1dc5 Panzerung 10
+md047-0002 5f9b31192beabca4 Panzerung 20
+md047-0003 68a3d419312393cb Panzerung 30
+md047-0004 4ea76319226b97ca Panzerung 40
+md047-0005 56d6861926eba4b1 Panzerung 50
+md047-0006 3d46d51918900dd0 Panzerung 60
+md047-0007 45802a191d18c432 Panzerung 75
+md047-0008 344bca191362c34d Panzerung 90
+md047-0009 54b271df3f9c7559 Panzerung 100
+md047-0010 fe3c6bdf0eaf2897 Panzerung 120
+md047-0011 e3d33adeff9ac776 Panzerung 150
+md047-0015 8535e8852ababda5 Panzerung 200/Äther-Pz. 50
+md047-0016 8afda4c5b89a7ce5 Panzerung 250
+md047-0020 f23ff5ce7fb3a777 Panzerung 300
+md047-0021 34b2c204acaa3e92 Panzerung 300/Äther-Pz. 100
+md047-0025 122729b57cefcbd8 Panzerung 400
+md047-0026 92dfdf7cfb9d7110 Panzerung 400/Äther-Pz. 150
+md047-0030 7a67b9bd229cd1a5 Panzerung 500
+md047-0031 1e5cf4201556c313 Panzerung 500/Äther-Pz. 200
+md047-0035 af47eda4bcaa98d6 Panzerung 600
+md047-0036 aefbb7b1bc249ad5 Panzerung 600/Äther-Pz. 250
+md047-0040 a1e9cdacb0a956c3 Panzerung 700
+md047-0041 8be9ae25a8c90c22 Panzerung 700/Äther-Pz. 250
+md047-0045 d7a381944b6fe834 Panzerung 800
+md047-0046 7ad52613c180fff9 Panzerung 800/Äther-Pz. 300
+md047-0050 3f40f19bf0925651 Panzerung 900
+md047-0055 87ea0359170f5f1d Panzerung 1000
+md048-0001 218cf73d39c62729 Für Weltall 1800HP
+md048-0002 31b48e01e4fcb4b5 Für Weltall 2100HP
+md048-0003 b2803f5271750d31 Für Weltall 2500HP
+md048-0004 d05d007924358033 Für Weltall 3000HP
+md048-0005 43314a3709c8d29d Für Weltall 3600HP
+md048-0006 659aebe3ba414015 Für Weltall 4300HP
+md048-0007 1c4cad36bb7aa6a8 Für Weltall 5100HP
+md048-0008 7d39ed16db3bf941 Für Weltall 6100HP
+md048-0009 e8ddc75ff1ba2f20 Für Weltall 7300HP
+md048-0010 05f5d9a6ea088165 Für Weltall 8700HP
+md048-0011 cef7eb6baccf6049 Für Weltall 10400HP
+md048-0012 05f89c831e3b080b Für Weltall 12400HP
+md048-0013 d63b71ba53f021e9 Für Weltall 14800HP
+md048-0014 1d5d4162889dc243 Für Weltall 17700HP
+md048-0015 60242a2cfc6a1523 Für Weltall 21200HP
+md048-0016 ed430321e59560b9 Für Weltall 25400HP
+md048-0017 252999dc0500234a Für Xenogears 30400HP
+md048-0021 91056eb66bd7f6bd Für Vierge 1500HP
+md048-0022 dbdeb05ef199ea2c Für Vierge 1800HP
+md048-0023 ee094f88f1593407 Für Vierge 2200HP
+md048-0024 2b793bd92cb07a5e Für Vierge 2700HP
+md048-0025 ad48c5bbb69ade65 Für Vierge 3300HP
+md048-0026 c73480e0c21b0903 Für Vierge 4000HP
+md048-0027 6b41e8d3dc1f917b Für Vierge 4800HP
+md048-0028 d6d36d832a41ff48 Für Vierge 5800HP
+md048-0029 c20d4a3a6a557e76 Für Vierge 7000HP
+md048-0030 91ee2ea52be1f513 Für Vierge 8400HP
+md048-0031 aae2e324e36dee04 Für Vierge 9800HP
+md048-0032 9cc3984346a46fac Für Vierge 12000HP
+md048-0033 d291fd4fd44e2529 Für Vierge 14300HP
+md048-0034 9495dac360f279d3 Für Vierge 17000HP
+md048-0041 aad81a981e2db6d4 Für Heimdal 2500HP
+md048-0042 55b1a36c0e8ac420 Für Heimdal 3200HP
+md048-0043 e3e2ed22af8a3cc2 Für Heimdal 3800HP
+md048-0044 9553c0d6aadad16a Für Heimdal 4500HP
+md048-0045 430ee8fbfcfd5e7c Für Heimdal 5400HP
+md048-0046 c4ebfa7aca3ff7bd Für Heimdal 6400HP
+md048-0047 dc9a6efa80b6c14e Für Heimdal 7800HP
+md048-0048 a8b41118ab7235ee Für Heimdal 9200HP
+md048-0049 9c30c2a59a068a05 Für Heimdal 11000HP
+md048-0050 ee6e08a7f990fd8f Für Heimdal 13000HP
+md048-0051 7ca18632f6b7a131 Für Heimdal 15800HP
+md048-0052 9d0bd34abf98108d Für Heimdal 19000HP
+md048-0053 c5dac05dba73ca38 Für Heimdal 23000HP
+md048-0054 de5965e8f4278324 Für Heimdal 27000HP
+md048-0055 027f8b047ab4062e Für Heimdal 32000HP
+md048-0061 0e5ad045f8ff596a Für Brigandier 1900HP
+md048-0062 7104ac8a401da080 Für Brigandier 2200HP
+md048-0063 e94bd93ebf19fe99 Für Brigandier 2700HP
+md048-0064 1e38645201526957 Für Brigandier 3200HP
+md048-0065 e48d3ed3addcdcc5 Für Brigandier 3800HP
+md048-0066 9d89d57054b30b16 Für Brigandier 4600HP
+md048-0067 788d490fed6d4f8f Für Brigandier 5400HP
+md048-0068 a06557506a531272 Für Brigandier 6400HP
+md048-0069 7cc06c130729226a Für Brigandier 7700HP
+md048-0070 2d9728e7030d06da Für Brigandier 9100HP
+md048-0071 1ce091ac90e61f98 Für Brigandier 11000HP
+md048-0072 3f2e03a7662bade6 Für Brigandier 13000HP
+md048-0073 50af5c9317d233b4 Für Brigandier 15800HP
+md048-0074 7cb4ae9c7649a82a Für Brigandier 18500HP
+md048-0075 3b7b2670ac271d6c Für Brigandier 22200HP
+md048-0076 088e699072ca52c2 Für Brigandier 26000HP
+md048-0081 8693bb6b6e1ae17a Für Renmazuo 6000HP
+md048-0082 6991a8ed6fda7577 Für Renmazuo 7200HP
+md048-0083 3da09a0e373a6cb6 Für Renmazuo 8600HP
+md048-0084 6c7521c5bd7a0775 Für Renmazuo 10200HP
+md048-0085 e21e43e172c49215 Für Renmazuo 12000HP
+md048-0086 138058e799585e69 Für Renmazuo 14200HP
+md048-0087 7652c9ddcdebf9fe Für Renmazuo 17000HP
+md048-0088 d1f2c327c9759dd4 Für Renmazuo 20800HP
+md048-0089 f97fdbf708025200 Für Renmazuo 24800HP
+md048-0096 0d48eceafd65e297 Für Stier 5800HP
+md048-0097 c47bbad1847ac717 Für Stier 6900HP
+md048-0098 589d20746107a00a Für Stier 8200HP
+md048-0099 f40c3868e28a981b Für Stier 9800HP
+md048-0100 8c1aa200359cc7e7 Für Stier 11700HP
+md048-0101 4d49d02cd895155a Für Stier 13800HP
+md048-0102 aca895e752315b60 Für Stier 16500HP
+md048-0103 3bc7e5f99aee951c Für Stier 20000HP
+md048-0104 1d8b87dfcf3ac61b Für Stier 25000HP
+md048-0105 d17083f9b7814b85 Für Stier 30000HP
+md048-0106 d6756ae71f5ae603 Für Stier 36000HP
+md048-0126 cc6caf19e1a63cc2 Für Seibzehn 18000HP
+md048-0127 b939e832696b0013 Für Seibzehn 22000HP
+md048-0128 c45ca47be152cfe8 Für Seibzehn 30000HP
+md048-0129 58043b7ec51d1d90 Für Seibzehn 38000HP
+md048-0141 4a7581ab70984c80 Für Crescens 14000HP
+md048-0142 f46b881c54b9848b Für Crescens 17200HP
+md048-0143 ca43f63c06216e9f Für Crescens 20800HP
+md048-0144 6572e68c3d1c483b Für Crescens 24800HP
+md049-0001 4305ba104fe51777 Leist. 2  Tank 1200
+md049-0002 f213383514bd8a9e Leist. 3  Tank 1200
+md049-0003 727ec92135609d59 Leist. 4  Tank 1200
+md049-0004 d0e16fcbfac9abd0 Leist. 5  Tank 1200
+md049-0005 e8928191c51e1813 Leist. 6  Tank 1200
+md049-0006 d6c61b0c434289fa Leist. 7  Tank 1200
+md049-0007 bc1576c24ca17ce5 Leist. 8  Tank 1200
+md049-0008 56b7efcf6418e2c1 Leist. 9  Tank 1500
+md049-0009 d64d1c5619492273 Leist. 10  Tank 2000
+md049-0010 ac7019bafba705e9 Leist. 12  Tank 2000
+md049-0011 cb67789bb690d62a Leist. 13  Tank 1700
+md049-0012 0d5f8b0eb34e6b7a Leist. 15  Tank 2000
+md049-0013 8f04d1120051ef5b Leist. 18  Tank 2000
+md049-0014 d2fa5902f654f457 Leist. 20  Tank 2700
+md049-0015 068ed8d1aeed9df0 Leist. 23  Tank 3000
+md049-0016 7ff74f82d701df60 Leist. 28  Tank 2200
+md049-0019 2d51d8e519e041d5 Leist. 30  Tank 4200
+md049-0020 2f73ad6f3eb5801e Leist. 35  Tank 3500
+md049-0024 aee821bd516e27df Leist. 40  Tank 5400
+md049-0025 3223eb8f0d11091d Leist. 45  Tank 4600
+md049-0029 45e0880491f3b145 Leist. 50  Tank 6600
+md049-0030 0fee1d0c379096ad Leist. 55  Tank 5800
+md049-0034 10a645560d4d4857 Leist. 60  Tank 7000
+md049-0039 39b68fb75c73c53f Leist. 70  Tank 8000
+md049-0041 ef1879ce7c4922fc Leist. 70  Tank 8900
+md049-0044 915868268b9415ec Leist. 80  Tank 2000
+md049-0049 1120d79ae2d8acdb Leist. 90  Tank 1500
+md049-0054 2dc2c641bdbb7e1e Leist. 100  Tank 1000
+md050-0011 f0e607427e7edb00 Kamera beschädigt
+md050-0022 72165690d3fb7a4a Kraftverlust
+md050-0023 332333edbc2dd22e Äth.-Masch. verstummt
+md050-0061 8b8de033f30183be Windangriff (100)
+md050-0062 5a0ef31d20db2e8c Erdangriff (100)
+md050-0063 edf8f6bda4fc1286 Feuerangriff (100)
+md050-0064 3b0e82f5e92bca09 Wasserangriff (100)
+md050-0065 a068b2069651f32e Bricht Elementabwehr
+md050-0067 f4bb5c1dff6a73a1 Windmun. (unbegr.)
+md050-0068 6cd134c473bc5193 Erdmun. (unbegr.)
+md050-0069 7561c8406c521819 Feuermun. (unbegr.)
+md050-0070 57649fc7c1373194 Wassermun. (unbegr.)
+md051-0001 ed26e401c65aca66 Abwehr der Panzerung +2
+md051-0002 ed237e01c657e73d Abwehr der Panzerung +5
+md051-0003 ed128001c6497770 Abwehr der Panzerung +8
+md051-0004 6dacb2041ad57b15 Abwehr der Panzerung +10
+md051-0005 541d01040c79e434 Abwehr der Panzerung +20
+md051-0006 5c4c240410f9f11b Abwehr der Panzerung +30
+md051-0007 4b585604077acc41 Abwehr der Panzerung +50
+md051-0008 1fc4f703eeb913b6 Abwehr der Panzerung +80
+md051-0009 31a2cdf998809f29 Abwehr der Panzerung +100
+md051-0010 6d8084041aaff200 Abwehr der Panzerung +15
+md051-0011 424fb3040241f51a Abwehr der Panzerung +40
+md051-0012 30ef2503f8666b20 Abwehr der Panzerung +60
+md051-0013 7aaf0a3f254486be Gelschaden -50%
+md051-0017 cabd0b67893b4d01 Strahlschaden -50%
+md051-0020 f93d23a350f4ca29 Elektroschaden -30%
+md051-0023 c10146f4f25a91ae Druckschaden -10%
+md051-0024 b47ef2892cf47ffd Druckschaden -20%
+md051-0025 237772804ea24aa8 Druckschaden -30%
+md051-0026 b09bd716a835748a Drehschaden -10%
+md051-0027 b280f010b341bbad Siegelschaden -50%
+md051-0028 c27fb543766a5ea0 Siegelschaden -75%
+md051-0029 7931eff771da3433 Engelschaden -30%
+md051-0030 168913e6b1c333c1 Engelschaden -50%
+md051-0032 6f3cd23a25bdd648 Äth.-Abw. der Panzerung +50
+md051-0033 87c03cacf0248baa Äth.-Abw. der Panzerung +100
+md051-0034 b31d3bad08b811a5 Äth.-Abw. der Panzerung +150
+md051-0035 7cd208c68fba0a19 Äth.-Abw. der Panzerung +200
+md051-0036 0489caebdda203a9 Abwehr gegen Erdäther
+md051-0037 eeebe86fdd7fc997 Abwehr gegen Windäther
+md051-0038 f669fdb2bfc527d4 Abwehr gegen Wasseräther
+md051-0039 d175cfcbf7a88287 Abwehr gegen Feueräther
+md051-0041 b4c4ef52e86207cd Erhöht Reaktion und Abwehr
+md051-0043 e2a1dd3b5b57709d Erhöht die Reaktion
+md051-0045 349c2d22173b515e Erhöht Agilität im Ödland
+md051-0046 4b0293eb17e24292 Erhöht Agilität im Schnee
+md051-0047 1939325c9175041a Erhöht Agilität in der Wüste
+md051-0048 69c0f4e9b6c741d0 Erhöht Agilität im Wasser
+md051-0049 ced0db75cd45ca4c Stärkt Äth.-Masch./Äth.-Abw.
+md051-0060 0c7f885726398d54 Strahlschaden -75%
+md051-0061 48699fb3757d89bb Elektroschaden -50%
+md051-0062 d03bfb893d299d22 Druckschaden -25%
+md051-0063 5b20c3fe6b85e312 Gasschaden -20%
+md051-0064 6b0e586d4de7b118 Schallschaden -100%
+md051-0065 e240ec436ac261a9 Engelschaden -100%
+md051-0066 cc2ecce5a4293955 Erhöht Agilität im Wasser
+md051-0069 2aaa790ce79419e8 Gelschaden -100%
+md051-0070 6792071ac69967ed Siegelschaden -100%
+md051-0071 7a5a0ab64d8f0e85 Katalysator
+md051-0077 732753b14afa4ca3 Spart Treibstoff
+md051-0078 f2b838e44ce4e054 Mehr Heilung bei 'Abwehr'
+md051-0079 9b7718464e3b1163 Stärkt die Äther-Maschine
+md051-0080 22d7ad33c012c8ff Verhindert Kameraschäden
+md051-0082 de7775113cdc7956 Kann Ätherwaffen blockieren
+md051-0083 97299e34e7c7fce5 Schützt die Äther-Maschine
+md051-0084 506e6f18b2e96208 Schützt den Gear-Motor
+md051-0085 e20a6300669dd8f7 Verhindert Piloten-Konfusion
+md051-0086 4120458463d97335 Stoppt Treibstofflecks/-raub
+md051-0087 5f0ca74cdbd03af2 Verhindert Abwehrverlust
+md051-0088 d4d1be6918c2508a Verhindert Status 'Trägheit'
+md051-0089 594d57287a48289c Verhindert Panzerkorrosion
+md051-0090 823adcd8f385099b Heilt 10% der Rahmen-HP
+md051-0091 8f52f82fe3a7a27d Heilt 30% der Rahmen-HP
+md051-0092 dad098de4fec211f Heilt 50% der Rahmen-HP
+md051-0093 92c394eae7e9cfb1 Heilt 70% der Rahmen-HP
+md051-0094 cc71e92d11d32973 Heilt 90% der Rahmen-HP
+md051-0095 023ce90754b1e9d2 'Aufladen' entfernt Effekte
+md051-0096 a98d55cd0ae211d6 Erlaubt Todesstöße Stufe 1
+md051-0097 02b57bd9648e799b Erlaubt Todesstöße Stufe 2
+md051-0098 b7a616843901b598 Erlaubt Todesstöße Stufe 3
+md051-0099 e7e88e591b0e3cf9 Motorleistung +20%
+md051-0100 cb89aa61971de706 Motorleistung +50%
+md051-0101 77cb0aaf9606d9a3 'Aufladen': +50 Treibstoff
+md051-0102 765143f36d8d23d9 'Aufladen': +100 Treibstoff
+md051-0103 fdf9eb9e055fcf48 'Aufladen': +200 Treibstoff
+md051-0104 7189c9f1f3b940cd 'Aufladen': +500 Treibstoff
+md052-0012 7bd5b9c9cb729818 Legt
+md052-0014 e5e6e0e38f30be49 schlafen
+md052-0019 97f5d3734dd578aa Angriff
+md052-0021 66e55417893328e0 Erde
+md052-0031 7009c37c54e4c47b STAB
+md052-0057 f0507ed7d30dbacd Nutzt
+md052-0058 e0f4636d9afe43e2 Gift
+md052-0063 2df92707590e1df3 Äth.Abw.
+md052-0093 371d9c19d73dc97c Rang
+md052-0151 f0fadc478bb9e602 Schuss
+md052-0203 bbbbdee7238e0439 unbegr.
+md053-0093 fac7048020eb565a Ausw.% /
+md053-0095 3575339ec78ccce5 +10
+md053-0096 60904d01f6681a81 Äther /
+md053-0097 aeff30969c0c3e02 Abwehr
+md053-0148 caacd83efd080c04 + falls
+md053-0149 b9c4a31cfd66a747 Freund KO
+md053-0151 c86f52e86ce2dd85 - falls
+md053-0270 e05677376bacf234 Angriff
+md053-0271 199d83db95cc3745 +2
+md053-0274 19a0e9db95cf1a6e +5
+md053-0282 bf3ed942d3da9529 Präzision
+md053-0288 9204e62c6bde740f Ausw.%
+md053-0294 801270fddab59abc Äther
+md053-0306 22a29b6d2c890d19 Agilität
+md053-0307 197821db95ac7482 +1
+md053-0312 3f330e47aff2db7c Max. HP
+md053-0313 08bdebe5dd02059a +10% und
+md053-0314 e305bc5f51d01ef7 Heilung
+md053-0316 5d5b148dd812b1f6 +25% und
+md053-0318 9e82b4d6bba0b988 Halbiert
+md053-0319 7a18781e561cdcb9 EP-Kosten
+md053-0320 2607839951bf2960 im Kampf
+md053-0321 26bef85f491e3bb4 Todesstoß
+md053-0322 1e8d1edd7ac2d4d1 schneller
+md053-0323 5564047a5791567c erlernt
+md053-0324 1820ca968c23097a Erhaltene
+md053-0325 ed80e1a81ace1a0d Exp
+md053-0326 6134beabf955e7eb +50%
+md053-0327 0eb7e9677479f274 Mehr
+md053-0328 12ef0f9403d24a90 seltene
+md053-0329 fb474e33a6a783bd Beute
+md053-0330 e33bc1f4c4dc9b8d Hilfs-
+md053-0331 9a712231a309e25c effekte
+md053-0332 c93b0b1f9621fa0b Dauer x2
+md053-0336 3b7e39cb166e73e6 Doppelte
+md053-0337 a0e71905d695ba52 HP-Menge
+md053-0338 93b78cf8055d67f5 geheilt
+md053-0339 d0aced77cd4fed00 Weniger
+md053-0340 c8a64fec9036ea73 HP: mehr
+md053-0341 9f6311b40844b078 Angriff
+md053-0342 79761faf94abdbaf Erhöht
+md053-0348 df9e352bf6a8b251 Angriff/
+md053-0353 3059c09f42ea0fcd +5
+md053-0355 08851ffe04773e7a PHYSISCHE
+md053-0356 e26e5d82a110a01e Effekte
+md053-0358 a27fcce24ec22190 MENTALE
+md053-0362 135896226f01e193 komplett
+md053-0364 96a25f3067897f2d Schlaf
+md053-0370 e92444d540e1c9c9 Vergessen
+md053-0372 1d867cbe9ac46d17 Halbe
+md053-0373 c258dc8433e39b29 Wartezeit
+md053-0374 3bd407799e3dcc35 je Runde
+md053-0378 1303034eca3eab4a Kostet
+md053-0379 0bcb7db35840f570 2x EP für
+md053-0380 05d8e3353653d242 2x Effekt
+md053-0382 46b5dc028973a210 EP-Raub-
+md053-0383 dee6b12bf60cc7ab Angriffe
+md053-0385 e5d1a21dfd69ca93 Wind-
+md053-0386 99e3ff4fc82f00eb Element
+md053-0388 87ccfccebcd97d6f Erd-
+md053-0391 f874385d1c13831b Feuer-
+md053-0394 c312d8267758c40e Wasser-
+md053-0396 5ce0336f322f9b2e Abwehr-
+md053-0397 7acd99cee840880c element
+md053-0398 e0b90b65ee9f5895 heilt HP
+md053-0399 eb6555dce63fb754 Doppelte
+md053-0402 fd1146a17252b75d El.-Abw.
+md053-0403 92b6584e3e740b79 stoppt
+md053-0404 114dc2e00f4ed0d5 Äth.Waffe
+md053-0405 c61c940088f54b6a Gebastelt
+md053-0406 821556183a7d4ed4 von
+md053-0414 05d42de9c4bad404 Schöpfer
+md053-0415 44b01c2e1ba6671f unbekannt
+md053-0427 c223dbc965b27f36 Stammes-
+md053-0428 c8317292a82b532c schatz
+md054-0030 88747edfdd686b0f Trägheit
+md054-0033 3f3c139fdd10e9dd Kamera
+md054-0034 51494c07898cd288 defekt
+md054-0066 e3c323b3aa09ca3b Kraft-
+md054-0067 9bd035a8b4ab3433 verlust
+md054-0069 69f8914fa2e8088b Ä-Masch.
+md054-0070 a4827e6509c43217 stumm
+md054-0197 55a0c05984ebd69f El.-Abw.
+md055-0011 1996b7db95c670f3 +8
+md055-0014 f34b461f53ca7360 +10
+md055-0017 53004f1f8a1ec9d9 +20
+md055-0020 49f7ac1f84e5f2b2 +30
+md055-0023 5b583a1f8ec17cac +50
+md055-0026 41d6211f8071726f +80
+md055-0029 33a64b3b614191a6 +100
+md055-0032 f377741f53effc75 +15
+md055-0035 6460dd1f93fa53d3 +40
+md055-0038 3008d31f76398355 +60
+md055-0039 304e3265606465c0 Gel-
+md055-0040 7a13282353e1e298 Schaden
+md055-0041 43daa50e1daa72f4 -50%
+md055-0051 872388522320b12f Strahl-
+md055-0060 8a971c3178ffefbd Elektro-
+md055-0062 8fa1211e3f500986 -30%
+md055-0069 257dbd6bd2ede2c4 Druck-
+md055-0071 f22ecd2eff4ff0b0 -10%
+md055-0074 23d841272057354b -20%
+md055-0078 f6d44abe7a6dbfd0 Dreh-
+md055-0081 93c190926165b1b3 Siegel
+md055-0086 5210fffd9d952065 -75%
+md055-0097 c57b45548ffb81dd Äth.-Abw.
+md055-0104 a3ac023ba08a7549 +150
+md055-0107 288d7797b284f49d +200
+md055-0124 42d023e1d790b85f Reaktion
+md055-0125 079796f9e8565375 & Abwehr
+md055-0137 314f8c22947b0d04 im Ödland
+md055-0140 a8c39c6e4fcca764 im Schnee
+md055-0143 2016b902645b9388 in Wüsten
+md055-0146 40290001738b95de im Wasser
+md055-0149 a30b242ab92b206c & Äth.Abw.
+md055-0188 82a6322755e734e0 -25%
+md055-0189 6dddd0646141c7db Gas-
+md055-0192 24f1e00fef8e8390 Schall-
+md055-0194 688cf6dd4a5d0d1e -100%
+md055-0200 850da59bccf317e3 im Wasser
+md055-0231 d944ccccfa6b66b2 Spart
+md055-0233 12b72d99abcd7fb1 ein
+md055-0234 5b255caf3099d688 Erhöht
+md055-0235 efdc585caedc5450 Abwehr-
+md055-0239 82d46e28f6564143 Kraft
+md055-0240 cc6f0dfb5c1dafeb Verhindert
+md055-0242 a886bb68f13e2799 Schaden
+md055-0246 0f05eb42e835a199 Blockiert
+md055-0248 7b3ef71878166243 Waffen
+md055-0249 f2ecc711661bb08e Schützt
+md055-0253 b7495455f5e186e2 Gear-
+md055-0256 bad62ca7fa82d250 Piloten-
+md055-0258 a788cbd292fd1301 Stoppt
+md055-0259 b22a9007feb2c6c9 Tanklecks
+md055-0260 cfaa9cd95a321a35 und -raub
+md055-0262 06e722c3b35c8bca Abwehr-
+md055-0263 5f6c6aad1e738037 verlust
+md055-0265 437f0a68159766bb 'Trägheit'
+md055-0269 110214099572910e Korrosion
+md055-0270 6c0fb3186138bffb Heilt
+md055-0271 da318230eb540169 10% der
+md055-0274 f2665caf2d17a27f 30% der
+md055-0277 aaaf6d36f6192dd5 50% der
+md055-0280 264d1a50022da8bb 70% der
+md055-0283 00744bf04347e041 90% der
+md055-0285 06d073cea740f862 'Aufladen'
+md055-0286 ada26f52b001073a entfernt
+md055-0287 7d16d7128c2aac3e Effekte
+md055-0288 e4b3c26be016c210 Erlaubt
+md055-0289 1155e067688677df Stufe-1-
+md055-0290 78f3188d58feb5de T.Stöße
+md055-0292 1159466768895b08 Stufe-2-
+md055-0295 115cac67688c3e31 Stufe-3-
+md055-0298 0d96a9f8ad40acc7 Leistung
+md055-0299 1c7c383cf700cd80 +20%
+md055-0302 fcb03455f9dbc267 +50%
+md055-0304 93922af8053da532 bringt
+md055-0305 af11c60be2f3c44d 50 Sprit
+md055-0308 7a42f77e96fc879b 100 Sprit
+md055-0311 586b345598631b06 200 Sprit
+md055-0314 aca549eb63b3ea17 500 Sprit
+ml003-0000 df78ff1299c0cecd Neues Spiel
+ml003-0001 f09f876134968303 Fortsetzen
+ml003-0003 0c15be88b05b6b5c Ausrüstung
+ml003-0004 d41b406ec417f6ed Gegenstände
+ml003-0005 2a6295f360d65b26 Fähigkeiten
+ml003-0007 13eedaf558a2f894 Datei
+ml003-0008 2febc4e658aa85c9 Ton
+ml003-0010 997b889229d85a90 Verlassen
+ml003-0013 1603966b99affc62 Kaufen
+ml003-0014 77ad7194956ee5f4 Verkaufen
+ml003-0015 ec17419ce629755e Guthaben
+ml003-0016 8006b52111d0dd33 Techniken
+ml003-0018 1791c9dabe07b510 Ausrüsten
+ml003-0020 e780f76bb659c02a Accessoires
+ml003-0022 ad29ad7d8794d00d Karte 1
+ml003-0023 ad3aab7d87a33fda Karte 2
+ml003-0024 e13291a69775fc1a Laden
+ml003-0025 6e4d1423316b9777 Speichern
+ml003-0026 101cad1515d9119f Kopieren
+ml003-0027 ae247d5ba963ca6b Löschen
+ml003-0028 4bb0502758ecca75 Gruppe wechseln
+ml003-0029 5c064e353111c091 Name wählen
+ml003-0032 d95b832f0311d2de Prüfe Memory Cards.
+ml003-0033 f86e0ab37a1c9ed5 Keine Memory Cards
+ml003-0034 3bd3175d20a0a82e einstecken/entfernen.
+ml003-0035 b4177832611ab8f4 Keine Memory Card
+ml003-0038 fc51062cc664adeb Wird formatiert
+ml003-0041 6fb6dfd767a7ac61 Die Memory Card in
+ml003-0042 b2c36383ddfb58ee Steckplatz 1 ist
+ml003-0043 5e2005af2ad09c73 nicht formatiert.
+ml003-0045 0cc2ad564011ceab Steckplatz 2 ist
+ml003-0047 befc325913c4f11e Memory Card
+ml003-0048 e82368a3036ebbc2 formatieren?
+ml003-0049 a8d96ac6d1fc0a8f    Ja           Nein
+ml003-0050 7d6a7f2a1f6cca22 Wird gespeichert
+ml003-0053 836bb30d000d8b56 Fehler beim Speichern.
+ml003-0054 c3fa5a89b0fcddf5 Versuche es erneut.
+ml003-0056 994e2412847a04da Alten Spielstand
+ml003-0057 d7988614c6c2df93 überschreiben?
+ml003-0059 dcc783c58722ccc2 Wird geladen
+ml003-0062 5f12904002ebbd10 Datei nicht lesbar.
+ml003-0065 ab81d2a813cc4ea5 Wird kopiert
+ml003-0068 0644142e85ab6c5e Fehler beim Kopieren.
+ml003-0071 3d553356a7ce1a25 Auf die Memory Card in
+ml003-0072 62b6a85bddf6185b Steckplatz 1 kopieren?
+ml003-0074 42705d40c923950a Stecke bitte eine
+ml003-0075 686b533d5f9c4d50 Memory Card in
+ml003-0076 aa007623f377057a Steckplatz 1.
+ml003-0077 5d46012cbf223409 Kopie unmöglich: Datei
+ml003-0078 051b2e91e15b98ab bereits auf der Karte
+ml003-0079 8c6695f0a3fbaa10 in Steckplatz 1.
+ml003-0080 5bb173cbf57ef4be Wird gelöscht
+ml003-0083 c7f6f2948baf1792 Fehler beim Löschen.
+ml003-0086 c64b0314ef7d651f Diese Datei löschen?
+ml003-0089 7a75e4ac0486cf32 Willst du sie
+ml003-0090 0f8efdf784e4360a wirklich löschen?
+ml003-0091 f15a0570cf7514c4 Löschen       Zurück
+ml003-0092 9a917dd999838fcc Fertig
+ml003-0095 28ac332131e2f29d Dieser Block ist frei.
+ml003-0096 d8fd6eccfa2ec455 Speichern?
+ml003-0098 8805fcf9fc16c1cf Keine Daten.
+ml003-0101 eb5631d1b85662e0 Diese Datei laden?
+ml003-0114 0cf5f5e49f3d454f Pistole
+ml003-0115 e0a75128d6459fca Ätherwaffe R
+ml003-0116 e04ef528d5fa8da0 Ätherwaffe L
+ml003-0117 09c406084c9ffb2a Kanone
+ml003-0118 a824d59d9134c198 Todesstöße
+ml003-0120 2d020d09a1320ccb Einsteigen
+ml003-0121 f2b5165d100a42db Aussteigen
+ml003-0122 c8d8321e051e091d Treibstoff:
+ml003-0124 4774ae9dc6aef89d Vorrat
+ml003-0127 67a627f06c7099af      Nein       Ja
+ml003-0128 3c748a158d123cc3 Willst du wirklich
+ml003-0129 0a80aa817a01dfbc nicht speichern?
+ml003-0131 ac1be6ac08bb824e DISC 1 EINLEGEN
+ml003-0134 abefb8ac0895f939 DISC 2 EINLEGEN
+ml003-0137 f7f98884e6138aac FALSCHE DISC
+ml003-0140 0919299d3c9e7069 Käufe abbrechen?
+ml003-0143 2d0cdf4f27a53f3a Summe         G.
+ml003-0144 a13bc93e66dcc647 Einverstanden?
+ml003-0146 20e338c3e0ba8195 Verkäufe abbrechen?
+ml003-0152 409d215e3ccd7e75 Wähle ein Mitglied.
+ml003-0158 360adbec3ff6c3f6 Motor
+ml003-0159 03ef790602f2bf7d Rahmen
+ml003-0160 5154cacda5a402e9 Panzerung
+ml003-0162 d06fde598599c27e Treibstoff
+ml003-0163 209f106cdfa6a76c Ausrüstung wechseln?
+ml003-0166 29b0aa44558dfea9 HP und Tank auffüllen?
+ml003-0169 44c09872450c90e4 Nicht genug Geld.
+ml003-0170 b6e097f6170620ad Maximum kaufen?
+ml003-0172 acb2aa4869eed0b7 Keine freien Blöcke
+ml003-0173 1654f935ac43e0e8 vorhanden.
+ml003-0175 0e2ab443c19c6986 Diese Ausrüstung ist
+ml003-0176 d54e697295f0b39b nicht besser als
+ml003-0177 dd98287954ac9167 die aktuelle!
+ml003-0178 94c0fd4bb457ce59 Trotzdem wechseln?
+ml003-0181 625d9480fc822724 Gear-HP reparieren?
+ml003-0184 5646d598878d8e16 HP und Treibstoff
+ml003-0185 4b0202a5e2c031a4 sind am Maximum.
+ml003-0186 ae80207dbc901896 Auffüllen unnötig.
+ml003-0188 d351e75c1dbe070a Steckplatz 2 kopieren?
+ml003-0192 7eb10f23daef0c23 Steckplatz 2.
+ml003-0195 a76d30d7b2b2d6c7 in Steckplatz 2.
+ml003-0196 7d6c5754701cf17e Kein Spielstand von
+ml003-0197 34f2857d73aa6064 Xenogears. Speichern
+ml003-0198 a7b072de0c797011 erst nach dem Löschen.
+mm000-0006 9813b2ec12c0e71f Turnier starten
+mm000-0007 8da2cd9ed8eab209 Spieler gegen Computer starten
+mm000-0008 fb1fee28d5e4ca7e Spieler 1 gegen 2 starten
+mm000-0009 8a66d05d80685f7b Demo-Modus starten
+mm000-0010 6025a45e5e8db0cb Anzahl der Runden festlegen
+mm000-0011 147ad315c2b51e17 Stärke des Computergegners
+mm000-0012 3d1fb3f5a2b42d63 Gummiband-Modus einstellen
+mm000-0013 fb591fa93c33d0f7 Kampf fortsetzen
+mm000-0014 5faba5e44a2a0ae4 Beenden und zurück zum Menü
+mm000-0015 fd9af4e4262120a8 Spieleinstellungen ändern
+mm000-0016 3646b2bbce163e7a Übung fortsetzen
+mm000-0017 507aac3c33f63cea Übung beenden
+mm000-0018 8550c3770c185c72 Algorithmus des Gegner-Gears...
+mm000-0019 6942055720f57f6b Bewegungstempo (Standard=4)
+mm000-0020 a0cb36965a4c823b Zeitlupe (Standard=30fps)
+mm000-0021 35fe3dcffca39192 Modus 'Nichts tun'
+mm000-0022 efe31fb71e7bf3cb Modus 'Nur Abwehr'
+mm000-0023 195c15094521168b 'Mit Controller 2 steuern'
+mm000-0024 f3adf6ac97b7c8e9 Modus 'Wilder Angriff'
+mm000-0025 8e692708b01ce69c Modus 'Nahangriff'
+mm000-0026 0e8a4c39bc48ab4b Modus 'Ätherkugel-Angriff'
+mm000-0027 a8c3dbe15ec3f8a8 'Sprung + Ätherkugel-Angriff'
+mm000-0028 7fac615fc98f16be Modus 'Nur springen'
+mm000-0029 43be7e103d30e0cf Modus 'Verfolgen'
+mm000-0030 e0ec6b91bd5125cd Modus 'Weglaufen'
+mm000-0031 ee89801b1c8f22e4 Modus 'Rückwärts-Booster'
+mm000-0032 3e9dd5aec52f0028 Battling, Stufe LEICHT
+mm000-0033 301d808790b0ee7b Battling, Stufe NORMAL
+mm000-0034 bbe88c1dc4871ecf Battling, Stufe SCHWER
+mm000-0035 cd153b1ad5b6f037 Modus für Gear 1 wählen
+mm000-0036 e52b3433bd8f4092 Modus für Gear 2 wählen
+mm000-0037 43318720395c233a Wähle deinen Gear
+mm000-0038 39f3dbd5227824e1 Wähle den gegnerischen Gear
+mm000-0039 a9b9a24877184755 Wähle den ersten Gear
+mm000-0040 e0dd4929f962ade5 Wähle den zweiten Gear
+mm000-0041 353e43b9c4496fb3 Vibration EIN/AUS
+mm000-0042 66426688db857a78 OK? (○-Taste: Abbruch)
+mm000-0043 67a791fc95452754 Willkommen im Tutorial-Modus.{n}Hier lernst du mehr über die{n}Steuerung im 'Battling'.
+mm000-0044 32ba8eeaa2ad4dcb Wähle ein Thema aus und{n}drücke die ×-Taste.
+mm000-0045 3a63fab2180925bf Battling ist ein Zweikampf{n}zwischen Gears auf einem{n}weiten, runden Feld oder in{n}einer Arena.{pause}{n}Eine Runde endet, wenn dein{n}Gear oder der des Gegners zu{n}viel Schaden nimmt und seine{n}Stabilität (H.P.) auf null ist.
+mm000-0046 92bb57239838fc38 Du siehst das Spiel auf einem{n}Bildschirm, der beide Gears{n}von der Seite zeigt.
+mm000-0047 2373201658cf29c2 Das ist der Gear, den du{n}steuerst. Du beginnst den{n}Kampf links im Bild.
+mm000-0048 27a3b663c06df4ab Das ist der gegnerische Gear.
+mm000-0049 44bfec7fc7af79cc Diese Stabilitätsanzeigen{n}zeigen den Schaden. Die obere{n}ist deine, die untere die{n}deines Gegners.{p}Greifst du den Gegner an,{n}sinkt die Stabilität seines{n}Gears. In der Anzeige kann sie{n}nicht wiederhergestellt werden.{p}Wer die Stabilitätsanzeige{n}(H.P.) des anderen zuerst auf{n}0 bringt, gewinnt die Runde.
+mm000-0050 291e87fbbe74af08 Das ist deine Hitzeanzeige.{p}Sie zeigt die Temperatur{n}deines Gears. Sie steigt, wenn{n}du sprintest oder Ätherkugeln{n}abfeuerst.{pause}{n}Die Temperatur deines Gears{n}kann auch wieder sinken. Auch{n}das siehst du am Stand der{n}Anzeige.
+mm000-0051 959ae19e5a5f88d7 Das ist die Hitzeanzeige{n}deines Gegners.
+mm000-0052 2a8a61af3aebcae2 Für jede gewonnene Runde{n}leuchtet eine dieser{n}Markierungen auf.{pause}{n}Hast du eine bestimmte Anzahl{n}von Runden gewonnen, geht der{n}gesamte Kampf an dich.
+mm000-0053 8ea19f1125d7cdb6 Ätherkugeln und Sprints lassen{n}deine Hitzeanzeige steigen. Du{n}musst vermeiden, dass du zu{n}heiß wirst!{p}Die Anzeige sinkt wieder, wenn{n}du normal angreifst oder{n}einfach gar nichts tust.{n}{pause}{n}Auch beim normalen Laufen{n}geht sie langsam wieder{n}zurück.{n}{p}Wenn du Ätherkugeln und{n}Sprints zu oft einsetzt,{n}kommt die Abkühlung nicht mehr{n}hinterher...{pause}{n}Erreicht deine Hitzeanzeige{n}ihr Limit, fängt dein Gear an{n}zu überhitzen...{n}{pause}{n}Ab da beschädigt jeder weitere{n}Einsatz dieser Fähigkeiten{n}deinen Gear und senkt deine{n}Stabilität (H.P.).
+mm000-0054 5f7badf8a74d0a37 Ist die Lampe neben deiner{n}Hitzeanzeige blau, kannst du{n}Ätherkugeln und Sprints{n}normal einsetzen.{pause}{n}Setzt du diese Fähigkeiten{n}aber ein, während die Lampe{n}gelb ist...{n}{pause}{n}überschreitet deine{n}Hitzeanzeige ihr Limit, und{n}deine Stabilität (H.P.) sinkt.{n}{pause}{n}Ist die Lampe rot, hast du{n}keine Stabilität (H.P.) mehr{n}und kannst keine Ätherkugeln{n}mehr abfeuern.
+mm000-0055 08f2390d62805d6c Eine Strategie: Greif deinen{n}Gegner so oft wie möglich an,{n}solange du noch genug{n}Stabilität (H.P.) übrig hast.
+mm000-0056 364f8c06b2af685e Drücke die Richtungstaste zum{n}Gegner hin, um dich ihm zu{n}nähern.{p}Drücke die Richtungstaste vom{n}Gegner weg, um zurückzuweichen.{p}Mit der Richtungstaste nach{n}oben / unten gehst du vom{n}Bildschirm weg / auf ihn zu.{p}Mit der △-Taste springst du.
+mm000-0057 cd98e54ae709062c Halte beim Laufen die ○-Taste{n}gedrückt, um zu sprinten. Du{n}rennst doppelt so schnell,{n}aber deine Hitze steigt.{pause}{n}Bei maximaler Hitzeanzeige{n}oder niedriger Stabilität{n}(H.P.) kannst du nicht{n}sprinten.{p}Springst du beim Sprinten,{n}sinkt deine Hitzeanzeige auch{n}nicht, solange du in der Luft{n}bist.
+mm000-0058 c2e50a81c64eb8c7 Stehst du direkt vor deinem{n}Gegner und drückst die{n}Richtungstaste von ihm weg...{pause}{n}...machst du einen{n}Rückwärtssprint (einen kurzen{n}Satz nach hinten). Damit{n}weichst du gegnerischen{n}Angriffen blitzschnell aus.
+mm000-0059 bbfc166a2020c4f5 In Wüstengebieten steigt die{n}Hitzeanzeige schneller als{n}sonst. Auch die Beschleunigung{n}reagiert schlechter.
+mm000-0060 2ab013c8d6c9ccea Im Wasser kannst du nicht{n}sprinten. Wasser schluckt auch{n}Ätherkugeln, daher kannst du{n}dort nicht feuern.{pause}{n}Dafür sinkt deine Hitzeanzeige{n}etwas schneller, solange dein{n}Gear im Wasser ist.
+mm000-0061 f91739975f6c90f2 Mit der □- und der ×-Taste{n}greifst du an.{p}Drückst du zum Beispiel nur{n}einmal die □-Taste, beginnst{n}du eine Angriffsfolge.{pause}{n}{wait 120}{n}Drückst du danach keine{n}weitere Taste, führst du nur{n}den □-Angriff aus und bist{n}fertig.{p}Nun schau, was passiert, wenn{n}wir eine weitere Angriffstaste{n}drücken, bevor der erste{n}Angriff beendet ist...{pause}{n}□ und × gehen beide, aber{n}hier drücken wir nach dem{n}ersten □-Angriff die ×-Taste.{pause}{wait 120}{n}... Der ×-Angriff folgt{n}sofort auf den □-Angriff.{n}{pause}{n}So kannst du bis zu drei{n}Angriffe im Voraus eingeben{n}und in einer schnellen Folge{n}ausführen.{p}Die Art des Angriffs hängt{n}davon ab, wie oft und in{n}welcher Reihenfolge du □ und{n}× drückst.{p}Kombiniere die Angriffstasten{n}ganz nach Belieben.{n}Zum Beispiel {pause}□×□,{wait 120}{n}{pause}□□□,{wait 120} {pause}××□{wait 120} und so weiter.{pause}{n}Insgesamt gibt es 14{n}verschiedene Kombinationen{n}zum Ausprobieren.{n}{p}Du kannst bis zu 3 Angriffe{n}eingeben, bevor der erste{n}beendet ist.{pause}{n}Manche gegnerischen Gears{n}können nur bis zu 2 Angriffe{n}hintereinander ausführen.{n}
+mm000-0062 8af35fba8c3a41f7 Für Angriffe aus der Ferne{n}feuerst du mit der R1-Taste{n}eine 'Ätherkugel' ab.{n}{pause}{n}Ätherkugeln verfolgen den{n}Gegner, lösen sich aber auf,{n}wenn sie Dinge wie Wände oder{n}Wasser berühren.{p}Mit jedem Schuss steigt die{n}Hitzeanzeige deutlich an.{pause}{n}Wenn du nicht aufpasst,{n}verlierst du durch ständiges{n}Feuern deine ganze Stabilität{n}(H.P.).{pause}{n}Behalte deshalb immer die{n}Hitzeanzeige im Auge, damit{n}du keine Stabilität verlierst.{n}{p}Feuert dein Gegner eine{n}Ätherkugel auf dich, sprinte{n}oder spring, um auszuweichen.{pause}{n}Und triffst du einen{n}fliehenden Gegner in den{n}Rücken, wirfst du ihn{n}vielleicht um.
+mm000-0063 e840e9accb260d2c Manchmal kannst du einem{n}Angriff nicht einfach durch{n}Weggehen ausweichen.{pause}{n}Dann wehrst du ihn am besten{n}mit der L1-Taste ab.{n}{p}Wenn dich der Gegner gleich{n}trifft und du nicht mehr{n}ausweichen kannst...{pause}{n}drücke die L1-Taste, um in{n}Abwehrhaltung zu gehen.{pause}{n}Wehrst du rechtzeitig ab,{n}halbiert sich der Schaden{n}des gegnerischen Angriffs.{p}Angriffe von hinten kannst du{n}allerdings nicht abwehren.{p}Das ist anfangs vielleicht{n}schwierig, aber mit etwas{n}Übung wird die Abwehr sicher{n}zu einer nützlichen Taktik.
+mm000-0064 30fb602e77e00ed7 Gummiband-Battling
+mm000-0065 84a53dd633c229a6 Damit endet das Tutorial...{n}Probier doch gleich den{n}'Übungsmodus' aus! Viel Glück{n}und viel Spaß beim Battling!
+mm000-0066 d3cddd8626097272 Über das Battling{n}Bildschirm{n}Bewegung{n}Angriff{n}Hitzeanzeigen{n}Ätherkugeln{n}Abwehr{n}Tutorial beenden
+mm000-0067 d3004806fd8363fc Leonard{n}"Hm! Nicht schlecht.{p}Na schön, wie du willst...{n}Schluss mit den Spielchen!{p}Machen wir Ernst..."
+mm000-0068 80c1359972c6bf32 Leonard{n}"Hmpf! Das war gar nichts.{p}Genug herumgealbert!{n}Machen wir Ernst..."
+mm000-0069 8e6221dc6d7b698c Fei{n}"????{wait 90}... Was ist los?"{p}Fei{n}"Was zum...!? {wait 90} Mein Gear...!?"
+mr000-0000 341278971bc58b04 Bis LV
+mr003-0000 0e7be530f1224c27 TANK
+mr004-0000 1deb33570b278e2d GEW.

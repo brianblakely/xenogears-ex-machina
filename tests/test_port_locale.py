@@ -350,6 +350,82 @@ u16 gear_shop_gear_values_frame_x_table[14];
         self.assertEqual(drawn(0xFE, 0x01)[0], (0xFE, 0x01), "the original's without Japanese active")
         self.assertEqual(drawn(0xF0, 0x20)[0], (0xFF, 0xFF), "a Japanese text begun before a change goes on")
 
+    def write_font(self, count, marks):
+        """The header's own font: `count` characters at LOCALE + 0x8000, those of
+        `marks` ({index: first row}) counting up from their row's value."""
+        glyphs = LOCALE + 0x8000
+        ctypes.memmove(LOCALE + 24, struct.pack("<II", glyphs, count), 8)
+        for index, mark in marks.items():
+            ctypes.memmove(glyphs + 22 * index, struct.pack("<11H", *[mark + row for row in range(11)]), 22)
+
+    def test_a_language_with_its_own_font_has_its_characters_drawn_through_the_special_glyph(self):
+        """xem_core::locale's codes: character n is 0xE0 + n / 238, 0x10 + n % 238,
+        3 columns wide; one past the font's count, and any without a font, is the
+        original's."""
+        self.install(1)
+        self.write_font(240, {0: 0x0A01, 237: 0x0B02, 239: 0x0C03})
+        before = port_native.read(SPECIAL, 22)
+
+        def drawn(first, second):
+            ctypes.memset(ctypes.addressof((ctypes.c_uint * 2).in_dll(self.lib, "test_glyph")), 0, 8)
+            self.lib.text_draw_glyph(first, second, None, 8, 0)
+            return tuple((ctypes.c_uint * 2).in_dll(self.lib, "test_glyph")), list((ctypes.c_ushort * 11).in_dll(self.lib, "test_rows"))
+
+        for code, mark in (((0xE0, 0x10), 0x0A01), ((0xE0, 0xFD), 0x0B02), ((0xE1, 0x11), 0x0C03)):
+            self.assertEqual(self.lib.text_get_glyph_width(*code), 3)
+            self.assertEqual(drawn(*code), ((0xFF, 0xFF), [mark + row for row in range(11)]))
+        self.assertEqual(port_native.read(SPECIAL, 22), before, "the special glyph's rows put back")
+        for code in ((0xE1, 0x12), (0xE0, 0x0F), (0xE0, 0xFE), (0xF0, 0x10), (0, 0xE0)):
+            self.assertEqual(drawn(*code)[0], code, "not the font's")
+        ctypes.memmove(LOCALE + 24, bytes(8), 8)
+        self.assertEqual(drawn(0xE0, 0x10)[0], (0xE0, 0x10), "without a font")
+
+    def test_a_stat_panels_word_in_the_languages_own_font_is_drawn_as_a_picture_its_rows_share(self):
+        """A sheet entry 0xDE-0xF8 translated in the language's own font is drawn
+        into the labels' page as one part, ending where the original's last
+        letter ended (6 pixels past its x), a row up; the small font's
+        spelling leaves it; and a letter row of the same meaning (the Gear
+        shop's FUEL, WEIGHT) shows that entry from its own first x in each slot."""
+        sheet = 0x80060000
+        count = 0x150
+        offsets = 4 + 2 * count
+        part = lambda u, x, y: struct.pack("<HhHHhhxxxxhhhHHBB", u, 152, 8, 8, x, y, 0, 304, 509, 479, 120, 0, 0)
+        # Nine letters, more parts than a command label may have.
+        word = struct.pack("<hh", 9, 0) + b"".join(part(8 * k, x, 3) for k, x in enumerate(range(-40, 14, 6)))
+        other = struct.pack("<hh", 1, 0) + part(0, 5, 5)
+        table = bytearray(struct.pack("<HH", count, 0) + bytes(2 * count))
+        for label in range(count):
+            struct.pack_into("<H", table, 4 + 2 * label, offsets + (0 if label == 0xF5 else len(word)))
+        port_native.write(sheet, bytes(table) + word + other)
+        fuel = struct.pack("<4H", 0x0F, 0x1E, 0x0E, 0x15)
+        text = bytes([0xE0, 0x10, 0xE0, 0x11, 0])
+        data = region(1, [(translations.fnv1a64(word), text, 6, 1), (translations.fnv1a64(fuel), text, 6, 1)], ())
+        ctypes.memmove(LOCALE, data, len(data))
+        self.write_font(2, {})
+        ctypes.c_uint.in_dll(self.lib, "test_loads").value = 0
+        ctypes.c_int.in_dll(self.lib, "test_line_width").value = 24
+        try:
+            self.lib.xem_locale_menu_labels(sheet)
+        finally:
+            ctypes.c_int.in_dll(self.lib, "test_line_width").value = 8 * 4 * 5
+        self.assertEqual(self.word("test_loads"), 1)
+        self.assertEqual(tuple((ctypes.c_uint * 4).in_dll(self.lib, "test_rects")), (448, 256, 6, 13))
+        patched = port_native.read(sheet + offsets, 4 + 0x1C)
+        parts, _, u, v, w, h, x, y = struct.unpack_from("<hhHhHHhh", patched)
+        # The last letter began at 8 and ended at 14: 24 pixels before it.
+        self.assertEqual((parts, u, v, w, h, x, y), (1, 0, 0, 24, 13, -10, 2))
+        self.lib.xem_locale_menu_words(sheet)
+        self.assertEqual(port_native.read(sheet + offsets, 4 + 0x1C), patched, "not spelled with the small font's letters")
+        self.assertEqual(port_native.read(sheet + offsets + len(word), len(other)), other, "the untranslated entry unchanged")
+        row = self.lib.xem_locale_letter_row
+        row.argtypes = [ctypes.c_void_p, ctypes.c_void_p, ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_void_p, ctypes.c_int]
+        images = (ctypes.c_uint16 * 6)(1, *struct.unpack("<4H", fuel), 2)
+        xs = (ctypes.c_uint16 * 6)(7, 210, 218, 226, 234, 9)
+        row(images, xs, 2, 1, 4, sheet, 0)
+        self.assertEqual(list(images), [1, 0x0F, 0x1E, 0x0E, 0x15, 2], "no word of its meaning")
+        row(images, xs, 2, 1, 4, sheet, 0xF5)
+        self.assertEqual((list(images), list(xs)), ([1] + [0xF5] * 4 + [2], [7] + [220] * 4 + [9]))
+
     def test_a_menus_command_labels_the_language_translates_are_drawn_into_the_free_page_and_their_entries_show_them(self):
         """Sheet entries 0x123-0x149 (the command labels), by the hash of the
         entry's bytes: a translated one drawn with the text renderer into

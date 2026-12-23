@@ -1,0 +1,131 @@
+# Deutsch: Perfect Works Build's subtitles (en.txt) translated into German
+# for this project (subtitles/README.md). A line: its name (timings.txt),
+# then its text in the markup of the game's text, {n} ending a line.
+1.3.1 Lass uns eins werden...
+1.4.1 Ich hätte nie gedacht, dass wir{n}uns so wiedersehen würden...
+1.4.2 Ist es Schicksal...
+1.4.3 oder Ironie?
+1.4.4 Wie dem auch sei...
+1.4.5 Dir überlasse ich ihn nicht...
+1.4.6 Und wenn es mich das Leben kostet!
+1.7.1 - Schwester!
+1.7.2 - Schwester!{n}- Aufhören!
+1.8.1 Waffe fallen lassen!
+1.8.2 Eine falsche Bewegung,{n}und ich schieße!
+1.9.1 He, warte doch! Lass mich{n}nicht zurück! Warte!
+1.9.2 Allein zu sein ist traurig.
+1.9.3 A...
+1.9.4 Fei...
+1.9.5 Fei!
+1.10.1 Du redest, als wärst du{n}nicht dafür verantwortlich!
+1.10.2 Nein! Ich war das nicht!
+1.10.3 Sie sind tot, weil du in den Gear{n}steigen und kämpfen musstest!
+1.10.4 Ich war's nicht! Ich wusste es nicht!
+1.10.5 Nicht jeder kann so eine{n}Maschine steuern, weißt du!
+1.10.6 - Ich war das nicht!
+1.10.7 - Ich war das nicht!{n}- Warum stehst du nicht dazu?
+1.10.8 Ich...
+1.10.9 habe gar nicht so eine Macht.
+1.10.10 Warum schiebst du{n}anderen die Schuld zu?
+1.10.11 Ich...
+1.10.12 habe keine besonderen Fähigkeiten...
+1.10.13 Du bist ein Feigling!
+1.10.14 Ja, genau!
+1.10.15 Ich bin ein Feigling!
+1.11.1 Wer bist du?
+1.11.2 Wer—
+1.11.3 Warte... Ich kenne dich...
+1.11.4 Du hast sie getötet... sie.
+1.11.5 ...Sie?
+1.11.6 Nein... Getötet hat sie...
+1.11.7 Nein, ich war das nicht...
+1.11.8 Ich...
+1.11.9 Ganz recht. Du warst es,
+1.11.10 'Feigling'.
+1.15.1 Dies ist ein Notfall. Alarmstufe 1.
+1.15.2 Omega 1 startet neu.
+1.15.3 Alpha 1 setzt seine Genome{n}neu zusammen.
+1.15.4 Exon-Austausch bestätigt!
+1.15.5 Nukleotidbasen erreichen{n}850 Millionen... 1,2 Milliarden!{n}Das geht viel zu schnell!!
+1.15.6 Bestätigt: Alpha 1 hat Zugriff{n}auf den Zentralrechner Raziel!
+1.15.7 Fake-Net aktiv!{n}Alpha 1 ist ausgewichen!
+1.15.8 Not-Firewall wird aktiviert...
+1.15.9 Abgelehnt!
+1.15.10 Das Paradigm OS ist{n}großflächig verseucht... Kapitän!?
+1.15.11 Kappt die Kabel von Hand!
+1.15.12 Verstanden! Sprengbolzen zünden...
+1.15.13 Abtrennung bestätigt!
+1.15.14 ...Nein! Keine Wirkung!
+1.15.15 Omega 1 rückt weiter vor!{n}Es hält nicht an!
+1.15.16 Es kontrolliert 98%{n}unserer Waffen!
+1.15.17 Es kommuniziert mit dem{n}Navigationssystem Faust,{n}unglaublich schnell.
+1.15.18 Die Phasenraumlogik{n}wird überschrieben!
+1.15.19 Die Ergosphäre dehnt sich aus,
+1.15.20 und im Kern bildet{n}sich eine Ebene!
+1.15.21 Wir gehen in den Warp-Modus!!
+1.15.22 Alpha 1 übermittelt{n}neue Koordinaten an Faust!
+1.15.23 Die eingegebenen Koordinaten{n}sind NZ128, EZ061...
+1.15.24 ...Lost Jerusalem!!
+1.15.25 Wenn das so weitergeht...{n}dringt das verdammte Ding noch...
+1.15.26 Maschinenraum!
+1.15.27 Rammt den Anschluss{n}der Notbremse rein!!
+1.15.28 ...Maschinenraum?
+1.15.29 Maschinenr—
+1.15.30 Alle Zivilisten und die Besatzung:{n}sofort in die Rettungsfähren.
+1.15.31 Start der Reihe nach,{n}sobald alle an Bord sind.
+1.15.32 Wir geben dieses Schiff auf.
+1.15.33 ...Ihr alle... geht jetzt...
+1.15.34 Der Evakuierungsbefehl wurde erteilt.
+1.15.35 Das Schiff wird aufgegeben.
+1.15.36 Alle Besatzungsmitglieder zügig{n}zu den Fähren. Ich wiederhole—
+2.2.1 Feeei!
+2.2.2 Was ist passiert?
+2.2.3 Die Explosion stört{n}die Ionosphäre.{n}Ich bekomme keine Messwerte.
+2.2.4 Es hat sie wohl mit erwischt.
+2.2.5 Das kann nicht sein!
+2.2.6 Er hat versprochen zurückzukommen!
+2.2.7 Er hat's versprochen!
+2.2.8 Heeeey!
+2.6.1 Kehren wir in unsere Welt zurück.
+2.6.2 Der Weg zurück...
+2.6.3 führt durch dieses Licht.
+2.6.4 Vielleicht ist es zu spät...
+2.6.5 Die Dimensionsverschiebung{n}hat schon begonnen.
+2.6.6 Kannst du laufen?
+2.6.7 Natürlich.
+2.6.8 Solange du bei mir bist...
+2.6.9 (Fei! Lebe!)
+2.6.10 Ellyyyyy!
+2.6.11 Krelian...
+2.6.12 du...
+2.6.13 Es bleibt nicht mehr viel Zeit.
+2.6.14 Der Weg schließt sich.
+2.6.15 Gott verlässt uns.
+2.6.16 Nun gehört die Welt den Menschen.
+2.6.17 Ihr könnt frei euren Weg gehen.
+2.6.18 Krelian... kommst du nicht mit?
+2.6.19 Nein...
+2.6.20 Mein Menschsein verlor ich längst.
+2.6.21 Ich habe zahllose{n}Sünden begangen.
+2.6.22 Ich kann nicht mehr{n}als Mensch leben.
+2.6.23 Der Einzige, der mir vergibt...
+2.6.24 ...ist Gott.
+2.6.25 Das ist nicht wahr!
+2.6.26 Sicher werden es alle verstehen!
+2.6.27 Du hast noch so viel Zeit zu sühnen!{n}Ich glaube an dich, Krelian!
+2.6.28 Gütig wie eh und je, Lacan.
+2.6.29 Das heißt es wohl,{n}ein Mensch zu sein...
+2.6.30 Aber ich habe mich entschieden:
+2.6.31 Ich gehe mit Gott.
+2.6.32 Und kehrte ich jetzt um...
+2.6.33 gäbe es dort einen Platz für mich...?
+2.6.34 Es ist Zeit.
+2.6.35 Krelian...
+2.6.36 Ich...
+2.6.37 beneide euch beide...
+2.10.1 Es tut mir leid...
+2.10.2 Ich konnte dich nicht retten.
+2.10.3 Ich kann nur noch deinen{n}Schmerz lindern...
+2.10.4 Es tut mir so leid...
+2.10.5 Elly...
+2.10.6 du...

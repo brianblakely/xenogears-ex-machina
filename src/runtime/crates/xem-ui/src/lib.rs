@@ -717,13 +717,23 @@ fn diorama_note(graphics: &Graphics) -> &'static str {
     }
 }
 
+/// A game text language as the panel lists it: by its name in itself, but in
+/// a browser, where the panel has only the font it carries, which has no
+/// Chinese, Chinese by its English name.
+fn language_name(language: Language) -> &'static str {
+    match language {
+        Language::SimplifiedChinese if cfg!(target_family = "wasm") => "Chinese (Simplified)",
+        _ => language.name(),
+    }
+}
+
 /// The game text languages the panel lists: Japanese only beside the
 /// Japanese discs (`SettingsPanel::japanese_offered`).
 fn set_languages(panel: &SettingsPanel) {
     let offered = panel.get_japanese_offered();
     let names: Vec<slint::SharedString> = Language::ALL.iter()
         .filter(|l| offered || **l != Language::Japanese)
-        .map(|l| slint::SharedString::from(l.name())).collect();
+        .map(|l| slint::SharedString::from(language_name(*l))).collect();
     panel.set_languages(Rc::new(slint::VecModel::from(names)).into());
 }
 

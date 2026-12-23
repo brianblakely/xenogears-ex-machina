@@ -68,9 +68,15 @@ impl MovieTiles {
                 TraceOp::VBlank => self.left = None,
                 TraceOp::MovieFramesLeft(frames) => self.left = Some(*frames),
                 _ if self.tiles.is_empty() => {}
+                // The pixels of a fill, copy or drawing before it, perhaps
+                // long before, with what was loaded over them since: those
+                // changed VRAM, this does not.
+                TraceOp::Write { upload: false, .. } => {}
                 TraceOp::Write { rect, .. } | TraceOp::Fill { rect, .. } => self.forget(*rect),
                 TraceOp::Copy { destination, width, height, .. } => {
-                    self.forget(VramRect { x: destination.0, y: destination.1, width: *width, height: *height });
+                    for rect in VramRect::wrapped(destination.0.into(), destination.1.into(), (*width).into(), (*height).into()) {
+                        self.forget(rect);
+                    }
                 }
                 TraceOp::Draw(p) if !p.revealed => self.forget(drawn_rect(p)),
                 TraceOp::Presented { .. } | TraceOp::Draw(_) | TraceOp::History { .. } | TraceOp::Eye(_) | TraceOp::Camera(_) | TraceOp::Placement(_) => {}
@@ -608,6 +614,37 @@ mod tests {
         assert!(tiles.frame(&display).is_some_and(|(blocks, columns, rows)| blocks.len() == 2 && (columns, rows) == (2, 1)));
         tiles.observe(&[TraceOp::Fill { rect: VramRect { x: 30, y: 4, width: 2, height: 2 }, color: 0 }]);
         assert!(tiles.frame(&display).is_none(), "a fill over the second");
+    }
+
+    /// What was drawn before a movie is written to the trace when a state of
+    /// the rewind history needs all of VRAM: no change to the movie's blocks
+    /// loaded over it since. A transfer over them is one.
+    #[test]
+    fn tiles_outlast_the_writes_of_what_was_drawn_before_them() {
+        let display = DisplayInfo { enabled: true, x: 0, y: 0, width: 16, height: 16, mode_width: 320, color24: true, interlaced: false, pal: false };
+        let mut gpu = xem_gpu::Gpu::new();
+        let upload = |gpu: &mut xem_gpu::Gpu, word: u32| {
+            gpu.write_gp0_words(&[0xA000_0000, 0, 16 << 16 | 24]);
+            gpu.write_gp0_words(&[word; 24 * 16 / 2]);
+        };
+        gpu.set_trace(true);
+        gpu.take_render_trace();
+        // The clear before the movie, then its block.
+        gpu.write_gp0_words(&[0x0200_0000, 0, 480 << 16 | 640]);
+        let key = [0x11; 24 * 16 * 2].iter().fold(0xCBF2_9CE4_8422_2325u64, |hash, byte| (hash ^ byte).wrapping_mul(0x100_0000_01B3));
+        gpu.trace_macroblocks([(key, Arc::unwrap_or_clone(block(0, 0, 0)))]);
+        upload(&mut gpu, 0x1111_1111);
+        let mut tiles = MovieTiles::default();
+        tiles.observe(&gpu.take_render_trace().ops);
+        assert!(tiles.frame(&display).is_some(), "the block loaded");
+        gpu.trace_history(1, true, None);
+        let ops = gpu.take_render_trace().ops;
+        assert!(ops.iter().any(|op| matches!(op, TraceOp::Write { upload: false, .. })), "the clear's pixels are written late");
+        tiles.observe(&ops);
+        assert!(tiles.frame(&display).is_some(), "the block is still there");
+        upload(&mut gpu, 0);
+        tiles.observe(&gpu.take_render_trace().ops);
+        assert!(tiles.frame(&display).is_none(), "a transfer over it");
     }
 
     /// A counted movie's last second eases the rebuilt picture out, to none

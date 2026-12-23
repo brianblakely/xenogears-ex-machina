@@ -2900,8 +2900,9 @@ shows on, as Perfect Works' own movie player times them (the tables its
 executable keeps beside the file index). `<language>.txt` gives each line's
 text in the markup of the game's text, `{n}` ending a line. English is
 Perfect Works' text with the original's names (Krelian for Karellen);
-French, Italian, Spanish, Brazilian Portuguese and Japanese are translated
-from it for this project. Perfect Works timed the lines to the Japanese
+French, Italian, Spanish, German, Brazilian Portuguese, Simplified Chinese
+and Japanese are translated from it for this project. Perfect Works timed
+the lines to the Japanese
 voices; the English voices speak over the same frames.
 
 **Which line.** `xem_core::subtitles::line` reads, between steps, the movie
@@ -2948,7 +2949,7 @@ headset's screen), `xem-settings`
 `xem-headless/tests/subtitles.rs`: on disc 1's new-game route the runtime
 reads each of the new-game movie's 36 lines from exactly the first movie
 frame Perfect Works times it on to the last before its end and no line on
-any other frame, and draws its first line in all seven languages from the
+any other frame, and draws its first line in all eight languages from the
 game's own fonts (Japanese with the Japanese discs beside disc 1;
 `XEM_SUBTITLE_PNGS` writes the drawings); and each of the eleven movies,
 played on its own disc by the debug menu's movie request (the movie mode,
@@ -9756,13 +9757,16 @@ other hosts were not run.
 
 Settings → Gameplay → Language → **Game text** chooses the language of the
 game's own text: **English**, the original's, by default, **English
-(Perfect Works)**, **Português (Brasil)**, **Français**, **Italiano**, **Español** or, beside the
-Japanese release's discs, **日本語** (Japanese, below). It is a setting
+(Perfect Works)**, **Português (Brasil)**, **Français**, **Italiano**, **Español**, **Deutsch**,
+**简体中文** (Simplified Chinese) or, beside the Japanese release's discs,
+**日本語** (Japanese, below). In a browser, where the panel has only the font
+it carries, Simplified Chinese is listed as **Chinese (Simplified)**. It is
+a setting
 (`xem_settings::Settings::language`, saved as `"English"`, `"PerfectWorks"`,
-`"BrazilianPortuguese"`, `"French"`, `"Italian"`, `"Spanish"` or `"Japanese"`), which the hosts give the session
-every frame as they give the text speed (`Session::set_language`); agents
+`"BrazilianPortuguese"`, `"French"`, `"Italian"`, `"Spanish"`, `"German"`, `"SimplifiedChinese"` or `"Japanese"`), which the hosts give
+the session every frame as they give the text speed (`Session::set_language`); agents
 use the same setting (`settings_apply {"Language": ...}`) or the session's
-command `language {language: "en" | "en-x-pw" | "pt-BR" | "fr" | "it" | "es" | "ja"}`, and `status` says which is
+command `language {language: "en" | "en-x-pw" | "pt-BR" | "fr" | "it" | "es" | "de" | "zh-Hans" | "ja"}`, and `status` says which is
 active (`language`). A language's translation changes how long the game's
 windows take and how many pages they turn, so the language is recorded with
 the inputs, and a replay takes the recorded one.
@@ -9779,11 +9783,16 @@ Portuguese translates 16 416 of them; 1 085, the same in Portuguese (names
 alone, cries, the developers' test menus kept as they were), are listed
 rather than shipped. French translates 16 422 and lists 1 079, among them
 an enemy name French spells as the original does (Griffon).
-Italian, translated from the English beside the French, translates 16 336
+Italian, translated from the English beside the French, translates 16 333
 and lists 1 168: more cries and short replies read the same in Italian
-("No!", "Oh no...", "Doc!"). Spanish, translated alike, translates 16 637
+("No!", "Oh no...", "Doc!"). Spanish, translated alike, translates 16 634
 and lists 867: its opening marks make 229 cries and calls its own that
-differ from the original by them alone ("¡Timothy!", "¿Aerods?").
+differ from the original by them alone ("¡Timothy!", "¿Aerods?"). German,
+translated alike, translates 16 350 and lists 1 151. Simplified Chinese,
+translated alike, writes names, cries and sound words in Chinese too: it
+translates 17 075 and lists 426 (codes, and test menus kept as they were), and
+besides them the 352 Japanese placeholders, whose glyphs its own font's codes
+take (Letters, below), and the party's and the Gears' names.
 English (Perfect Works) reads 10 789 texts anew, and 226 table entries
 alone besides (below), and lists the 6 729 it leaves as the original's.
 Until 20 November 2026 the tools took a table's count for the number of
@@ -9935,12 +9944,14 @@ the PS1's addresses and outside snapshots (`snapshot::REGIONS`), as the
 Kanji font is placed; their digest is a package of the state identity
 (`"translations <sha256>"`), so a state restores only where the same
 translations are installed. The image is a header (magic `XLC2`, the active
-language, the number of languages, the added glyphs' address and count),
-each language's records' address and count and its single entries'
-records' address and count, the glyphs' recipes, each language's records
+language, the number of languages, the added glyphs' address and count, the
+Chinese font's address and count), each language's records' address and count and its single entries'
+records' address and count, the glyphs' recipes, the font's rows, each language's records
 (hash, the translation's address, the columns and rows it needs) ascending
 by hash and its entries' records ascending by name, then the translations'
-bytes.
+bytes. Each runtime builds it as it starts, a language at a time
+(`locale::build`), and keeps it in the game's memory alone:
+10.5 MB for the seven translations in 110 ms on an i9-9900K (22 December 2026).
 `locale::activate` writes the active language (0 for the original).
 `src/port/locale.c` wraps the three ways a window takes text,
 `window_queue_message`, `window_render_text_line` and `window_insert_text`:
@@ -9994,7 +10005,7 @@ original words space them (a letter before i or l two pixels closer), and
 ending where the original's last letter ended, as the panels align them
 right; a translation ending in % keeps the original's % (its rightmost
 part). The small font has no accented letters, so these words do without
-(Eter, DefEter).
+(Eter, DefEter) or spell them out (German's AethAbw).
 
 The field menu's party blocks and the status panels spell "Next LV", and
 the Gear shop's parts panel FUEL and WEIGHT, a letter a slot of their
@@ -10018,11 +10029,13 @@ ligatures, which the font lacks), Italian `à è é ì ò ù` and their capitals
 (`locale/it/glyphs.txt`; `ì ò Ì Ò` are its own, the rest those Portuguese and
 French added first), Spanish `á é í ó ú ü ñ`, their capitals and the
 opening marks `¡ ¿` (`locale/es/glyphs.txt`; `ñ Ñ ¡ ¿` are its own, the rest
-those Portuguese and French added first), and Perfect Works the marks its own font
+those Portuguese and French added first), German `ä ö ü`, their capitals and
+`ß` (`locale/de/glyphs.txt`; `ä ß Ä Ö` are its own, `ü Ü` French's and `ö`
+Perfect Works'; it writes SS for `ß` among capitals), and Perfect Works the marks its own font
 draws in place of the wide digits ０-３, the wide underscore and the
 brackets: `ö ; *`, a dash `—` and a blank `␣` as wide as a wide glyph, and
 `ﭏ` (El, the lamed and the aleph, which its Omnigears' names begin with)
-(`locale/en-x-pw/glyphs.txt`), 52 glyphs in all. Each is a two-byte glyph from 0xFF20
+(`locale/en-x-pw/glyphs.txt`), 56 glyphs in all. Each is a two-byte glyph from 0xFF20
 (0xFF xx reads as a two-byte glyph; the original's text uses only 0xFFFF,
 its special glyph), the same code in every language that adds the letter
 (the languages' letters numbered in `Language::ALL`'s order, a letter
@@ -10039,8 +10052,40 @@ the box its ink fills (`turn`: Spanish's ¡ and ¿ are the font's ! and ?
 upside down) or rows blanked (the dot of i), and an accent
 drawn for this project over the top rows (the diaeresis's two dots on row
 1, the cedilla on row 10); a mark the font has no letter for is drawn on
-its space (`blank`), and the semicolon is its colon with its comma's tail.
+its space (`blank`), as is German's ß, and the semicolon is its colon with
+its comma's tail.
 No glyph of the original or of Perfect Works' font is copied.
+
+Simplified Chinese has a font of its own, `locale/zh-Hans/font.txt`: the
+2 765 characters its texts and subtitles use that the game's font lacks, a
+line a character, its 11 rows of 12 columns in hex. (The game's own font
+gives its digits, Latin letters and most marks: ，。、… from the wide glyphs
+where it has them.) `tools/hanzi_font.py` takes them from the 12-pixel face
+of the /efont/ Unicode bitmap fonts, whose glyphs are up to 12 rows tall, by
+taking out the row whose loss changes a glyph least; a glyph the file holds
+already stays, so those redrawn by hand are kept. Its licence is
+`locale/zh-Hans/LICENSE.font.txt`, printed in the release notices. The font
+is installed with the translations (its address and count are the header's
+last two words), and character n is the two-byte glyph 0xE0 + n / 238,
+0x10 + n % 238, 3 columns wide: `text_get_glyph_width` and
+`text_draw_glyph` know those codes and draw each through 0xFFFF, as an added
+letter. While the language is active `locale::activate` sets the font's
+two-byte threshold (`text_font_two_byte_threshold`) to 0xE0, as it sets 0xF0
+for Japanese, so the original's kana glyphs from there up cannot be shown:
+the Japanese placeholders that use them are translated too, and `merge` and
+`check` refuse to leave one (`misread`). A window still open on a Chinese
+text when another language is chosen shows the rest of that text as wrong
+letters until it closes. The tools break a Chinese line between characters,
+never before a mark that closes or after one that opens, nor inside a Latin
+word or a number, and never leave a sentence's last character on a line alone.
+
+The stat panels' words stand 8 pixels apart, too close for 11 rows, and the
+small font has no Chinese: they are written in 22 characters 7 rows tall
+drawn for this project (U+E000-U+E015 of the font). `xem_locale_menu_labels`
+draws such a word into the labels' page as it draws a command label, ending
+where the original's last letter ended, and the Gear shop's FUEL and WEIGHT
+show the panels' pictures of the same words (燃料, 重量) in place of their
+letters. Next LV stays as the original has it.
 
 With English active every wrapped function is the original's, so the game
 runs as before: RAM, VRAM and timing are those of the original's text.
@@ -10057,10 +10102,15 @@ by the player left; a field
 window's columns and rows grown to the translation's, never shrunk; an
 added letter narrow or wide as its recipe says, drawn through 0xFFFF from its base with rows taken out
 and blanked and its accent, the special glyph's rows put back; a turned letter its base turned a
-half turn within its ink, its accent upright), `xem-core`'s
+half turn within its ink, its accent upright; a character of a language's
+own font drawn from its rows, 3 columns wide; a stat word in such
+characters drawn as a picture ending where the original ended, and the
+letter rows that repeat it showing the same picture), `xem-core`'s
 `locale` tests (markup encoded as the game reads text, the columns and rows
 measured, a wide glyph's 3 and a text of nothing; characters the font lacks, unknown controls and bad operands
-refused; the glyph recipes, Perfect Works' marks and Spanish's turned marks among them; an entry's name; the image's layout, records ascending by hash
+refused; the glyph recipes, Perfect Works' marks, Spanish's turned marks and German's ß among them; Simplified Chinese's
+texts and subtitles all in its font's codes or the game's, its font's first
+page the threshold only while it is active; an entry's name; the image's layout, records ascending by hash
 and entries' by name),
 the native test's command labels (a translated entry drawn into page
 (448, 256), each transfer waited for, the line image freed, the entry one
@@ -10074,7 +10124,9 @@ two and the menus' three Next LV rows spelled by their loaders from their
 first x, narrow letters and spaces set, the slots left repeating the last
 letter; one too long or with a letter the font lacks, and every one without
 an active language, unchanged), `tests/test_translations.py`'s small-font
-check of words and rows, its long pages' sentences filled and their pages
+check of words and rows, its language with a font of its own (codes in file
+order, a placeholder it would misread, lines broken between characters, the
+font's room), its long pages' sentences filled and their pages
 ended where sentences end, its lines for one entry, its language with
 its own layout and the windows it reads from invented field and battle
 scripts (a layout that sizes, places or clears; a size left standing; a
@@ -10084,9 +10136,10 @@ markup, a reading fitted to its window, a text's entries as lines),
 `xem-headless/tests/text_and_movies.rs` (disc 1):
 `a_window_shows_its_messages_translation_and_keeps_it_through_a_change_of_language`
 (field 12's opening message: in English the window reads it in RAM; in
-Brazilian Portuguese, in French, in Italian and in Spanish it reads that language's shipped
-translation of the same message, with added letters, and goes on with it
-once English is chosen, the next message read in RAM),
+Brazilian Portuguese, in French, in Italian, in Spanish, in German and in
+Simplified Chinese it reads that language's shipped translation of the same
+message, with added letters (none in German's; Chinese's from its font), and
+goes on with it once English is chosen, the next message read in RAM),
 `perfect_works_reads_a_text_differently_from_entry_to_entry` (map 222's
 jukebox: two entries that both read "track00" give two titles, each its
 entry's own shipped line),
