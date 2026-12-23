@@ -5829,7 +5829,8 @@ Headset class (Low tier, depth of field off unless enabled).
   `rewind`, `notice`), and an `app` line per operation with the game's
   vblank and memory hash just after it. `src/runtime/scripts/xr-game-smoke.sh` (Monado's simulated
   HMD, null compositor) checks 57-63 game frames a second against the
-  simulated 20 Hz headset, sustained pacing (wall-clock frame intervals: p50
+  simulated 20 Hz headset (a stall counting for the four frames the game
+  makes up of it), sustained pacing (wall-clock frame intervals: p50
   50.06 ms, p99 under 57 ms, at most 5% beyond 1.5 periods; measured on
   lavapipe), a paused game with head tracking and rendering
   continuing, the RAM at frame N equal to `xem-headless`'s, stereo eye

@@ -729,10 +729,14 @@ print(f"movies: {len(rebuilt)} headset frames rebuilt at {', '.join(sizes)} (the
 rows = records("running.log")
 period = sorted(int(r["period_ns"]) for r in rows)[len(rows) // 2]
 check(abs(period - 1e9 / 60) > 2e6, f"headset period {period} ns is the game's own; pacing is not shown independent")
-# Game frames per second of headset time over the run's middle half.
-a, b = rows[len(rows) // 4], rows[3 * len(rows) // 4]
-seconds = (int(b["pdt_ns"]) - int(a["pdt_ns"])) / 1e9
-rate = (int(b["game_frames"]) - int(a["game_frames"])) / seconds
+# Game frames per second of headset time over the run's middle half. A
+# headset frame makes up 4 game frames at most (xem_host's MAX_CATCH_UP) and
+# the game drops the rest of a longer stall, so no more than their time
+# counts for one: Lavapipe compiles shaders at their first draw, which stalls
+# two frames here for 0.2 to 0.4 s each where none are cached.
+middle = rows[len(rows) // 4:3 * len(rows) // 4 + 1]
+seconds = sum(min((int(b["pdt_ns"]) - int(a["pdt_ns"])) / 1e9, 4 / 60) for a, b in zip(middle, middle[1:]))
+rate = (int(middle[-1]["game_frames"]) - int(middle[0]["game_frames"])) / seconds
 check(57 <= rate <= 63, f"game ran {rate:.1f} frames a second at a {1e9 / period:.0f} Hz headset")
 check(max(int(r["game_ran"]) for r in rows) <= 4, "a headset frame ran a burst of game frames")
 check(sum(1 for r in rows if r["picture"] != "-") > len(rows) // 2, "the game picture is missing from most frames")
